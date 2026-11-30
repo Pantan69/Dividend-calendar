@@ -471,27 +471,47 @@ function buildCapitalTimeline(perf){
 }
 
 /* ---------- Data loading ---------- */
+const noCache = url => fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now(), {cache:'no-store'});
+let LAST_DATA_TIME = null, LOADED_AT = 0;
+function renderFreshness(){
+  const upd = document.getElementById('lastUpdate');
+  if(!LAST_DATA_TIME){ upd.textContent = 'Données pas encore disponibles.'; return; }
+  const min = Math.max(0, Math.round((Date.now() - LAST_DATA_TIME.getTime())/60000));
+  const age = min < 60 ? `il y a ${min} min` : min < 1440 ? `il y a ${Math.round(min/60)} h` : `il y a ${Math.round(min/1440)} j`;
+  upd.textContent = `Données du ${LAST_DATA_TIME.toLocaleString('fr-FR', {dateStyle:'medium', timeStyle:'short'})} (${age}) · la page se met à jour toute seule toutes les 5 min`;
+}
 async function loadData(){
   try{
-    const [divRes, earnRes, updRes, tickersRes, actRes] = await Promise.all([
-      fetch('data/dividends.json').then(r => r.ok ? r.json() : []),
-      fetch('data/earnings.json').then(r => r.ok ? r.json() : []),
-      fetch('data/last_update.json').then(r => r.ok ? r.json() : null),
-      fetch('tickers.json').then(r => r.ok ? r.json() : []),
-      fetch('data/corporate_actions.json').then(r => r.ok ? r.json() : null).catch(() => null),
+    const [divRes, earnRes, updRes, priceRes, tickersRes, actRes] = await Promise.all([
+      noCache('data/dividends.json').then(r => r.ok ? r.json() : []),
+      noCache('data/earnings.json').then(r => r.ok ? r.json() : []),
+      noCache('data/last_update.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      noCache('data/last_price_update.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      noCache('tickers.json').then(r => r.ok ? r.json() : []),
+      noCache('data/corporate_actions.json').then(r => r.ok ? r.json() : null).catch(() => null),
     ]);
     ACTIONS = ((actRes && actRes.actions) || []);
     ACTIONS_UPDATED = actRes && actRes.updatedAt;
     DIVIDENDS = (divRes || []).filter(d => d.price);
     EARNINGS = earnRes || [];
     (tickersRes || []).forEach(t => { TICKER_NAMES[t.ticker] = t.name; });
-    const upd = document.getElementById('lastUpdate');
-    upd.textContent = updRes && updRes.updatedAt
-      ? `Dernière collecte complète : ${new Date(updRes.updatedAt).toLocaleString('fr-FR', {dateStyle:'medium', timeStyle:'short'})}`
-      : 'Mise à jour continue — collecte en cours.';
+    // fraicheur = le plus recent des horodatages publies (cours toutes les heures en semaine, operations, collecte complete)
+    const stamps = [updRes && updRes.updatedAt, priceRes && priceRes.updatedAt, ACTIONS_UPDATED].filter(Boolean).map(x => new Date(x)).filter(d => !isNaN(d));
+    LAST_DATA_TIME = stamps.length ? new Date(Math.max(...stamps.map(d => d.getTime()))) : null;
+    LOADED_AT = Date.now();
+    renderFreshness();
   } catch(e){ document.getElementById('lastUpdate').textContent = 'Données pas encore disponibles.'; }
   renderAll();
 }
+// la page reste souvent ouverte des jours : on recharge les donnees toutes les 5 min et au retour sur l'onglet
+function refreshIfIdle(){
+  const a = document.activeElement;
+  if(a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.tagName === 'SELECT')) return;   // ne pas couper une saisie
+  loadData();
+}
+setInterval(refreshIfIdle, 5 * 60 * 1000);
+setInterval(renderFreshness, 60 * 1000);
+document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'visible' && Date.now() - LOADED_AT > 60 * 1000) refreshIfIdle(); });
 
 /* ---------- Operations sur titres (splits, regroupements, dividendes speciaux, scissions) ---------- */
 const EV_LABEL = {split:'Split', reverse_split:'Regroupement', stock_dividend:'Div. en actions', special_dividend:'Dividende spécial', spinoff:'Scission'};

@@ -10,6 +10,8 @@ on:
     - cron: "15 6 * * *"     # update_dividends.py -- planificateur Alpha Vantage, tous les jours
     - cron: "0 7 * * 1"      # collect_data.py --earnings -- calendrier resultats, chaque lundi
     - cron: "0 * * * 1-5"    # collect_data.py --prices -- cours, toutes les heures en semaine
+    - cron: "30 12 * * 1-5"  # filet Yahoo + operations sur titres, avant l'ouverture de New York (annonces de la veille au soir / du matin)
+    - cron: "30 20 * * 1-5"  # idem apres la cloture (annonces de resultats et de dividendes de la journee)
   workflow_dispatch:
     inputs:
       task:
@@ -44,6 +46,7 @@ jobs:
               "15 6 * * *")  echo "task=dividends" >> "$GITHUB_OUTPUT" ;;
               "0 7 * * 1")   echo "task=earnings"  >> "$GITHUB_OUTPUT" ;;
               "0 * * * 1-5") echo "task=prices"    >> "$GITHUB_OUTPUT" ;;
+              "30 12 * * 1-5"|"30 20 * * 1-5") echo "task=upcoming" >> "$GITHUB_OUTPUT" ;;
               *)             echo "task=all"       >> "$GITHUB_OUTPUT" ;;
             esac
           fi
