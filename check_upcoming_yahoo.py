@@ -157,7 +157,11 @@ def main():
     names = {t["ticker"]: t["name"] for t in tickers}
     state = load_json(os.path.join(OUT_DIR, "dividend_state.json"), {})
     divs = load_json(os.path.join(OUT_DIR, "dividends.json"), [])
-    by_ticker = {d["ticker"]: d for d in divs}
+    # Lignes saisies a la main (src "manual") : jamais modifiees ni supprimees par ce script, et plusieurs
+    # lignes par titre sont possibles (dividende special + dividende regulier, ex. FSK le 01/12 et le 16/12).
+    frozen = [d for d in divs if d.get("src") == "manual"]
+    frozen_keys = {(d["ticker"], d["exDate"]) for d in frozen}
+    by_ticker = {d["ticker"]: d for d in divs if d.get("src") != "manual"}
 
     today = datetime.now(timezone.utc).date()
     horizon = today + timedelta(days=horizon_days)
@@ -179,6 +183,9 @@ def main():
             continue
         ex, amt, pay, px, rate = got
         if ex < today or ex > horizon:
+            continue
+        if (tk, ex.isoformat()) in frozen_keys:
+            same += 1  # date deja saisie a la main : on n'y touche pas
             continue
         cur = by_ticker.get(tk)
         st = state.get(tk, {})
@@ -275,7 +282,8 @@ def main():
         print(f"\n  [!] Montant VARIABLE (a verifier a la main) : {', '.join(sorted(nvar))}")
 
     if not dry:
-        save_json(os.path.join(OUT_DIR, "dividends.json"), list(by_ticker.values()))
+        out = [d for d in by_ticker.values() if (d["ticker"], d["exDate"]) not in frozen_keys] + frozen
+        save_json(os.path.join(OUT_DIR, "dividends.json"), out)
         save_json(os.path.join(OUT_DIR, "dividend_state.json"), state)
         print("\nEcrit : dividends.json + dividend_state.json")
 

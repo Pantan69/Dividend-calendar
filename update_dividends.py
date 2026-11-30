@@ -176,7 +176,10 @@ def main():
 
     print(f"=== {len(todays_batch)} tickers interroges aujourd'hui (sur {len(queue)} candidats) ===")
 
-    dividends_by_ticker = {d["ticker"]: d for d in dividends_public}
+    # Lignes saisies a la main (src "manual") : conservees telles quelles, plusieurs par titre possibles.
+    frozen = [d for d in dividends_public if d.get("src") == "manual"]
+    frozen_keys = {(d["ticker"], d["exDate"]) for d in frozen}
+    dividends_by_ticker = {d["ticker"]: d for d in dividends_public if d.get("src") != "manual"}
 
     for i, symbol in enumerate(todays_batch):
         print(f"[Alpha Vantage] {i+1}/{len(todays_batch)} {symbol}")
@@ -205,7 +208,7 @@ def main():
             st["nextCheckNotBefore"] = (most_recent_date + timedelta(days=max(gap - SAFETY_BUFFER_DAYS, 1))).isoformat()
 
             # Si la date la plus recente est encore a venir (pas depassee), on la publie
-            if most_recent_date >= today:
+            if most_recent_date >= today and (symbol, most_recent_date.isoformat()) not in frozen_keys:
                 dividends_by_ticker[symbol] = {
                     "ticker": symbol,
                     "name": all_tickers.get(symbol, symbol),
@@ -220,7 +223,8 @@ def main():
     # site les affiche grisees une fois la date ex-div passee, au lieu de les faire disparaitre).
 
     save_json(os.path.join(OUT_DIR, "dividend_state.json"), state)
-    save_json(os.path.join(OUT_DIR, "dividends.json"), list(dividends_by_ticker.values()))
+    out = [d for d in dividends_by_ticker.values() if (d["ticker"], d["exDate"]) not in frozen_keys] + frozen
+    save_json(os.path.join(OUT_DIR, "dividends.json"), out)
     save_json(os.path.join(OUT_DIR, "av_queue_overflow.json"), tomorrows_overflow)
 
     print(f"\n=== Termine : {len(dividends_by_ticker)} dividendes publies (a venir + historique), {len(tomorrows_overflow)} reportes a demain ===")
