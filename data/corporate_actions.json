@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:36:53+00:00",
+  "updatedAt": "2026-11-30T14:53:15+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -166,6 +166,28 @@
       "detail": "Dividende en actions 5%",
       "src": "manual",
       "source": "Calendrier Nasdaq consulté à la main le 11/11/2026",
+      "inUniverse": false,
+      "etf": false
+    },
+    {
+      "ticker": "SITM",
+      "name": "SiTime Corporation",
+      "type": "split",
+      "date": "2026-12-07",
+      "detail": "Split 3 pour 1 (record 03/12, cours ajusté dès le 07/12 ; cours actuel ≈ 436 $)",
+      "src": "manual",
+      "source": "communiqué T3 SiTime, via recherche",
+      "inUniverse": false,
+      "etf": false
+    },
+    {
+      "ticker": "RC",
+      "name": "Ready Capital Corp",
+      "type": "reverse_split",
+      "date": "2026-12-08",
+      "detail": "Regroupement 1 pour 10 (effectif le 07/12 à 17h, cours ajusté le 08/12 ; cours actuel ≈ 0,59 $)",
+      "src": "manual",
+      "source": "8-K du 23/11, via recherche",
       "inUniverse": false,
       "etf": false
     },
