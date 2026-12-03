@@ -5403,5 +5403,14 @@
     "typicalGapDays": 91,
     "nextCheckNotBefore": "2027-02-22",
     "yahooUpcomingAt": "2026-11-26"
+  },
+  "KSPI": {
+    "lastChecked": "2026-12-03",
+    "frequencyClass": "trimestriel",
+    "typicalGapDays": 91,
+    "lastExDate": "2026-12-10",
+    "lastAmount": 2.149,
+    "nextCheckNotBefore": "2027-03-01",
+    "yahooHistoryAt": "2026-12-03"
   }
 }

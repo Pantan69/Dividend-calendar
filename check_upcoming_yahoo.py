@@ -42,6 +42,10 @@ VARIABLE_CV = 0.12  # ecart-type / moyenne des derniers versements au-dela duque
 # Payeurs dont le montant change a chaque versement (royalties/minerals, MLP, armateurs, ADR chinois a
 # dividende annuel/semestriel, etc.) : jamais fiable sans confirmation, donc toujours "variable" tant
 # que ni Nasdaq ni une verification manuelle n'a confirme le montant.
+# Yahoo annonce pour ces titres un detachement qui n'existe pas : METC (classe A) ne verse plus de dividende en
+# especes, le dividende trimestriel du 8-K ne concerne que la classe B (METCB). Ne jamais publier.
+NO_CASH_DIVIDEND = {"METC"}
+
 KNOWN_VARIABLE = {
     "BSM", "DMLP", "ARLP", "SBR", "KRP", "VNOM", "TPL", "INSW", "FRO", "TRMD", "ZIM", "DHT", "STNG", "TNK", "NAT",
     "EDU", "JD", "BABA", "VIPS", "BEKE", "NTES", "TME", "FUTU", "PDD", "BIDU", "YUMC", "ZTO", "TAL", "ATHM",
@@ -183,6 +187,8 @@ def main():
             continue
         ex, amt, pay, px, rate = got
         if ex < today or ex > horizon:
+            continue
+        if tk in NO_CASH_DIVIDEND:
             continue
         if (tk, ex.isoformat()) in frozen_keys:
             same += 1  # date deja saisie a la main : on n'y touche pas
