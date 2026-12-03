@@ -792,12 +792,12 @@
     "lastChecked": "2026-10-09",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 100,
-    "lastExDate": "2026-10-29",
-    "lastAmount": 0.24,
-    "nextCheckNotBefore": "2027-01-27",
+    "lastExDate": "2027-01-20",
+    "lastAmount": 0.25,
+    "nextCheckNotBefore": "2027-04-20",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 25,
-    "yahooUpcomingAt": "2026-10-09"
+    "yahooUpcomingAt": "2026-12-03"
   },
   "CAT": {
     "lastChecked": "2026-10-15",
@@ -2892,11 +2892,12 @@
     "lastChecked": "2026-10-02",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
-    "lastExDate": "2026-10-09",
-    "lastAmount": 0.87,
-    "nextCheckNotBefore": "2026-12-29",
+    "lastExDate": "2027-01-08",
+    "lastAmount": 1.0,
+    "nextCheckNotBefore": "2027-03-30",
     "yahooHistoryAt": "2026-08-17",
-    "yahooHistoryDepth": 40
+    "yahooHistoryDepth": 40,
+    "yahooUpcomingAt": "2026-12-03"
   },
   "VNOM": {
     "lastChecked": "2026-11-04",
