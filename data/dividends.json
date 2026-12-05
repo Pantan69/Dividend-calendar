@@ -84,10 +84,12 @@
   {
     "ticker": "GD",
     "name": "General Dynamics Corporation",
-    "exDate": "2026-10-09",
+    "exDate": "2027-01-15",
     "amount": 1.59,
     "price": 377.11,
-    "pct": 0.4216
+    "pct": 0.4216,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "GFS",
@@ -216,7 +218,7 @@
   {
     "ticker": "JJSF",
     "name": "J & J Snack Foods Corp. - Common Stock",
-    "exDate": "2026-09-15",
+    "exDate": "2026-12-15",
     "amount": 0.8,
     "price": 93.23,
     "pct": 0.8581
@@ -636,7 +638,7 @@
   {
     "ticker": "PLD",
     "name": "Prologis Inc",
-    "exDate": "2026-09-16",
+    "exDate": "2026-12-16",
     "amount": 1.07,
     "price": 128.37,
     "pct": 0.8335
@@ -702,8 +704,8 @@
   {
     "ticker": "TKO",
     "name": "TKO Group Holdings",
-    "exDate": "2026-09-15",
-    "amount": 0.79,
+    "exDate": "2026-12-15",
+    "amount": 0.8,
     "price": 208.37,
     "pct": 0.3791
   },
@@ -784,7 +786,7 @@
   {
     "ticker": "VICI",
     "name": "VICI Properties",
-    "exDate": "2026-09-17",
+    "exDate": "2026-12-16",
     "amount": 0.46,
     "price": 24.68,
     "pct": 1.8639
@@ -836,7 +838,7 @@
   {
     "ticker": "NDSN",
     "name": "Nordson Corporation",
-    "exDate": "2026-09-10",
+    "exDate": "2026-12-17",
     "amount": 0.94,
     "price": 336.23,
     "pct": 0.2796
@@ -918,7 +920,7 @@
   {
     "ticker": "META",
     "name": "Meta Platforms",
-    "exDate": "2026-09-21",
+    "exDate": "2026-12-14",
     "amount": 0.525,
     "price": 625.7,
     "pct": 0.0839
@@ -972,7 +974,7 @@
   {
     "ticker": "ES",
     "name": "Eversource Energy (D/B/A) Common Stock",
-    "exDate": "2026-09-21",
+    "exDate": "2026-12-14",
     "amount": 0.7875,
     "price": 72.25,
     "pct": 1.09
@@ -1482,10 +1484,12 @@
   {
     "ticker": "GEHC",
     "name": "GE HealthCare Technologies",
-    "exDate": "2026-10-23",
+    "exDate": "2027-01-15",
     "amount": 0.04,
     "price": 84.09,
-    "pct": 0.0476
+    "pct": 0.0476,
+    "src": "yahoo",
+    "amountSrc": "declared"
   },
   {
     "ticker": "NVT",
@@ -1639,9 +1643,9 @@
   {
     "ticker": "MSFT",
     "name": "Microsoft Corporation - Common Stock",
-    "exDate": "2026-11-19",
+    "exDate": "2027-02-18",
     "amount": 0.98,
-    "price": 450,
+    "price": 450.0,
     "pct": 0.2178,
     "src": "yahoo",
     "amountSrc": "declared"
@@ -1679,11 +1683,12 @@
   {
     "ticker": "RY",
     "name": "Royal Bank Of Canada Common Stock",
-    "exDate": "2026-10-26",
-    "amount": 1.249,
+    "exDate": "2027-01-26",
+    "amount": 1.325,
     "price": 189.5,
-    "pct": 0.6591,
-    "src": "yahoo"
+    "pct": 0.6992,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "SPGI",
