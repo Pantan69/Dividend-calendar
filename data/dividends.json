@@ -210,8 +210,8 @@
   {
     "ticker": "IRDM",
     "name": "Iridium Communications",
-    "exDate": "2026-09-15",
-    "amount": 0.15,
+    "exDate": "2026-12-15",
+    "amount": 0.16,
     "price": 45.72,
     "pct": 0.3281
   },
@@ -374,7 +374,7 @@
   {
     "ticker": "MDT",
     "name": "Medtronic PLC",
-    "exDate": "2026-09-25",
+    "exDate": "2026-12-23",
     "amount": 0.72,
     "price": 94.06,
     "pct": 0.7655
@@ -534,7 +534,7 @@
   {
     "ticker": "CRM",
     "name": "Salesforce",
-    "exDate": "2026-09-17",
+    "exDate": "2026-12-17",
     "amount": 0.44,
     "price": 180.23,
     "pct": 0.2441
@@ -582,10 +582,10 @@
   {
     "ticker": "ECL",
     "name": "Ecolab Inc. Common Stock",
-    "exDate": "2026-09-15",
-    "amount": 0.73,
+    "exDate": "2026-12-15",
+    "amount": 0.83,
     "price": 313.33,
-    "pct": 0.233
+    "pct": 0.2649
   },
   {
     "ticker": "HOG",
@@ -686,10 +686,10 @@
   {
     "ticker": "SBR",
     "name": "Sabine Royalty Trust",
-    "exDate": "2026-11-16",
-    "amount": 0.36039,
+    "exDate": "2026-12-15",
+    "amount": 0.42394,
     "price": 60.32,
-    "pct": 0.5975
+    "pct": 0.6231
   },
   {
     "ticker": "TECK",
@@ -1102,10 +1102,12 @@
   {
     "ticker": "CURB",
     "name": "Curbline Properties Corp. Common Stock",
-    "exDate": "2026-09-29",
+    "exDate": "2026-12-22",
     "amount": 0.17,
     "price": 29.34,
-    "pct": 0.5794
+    "pct": 0.5794,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "BXP",
@@ -1172,10 +1174,12 @@
   {
     "ticker": "AMT",
     "name": "American Tower Corp",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-29",
     "amount": 1.79,
     "price": 187.78,
-    "pct": 0.9532
+    "pct": 0.9532,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "A",
@@ -1400,10 +1404,12 @@
   {
     "ticker": "AXP",
     "name": "American Express Company",
-    "exDate": "2026-10-09",
+    "exDate": "2027-01-08",
     "amount": 0.95,
     "price": 309.04,
-    "pct": 0.3074
+    "pct": 0.3074,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "GIS",
@@ -1452,10 +1458,12 @@
   {
     "ticker": "OC",
     "name": "Owens Corning Inc",
-    "exDate": "2026-10-19",
-    "amount": 0.79,
+    "exDate": "2027-01-04",
+    "amount": 0.83,
     "price": 123.09,
-    "pct": 0.6418
+    "pct": 0.6743,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "APA",
@@ -1575,11 +1583,12 @@
   {
     "ticker": "GGG",
     "name": "Graco Inc",
-    "exDate": "2026-10-19",
-    "amount": 0.295,
+    "exDate": "2027-01-15",
+    "amount": 0.31,
     "price": 72.85,
-    "pct": 0.4049,
-    "src": "yahoo"
+    "pct": 0.4255,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "GRMN",
@@ -1751,11 +1760,12 @@
   {
     "ticker": "VZ",
     "name": "Verizon Communications Inc. Common Stock",
-    "exDate": "2026-10-09",
+    "exDate": "2027-01-08",
     "amount": 0.7075,
     "price": 48.45,
     "pct": 1.4603,
-    "src": "yahoo"
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "WMT",
@@ -2561,7 +2571,7 @@
   {
     "ticker": "AWK",
     "name": "American Water Works Company,",
-    "exDate": "2026-11-12",
+    "exDate": "2027-02-09",
     "amount": 0.895,
     "price": 157.04,
     "pct": 0.5699,
