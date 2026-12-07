@@ -213,7 +213,7 @@
     "exDate": "2026-12-15",
     "amount": 0.16,
     "price": 45.72,
-    "pct": 0.3281
+    "pct": 0.35
   },
   {
     "ticker": "JJSF",
@@ -689,7 +689,7 @@
     "exDate": "2026-12-15",
     "amount": 0.42394,
     "price": 60.32,
-    "pct": 0.6231
+    "pct": 0.7028
   },
   {
     "ticker": "TECK",
@@ -707,7 +707,7 @@
     "exDate": "2026-12-15",
     "amount": 0.8,
     "price": 208.37,
-    "pct": 0.3791
+    "pct": 0.3839
   },
   {
     "ticker": "TMO",
@@ -1654,7 +1654,7 @@
     "name": "Microsoft Corporation - Common Stock",
     "exDate": "2027-02-18",
     "amount": 0.98,
-    "price": 450.0,
+    "price": 450,
     "pct": 0.2178,
     "src": "yahoo",
     "amountSrc": "declared"
