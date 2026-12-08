@@ -896,7 +896,7 @@
     "name": "Canadian Natural Resources Limited Common Stock",
     "exDate": "2026-12-15",
     "amount": 0.435,
-    "price": 47,
+    "price": 47.0,
     "pct": 0.9255,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2573,7 +2573,7 @@
     "name": "American Water Works Company,",
     "exDate": "2027-02-09",
     "amount": 0.895,
-    "price": 159,
+    "price": 159.0,
     "pct": 0.5629,
     "src": "yahoo",
     "amountSrc": "estimate"
