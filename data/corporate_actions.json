@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:46:23+00:00",
+  "updatedAt": "2026-12-09T05:02:28+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -111,17 +111,6 @@
       "source": "Calendrier Nasdaq consulté à la main le 11/11/2026",
       "inUniverse": true,
       "etf": false
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corp",
-      "type": "special_dividend",
-      "date": "2026-11-24",
-      "amount": 30.0,
-      "pct": 2.7478,
-      "detail": "Dividende nettement supérieur à l'habituel (30.0 $ contre environ 1.47 $)",
-      "inUniverse": true,
-      "src": "auto"
     },
     {
       "ticker": "ACNB",
