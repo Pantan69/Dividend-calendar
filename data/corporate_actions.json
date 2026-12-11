@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:40:48+00:00",
+  "updatedAt": "2026-12-11T06:06:37+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -118,7 +118,7 @@
       "type": "special_dividend",
       "date": "2026-12-01",
       "amount": 1.21,
-      "pct": 1.9237,
+      "pct": 1.9556,
       "detail": "Dividende de 1,21 $ dont 0,75 $ spécial (0,46 $ régulier)",
       "src": "manual",
       "inUniverse": true,
@@ -179,6 +179,17 @@
       "source": "8-K du 23/11, via recherche",
       "inUniverse": false,
       "etf": false
+    },
+    {
+      "ticker": "PCAR",
+      "name": "PACCAR Inc",
+      "type": "special_dividend",
+      "date": "2026-12-18",
+      "amount": 1.8,
+      "pct": 1.6862,
+      "detail": "Dividende nettement supérieur à l'habituel (1.8 $ contre environ 0.35 $)",
+      "inUniverse": true,
+      "src": "auto"
     },
     {
       "ticker": "B",

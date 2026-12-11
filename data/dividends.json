@@ -1012,10 +1012,12 @@
   {
     "ticker": "USB",
     "name": "U.S. Bancorp Common Stock",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-31",
     "amount": 0.54,
     "price": 53.42,
-    "pct": 1.0109
+    "pct": 1.0109,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "XRX",
@@ -1036,10 +1038,12 @@
   {
     "ticker": "YORW",
     "name": "The York Water Company - Common Stock",
-    "exDate": "2026-09-30",
-    "amount": 0.228,
+    "exDate": "2026-12-31",
+    "amount": 0.2372,
     "price": 31.48,
-    "pct": 0.7243
+    "pct": 0.7535,
+    "src": "yahoo",
+    "amountSrc": "declared"
   },
   {
     "ticker": "ARES",
@@ -1072,10 +1076,12 @@
   {
     "ticker": "DHR",
     "name": "Danaher Corporation",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-23",
     "amount": 0.4,
     "price": 222.15,
-    "pct": 0.1801
+    "pct": 0.1801,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "IIPR",
@@ -1088,10 +1094,12 @@
   {
     "ticker": "BMY",
     "name": "Bristol-Myers Squibb Company",
-    "exDate": "2026-10-02",
+    "exDate": "2026-12-31",
     "amount": 0.63,
-    "price": 61,
-    "pct": 1.0328
+    "price": 61.0,
+    "pct": 1.0328,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "RGLD",
@@ -1222,18 +1230,22 @@
   {
     "ticker": "JPM",
     "name": "JP MORGAN CHASE",
-    "exDate": "2026-10-06",
+    "exDate": "2027-01-06",
     "amount": 1.65,
     "price": 303.18,
-    "pct": 0.5442
+    "pct": 0.5442,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "FITB",
     "name": "Fifth Third Bancorp",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-31",
     "amount": 0.42,
     "price": 47.05,
-    "pct": 0.8927
+    "pct": 0.8927,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "PCG",
@@ -1320,10 +1332,12 @@
   {
     "ticker": "BKE",
     "name": "Buckle Inc",
-    "exDate": "2026-10-15",
+    "exDate": "2027-01-15",
     "amount": 0.35,
     "price": 40.18,
-    "pct": 0.8711
+    "pct": 0.8711,
+    "src": "yahoo",
+    "amountSrc": "variable"
   },
   {
     "ticker": "GE",
@@ -1476,10 +1490,12 @@
   {
     "ticker": "APA",
     "name": "APA Corporation",
-    "exDate": "2026-10-22",
+    "exDate": "2027-01-22",
     "amount": 0.25,
     "price": 43.58,
-    "pct": 0.5737
+    "pct": 0.5737,
+    "src": "yahoo",
+    "amountSrc": "declared"
   },
   {
     "ticker": "GEV",
@@ -1680,10 +1696,10 @@
   {
     "ticker": "PCAR",
     "name": "PACCAR Inc",
-    "exDate": "2026-11-10",
-    "amount": 0.35,
+    "exDate": "2026-12-18",
+    "amount": 1.8,
     "price": 106.75,
-    "pct": 0.3279,
+    "pct": 1.6862,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1740,7 +1756,7 @@
   {
     "ticker": "TJX",
     "name": "TJX Companies",
-    "exDate": "2026-11-12",
+    "exDate": "2027-02-11",
     "amount": 0.48,
     "price": 133.01,
     "pct": 0.3609,
@@ -2657,10 +2673,10 @@
   {
     "ticker": "AMGN",
     "name": "Amgen Inc",
-    "exDate": "2026-11-20",
-    "amount": 2.52,
+    "exDate": "2027-02-12",
+    "amount": 2.64,
     "price": 471.67,
-    "pct": 0.5343,
+    "pct": 0.5597,
     "src": "yahoo",
     "amountSrc": "declared"
   },
