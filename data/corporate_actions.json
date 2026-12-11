@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:34:39+00:00",
+  "updatedAt": "2026-12-11T23:29:30+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -118,7 +118,7 @@
       "type": "special_dividend",
       "date": "2026-12-01",
       "amount": 1.21,
-      "pct": 1.9556,
+      "pct": 1.9872,
       "detail": "Dividende de 1,21 $ dont 0,75 $ spécial (0,46 $ régulier)",
       "src": "manual",
       "inUniverse": true,
@@ -186,7 +186,7 @@
       "type": "special_dividend",
       "date": "2026-12-18",
       "amount": 1.8,
-      "pct": 1.6862,
+      "pct": 1.6687,
       "detail": "Dividende nettement supérieur à l'habituel (1.8 $ contre environ 0.35 $)",
       "inUniverse": true,
       "src": "auto"
