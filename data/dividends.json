@@ -696,7 +696,7 @@
     "name": "Teck Resources Ltd Class B",
     "exDate": "2026-12-15",
     "amount": 0.0888,
-    "price": 54,
+    "price": 54.0,
     "pct": 0.1644,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -984,7 +984,7 @@
   {
     "ticker": "MPWR",
     "name": "Monolithic Power Systems Inc.",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-31",
     "amount": 2.0,
     "price": 1361.21,
     "pct": 0.1469
@@ -1210,7 +1210,7 @@
   {
     "ticker": "CHH",
     "name": "Choice Hotels International",
-    "exDate": "2026-10-01",
+    "exDate": "2027-01-04",
     "amount": 0.2875,
     "price": 125.11,
     "pct": 0.2298
@@ -1246,8 +1246,8 @@
   {
     "ticker": "PCG",
     "name": "PG&E CORP",
-    "exDate": "2026-09-30",
-    "amount": 0.05,
+    "exDate": "2026-12-31",
+    "amount": 0.075,
     "price": 13.59,
     "pct": 0.3679
   },
@@ -1406,7 +1406,7 @@
     "name": "EOG Resources",
     "exDate": "2027-01-15",
     "amount": 1.1,
-    "price": 140,
+    "price": 140.0,
     "pct": 0.7857,
     "src": "yahoo",
     "amountSrc": "estimate"
