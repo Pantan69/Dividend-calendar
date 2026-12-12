@@ -51,9 +51,9 @@
     "ticker": "CP",
     "name": "Canadian Pacific Kansas City",
     "exDate": "2026-12-31",
-    "amount": 0.190721,
+    "amount": 0.185,
     "price": 90.12,
-    "pct": 0.2116,
+    "pct": 0.2053,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1067,9 +1067,9 @@
     "ticker": "PGR",
     "name": "Progressive Corp",
     "exDate": "2027-01-07",
-    "amount": 0.854167,
+    "amount": 1.158333,
     "price": 223.23,
-    "pct": 0.3826,
+    "pct": 0.5189,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -1442,10 +1442,12 @@
   {
     "ticker": "CL",
     "name": "Colgate-Palmolive Company Common Stock",
-    "exDate": "2026-10-20",
+    "exDate": "2027-01-21",
     "amount": 0.53,
-    "price": 97.37,
-    "pct": 0.5443
+    "price": 96.65,
+    "pct": 0.5484,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "MU",
@@ -1762,10 +1764,10 @@
   {
     "ticker": "TMUS",
     "name": "T-Mobile US",
-    "exDate": "2026-11-25",
+    "exDate": "2027-02-25",
     "amount": 1.17,
-    "price": 160.3,
-    "pct": 0.7299,
+    "price": 158.27,
+    "pct": 0.7392,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1909,10 +1911,12 @@
   {
     "ticker": "WDFC",
     "name": "WD-40 Company - Common Stock",
-    "exDate": "2026-10-19",
-    "amount": 1.02,
-    "price": 227.04,
-    "pct": 0.4493
+    "exDate": "2027-01-15",
+    "amount": 1.07,
+    "price": 226.8,
+    "pct": 0.4718,
+    "src": "yahoo",
+    "amountSrc": "declared"
   },
   {
     "ticker": "ZTS",
@@ -3933,6 +3937,26 @@
     "amount": 0.26,
     "price": 366.52,
     "pct": 0.0709,
+    "src": "yahoo",
+    "amountSrc": "estimate"
+  },
+  {
+    "ticker": "BIDU",
+    "name": "Baidu Inc",
+    "exDate": "2026-12-31",
+    "amount": 0.22,
+    "price": 65.84,
+    "pct": 0.3341,
+    "src": "yahoo",
+    "amountSrc": "variable"
+  },
+  {
+    "ticker": "NLY",
+    "name": "Annaly Capital Management, Inc.",
+    "exDate": "2026-12-31",
+    "amount": 0.75,
+    "price": 17.66,
+    "pct": 4.2469,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
