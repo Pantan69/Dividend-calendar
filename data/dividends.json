@@ -696,7 +696,7 @@
     "name": "Teck Resources Ltd Class B",
     "exDate": "2026-12-15",
     "amount": 0.0888,
-    "price": 54.0,
+    "price": 54,
     "pct": 0.1644,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -1251,7 +1251,7 @@
     "exDate": "2026-12-31",
     "amount": 0.075,
     "price": 13.59,
-    "pct": 0.3679
+    "pct": 0.5519
   },
   {
     "ticker": "STWD",
@@ -1410,7 +1410,7 @@
     "name": "EOG Resources",
     "exDate": "2027-01-15",
     "amount": 1.1,
-    "price": 140.0,
+    "price": 140,
     "pct": 0.7857,
     "src": "yahoo",
     "amountSrc": "estimate"
