@@ -630,10 +630,12 @@
   {
     "ticker": "PKG",
     "name": "Packaging Corp of America",
-    "exDate": "2026-09-15",
+    "exDate": "2026-12-28",
     "amount": 1.5,
     "price": 233.57,
-    "pct": 0.6422
+    "pct": 0.6422,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "PLD",
@@ -958,10 +960,12 @@
   {
     "ticker": "ORCL",
     "name": "Oracle Corporation Common Stock",
-    "exDate": "2026-10-09",
+    "exDate": "2027-01-08",
     "amount": 0.5,
     "price": 108.32,
-    "pct": 0.4616
+    "pct": 0.4616,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "CW",
@@ -1322,10 +1326,12 @@
   {
     "ticker": "ABT",
     "name": "Abbott Laboratories Common Stock",
-    "exDate": "2026-10-15",
-    "amount": 0.63,
+    "exDate": "2027-01-15",
+    "amount": 0.67,
     "price": 103.45,
-    "pct": 0.609
+    "pct": 0.6477,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "BKE",
@@ -2573,7 +2579,7 @@
   {
     "ticker": "LLY",
     "name": "Eli Lilly and Company Common Stock",
-    "exDate": "2026-11-13",
+    "exDate": "2027-02-12",
     "amount": 1.73,
     "price": 1347.48,
     "pct": 0.1284,

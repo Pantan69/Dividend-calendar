@@ -58,11 +58,12 @@
     "lastChecked": "2026-10-24",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
-    "lastExDate": "2026-10-15",
-    "lastAmount": 0.63,
-    "nextCheckNotBefore": "2027-01-04",
+    "lastExDate": "2027-01-15",
+    "lastAmount": 0.67,
+    "nextCheckNotBefore": "2027-04-06",
     "yahooHistoryAt": "2026-08-17",
-    "yahooHistoryDepth": 40
+    "yahooHistoryDepth": 40,
+    "yahooUpcomingAt": "2026-12-16"
   },
   "ACGL": {
     "lastChecked": "2026-09-08",
@@ -2824,12 +2825,12 @@
     "lastChecked": "2026-08-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
-    "lastExDate": "2026-11-13",
+    "lastExDate": "2027-02-12",
     "lastAmount": 1.73,
-    "nextCheckNotBefore": "2027-02-02",
+    "nextCheckNotBefore": "2027-05-04",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "yahooUpcomingAt": "2026-11-13"
+    "yahooUpcomingAt": "2026-12-16"
   },
   "LMT": {
     "lastChecked": "2026-10-25",
@@ -3586,12 +3587,13 @@
   "ORCL": {
     "frequencyClass": "trimestriel",
     "typicalGapDays": 83,
-    "lastExDate": "2026-10-09",
+    "lastExDate": "2027-01-08",
     "lastAmount": 0.5,
-    "nextCheckNotBefore": "2026-12-21",
+    "nextCheckNotBefore": "2027-03-22",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "lastChecked": "2026-12-16"
+    "lastChecked": "2026-12-16",
+    "yahooUpcomingAt": "2026-12-16"
   },
   "OTIS": {
     "frequencyClass": "trimestriel",
@@ -3790,12 +3792,13 @@
   "PKG": {
     "frequencyClass": "trimestriel",
     "typicalGapDays": 92,
-    "lastExDate": "2026-09-15",
+    "lastExDate": "2026-12-28",
     "lastAmount": 1.5,
-    "nextCheckNotBefore": "2026-12-06",
+    "nextCheckNotBefore": "2027-03-20",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "lastChecked": "2026-12-16"
+    "lastChecked": "2026-12-16",
+    "yahooUpcomingAt": "2026-12-16"
   },
   "PLD": {
     "frequencyClass": "trimestriel",
