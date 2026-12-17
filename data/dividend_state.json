@@ -76,7 +76,7 @@
     "yahooHistoryDepth": 1
   },
   "ACN": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2026-10-13",
@@ -226,7 +226,7 @@
     "yahooUpcomingAt": "2026-12-17"
   },
   "ALC": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "mensuel",
     "typicalGapDays": 1,
     "lastExDate": "2026-05-06",
@@ -530,7 +530,7 @@
     "yahooUpcomingAt": "2026-11-26"
   },
   "BC": {
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 50,
     "lastExDate": "2026-11-24",
@@ -540,7 +540,7 @@
     "yahooHistoryDepth": 40
   },
   "BE": {
-    "lastChecked": "2026-12-16"
+    "lastChecked": "2026-12-17"
   },
   "BEKE": {
     "lastChecked": "2026-07-30",
@@ -553,7 +553,7 @@
     "yahooHistoryDepth": 4
   },
   "BEN": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2026-09-30",
@@ -743,7 +743,7 @@
     "yahooHistoryDepth": 40
   },
   "BXP": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2026-09-30",
@@ -810,12 +810,12 @@
     "lastChecked": "2026-10-15",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
-    "lastExDate": "2026-10-26",
+    "lastExDate": "2027-01-22",
     "lastAmount": 1.63,
-    "nextCheckNotBefore": "2027-01-15",
+    "nextCheckNotBefore": "2027-04-13",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "yahooUpcomingAt": "2026-10-22"
+    "yahooUpcomingAt": "2026-12-17"
   },
   "CATY": {
     "lastChecked": "2026-11-17",
@@ -1219,7 +1219,7 @@
     "yahooUpcomingAt": "2026-11-15"
   },
   "CSGS": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 93,
     "lastExDate": "2026-03-18",
@@ -1346,7 +1346,7 @@
     "yahooUpcomingAt": "2026-12-04"
   },
   "DAL": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 77,
     "lastExDate": "2026-10-15",
@@ -1548,7 +1548,7 @@
     "yahooUpcomingAt": "2026-12-15"
   },
   "EA": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2026-05-27",
@@ -1860,12 +1860,12 @@
     "yahooUpcomingAt": "2026-10-14"
   },
   "FCX": {
-    "lastChecked": "2026-09-26",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
-    "typicalGapDays": 91,
-    "lastExDate": "2026-10-15",
+    "typicalGapDays": 92,
+    "lastExDate": "2027-01-15",
     "lastAmount": 0.15,
-    "nextCheckNotBefore": "2027-01-04",
+    "nextCheckNotBefore": "2027-04-07",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 30
   },
@@ -1881,7 +1881,7 @@
     "yahooUpcomingAt": "2026-11-30"
   },
   "FDX": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 84,
     "lastExDate": "2026-09-14",
@@ -2094,7 +2094,7 @@
     "yahooUpcomingAt": "2026-11-03"
   },
   "GIS": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2027-01-11",
@@ -2235,12 +2235,12 @@
     "yahooUpcomingAt": "2026-11-22"
   },
   "HEI": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "semestriel",
-    "typicalGapDays": 179,
-    "lastExDate": "2026-07-01",
-    "lastAmount": 0.13,
-    "nextCheckNotBefore": "2026-12-17",
+    "typicalGapDays": 188,
+    "lastExDate": "2027-01-05",
+    "lastAmount": 0.14,
+    "nextCheckNotBefore": "2027-07-02",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 20
   },
@@ -2267,7 +2267,7 @@
     "yahooUpcomingAt": "2026-12-11"
   },
   "HON": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 46,
     "lastExDate": "2026-11-13",
@@ -2385,7 +2385,7 @@
     "yahooUpcomingAt": "2026-12-15"
   },
   "KVUE": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2026-09-21",
@@ -2440,14 +2440,15 @@
     "yahooUpcomingAt": "2026-11-27"
   },
   "IIPR": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
-    "typicalGapDays": 91,
-    "lastExDate": "2026-09-30",
+    "typicalGapDays": 92,
+    "lastExDate": "2026-12-31",
     "lastAmount": 1.9,
-    "nextCheckNotBefore": "2026-12-20",
+    "nextCheckNotBefore": "2027-03-23",
     "yahooHistoryAt": "2026-08-17",
-    "yahooHistoryDepth": 37
+    "yahooHistoryDepth": 37,
+    "yahooUpcomingAt": "2026-12-17"
   },
   "INFY": {
     "lastChecked": "2026-12-15",
@@ -2714,7 +2715,7 @@
     "yahooUpcomingAt": "2026-11-17"
   },
   "KMI": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 49,
     "lastExDate": "2026-11-02",
@@ -2826,7 +2827,7 @@
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
     "lastExDate": "2027-02-12",
-    "lastAmount": 1.73,
+    "lastAmount": 1.99,
     "nextCheckNotBefore": "2027-05-04",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
@@ -2930,7 +2931,7 @@
     "yahooHistoryDepth": 40
   },
   "ETR": {
-    "lastChecked": "2026-11-03",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "trimestriel",
     "typicalGapDays": 60,
     "lastExDate": "2026-11-13",
@@ -3318,7 +3319,7 @@
     "nextCheckNotBefore": "2027-03-08",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "yahooUpcomingAt": "2026-12-05"
   },
   "NEE": {
@@ -3477,7 +3478,7 @@
     "nextCheckNotBefore": "2026-12-25",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 19,
-    "lastChecked": "2026-12-16"
+    "lastChecked": "2026-12-17"
   },
   "NVS": {
     "frequencyClass": "annuel",
@@ -3491,12 +3492,13 @@
   "NVT": {
     "frequencyClass": "trimestriel",
     "typicalGapDays": 91,
-    "lastExDate": "2026-10-23",
-    "lastAmount": 0.21,
-    "nextCheckNotBefore": "2027-01-12",
+    "lastExDate": "2027-01-22",
+    "lastAmount": 0.23,
+    "nextCheckNotBefore": "2027-04-13",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 33,
-    "lastChecked": "2026-10-26"
+    "lastChecked": "2026-10-26",
+    "yahooUpcomingAt": "2026-12-17"
   },
   "NWS": {
     "frequencyClass": "semestriel",
@@ -4400,7 +4402,7 @@
     "nextCheckNotBefore": "2026-12-21",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "lastChecked": "2026-12-16"
+    "lastChecked": "2026-12-17"
   },
   "STWD": {
     "frequencyClass": "trimestriel",
@@ -4509,13 +4511,13 @@
   "T": {
     "frequencyClass": "trimestriel",
     "typicalGapDays": 84,
-    "lastExDate": "2026-10-09",
+    "lastExDate": "2027-01-11",
     "lastAmount": 0.2775,
-    "nextCheckNotBefore": "2026-12-22",
+    "nextCheckNotBefore": "2027-03-26",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 40,
-    "lastChecked": "2026-12-16",
-    "yahooUpcomingAt": "2026-10-09"
+    "lastChecked": "2026-12-17",
+    "yahooUpcomingAt": "2026-12-17"
   },
   "TDG": {
     "frequencyClass": "annuel",
@@ -5084,7 +5086,7 @@
     "nextCheckNotBefore": "2026-10-27",
     "yahooHistoryAt": "2026-08-17",
     "yahooHistoryDepth": 39,
-    "lastChecked": "2026-12-16"
+    "lastChecked": "2026-12-17"
   },
   "WM": {
     "frequencyClass": "trimestriel",
@@ -5413,7 +5415,7 @@
     "yahooHistoryDepth": 20
   },
   "BITO": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "mensuel",
     "typicalGapDays": 30,
     "lastExDate": "2026-12-01",
@@ -5423,7 +5425,7 @@
     "yahooHistoryDepth": 24
   },
   "BITI": {
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "frequencyClass": "mensuel",
     "typicalGapDays": 30,
     "lastExDate": "2026-12-01",

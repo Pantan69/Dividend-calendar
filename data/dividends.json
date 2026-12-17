@@ -1088,7 +1088,7 @@
   {
     "ticker": "IIPR",
     "name": "Innovative Industrial Properties Inc",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-31",
     "amount": 1.9,
     "price": 43.51,
     "pct": 4.3668
@@ -1390,7 +1390,7 @@
   {
     "ticker": "FCX",
     "name": "Freeport-McMoran Copper & Gold Inc",
-    "exDate": "2026-10-15",
+    "exDate": "2027-01-15",
     "amount": 0.15,
     "price": 48.11,
     "pct": 0.3118
@@ -1406,7 +1406,7 @@
   {
     "ticker": "T",
     "name": "AT&T",
-    "exDate": "2026-10-12",
+    "exDate": "2027-01-11",
     "amount": 0.2775,
     "price": 22.43,
     "pct": 1.2372
@@ -1532,10 +1532,12 @@
   {
     "ticker": "NVT",
     "name": "nVent Electric PLC",
-    "exDate": "2026-10-23",
-    "amount": 0.21,
+    "exDate": "2027-01-22",
+    "amount": 0.23,
     "price": 115.46,
-    "pct": 0.1819
+    "pct": 0.1992,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "ACN",
@@ -1994,11 +1996,12 @@
   {
     "ticker": "CAT",
     "name": "Caterpillar Inc",
-    "exDate": "2026-10-26",
+    "exDate": "2027-01-22",
     "amount": 1.63,
     "price": 544.63,
     "pct": 0.2993,
-    "src": "yahoo"
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "DD",
@@ -2580,11 +2583,11 @@
     "ticker": "LLY",
     "name": "Eli Lilly and Company Common Stock",
     "exDate": "2027-02-12",
-    "amount": 1.73,
+    "amount": 1.99,
     "price": 1331.11,
-    "pct": 0.13,
+    "pct": 0.1495,
     "src": "yahoo",
-    "amountSrc": "estimate"
+    "amountSrc": "variable"
   },
   {
     "ticker": "BRO",
@@ -3997,6 +4000,14 @@
     "amount": 1.0,
     "price": 383.36,
     "pct": 0.2609
+  },
+  {
+    "ticker": "HEI",
+    "name": "Heico Corporation",
+    "exDate": "2027-01-05",
+    "amount": 0.14,
+    "price": null,
+    "pct": null
   },
   {
     "ticker": "APH",
