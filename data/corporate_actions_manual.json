@@ -244,5 +244,15 @@
     "detail": "Regroupement 1 pour 10 (effectif le 07/12 à 17h, cours ajusté le 08/12 ; cours actuel ≈ 0,59 $)",
     "src": "manual",
     "source": "8-K du 23/11, via recherche"
+  },
+  {
+    "ticker": "BKE",
+    "name": "Buckle Inc",
+    "type": "special_dividend",
+    "date": "2027-01-15",
+    "amount": 2.5,
+    "pct": null,
+    "detail": "Dividende spécial de 2,50 $ en plus du régulier de 0,35 $ (record 15/01, paiement 29/01)",
+    "src": "manual"
   }
 ]

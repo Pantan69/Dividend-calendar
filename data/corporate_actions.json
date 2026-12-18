@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:10:22+00:00",
+  "updatedAt": "2026-12-18T19:44:40+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -190,6 +190,18 @@
       "detail": "Dividende nettement supérieur à l'habituel (1.8 $ contre environ 0.35 $)",
       "inUniverse": true,
       "src": "auto"
+    },
+    {
+      "ticker": "BKE",
+      "name": "Buckle Inc",
+      "type": "special_dividend",
+      "date": "2027-01-15",
+      "amount": 2.5,
+      "pct": 7.1143,
+      "detail": "Dividende spécial de 2,50 $ en plus du régulier de 0,35 $ (record 15/01, paiement 29/01)",
+      "src": "manual",
+      "inUniverse": true,
+      "etf": false
     },
     {
       "ticker": "B",

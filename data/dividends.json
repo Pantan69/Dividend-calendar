@@ -1337,11 +1337,11 @@
     "ticker": "BKE",
     "name": "Buckle Inc",
     "exDate": "2027-01-15",
-    "amount": 0.35,
+    "amount": 2.85,
     "price": 40.06,
-    "pct": 0.8737,
-    "src": "yahoo",
-    "amountSrc": "variable"
+    "pct": 7.1143,
+    "src": "manual",
+    "amountSrc": "declared"
   },
   {
     "ticker": "GE",
