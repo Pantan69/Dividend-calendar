@@ -1382,7 +1382,7 @@
     "name": "McCormick & Company Incorporated",
     "exDate": "2026-12-28",
     "amount": 0.51,
-    "price": 47,
+    "price": 47.0,
     "pct": 1.0851,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2584,7 +2584,7 @@
     "name": "Eli Lilly and Company Common Stock",
     "exDate": "2027-02-12",
     "amount": 1.99,
-    "price": 1325,
+    "price": 1325.0,
     "pct": 0.1502,
     "src": "yahoo",
     "amountSrc": "estimate"
