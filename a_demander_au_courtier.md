@@ -39,3 +39,23 @@ Déjà dans l'univers : BKE (Buckle) : spécial 2,50 $ + régulier 0,35 $ = 2,85
 Ordre de priorité, hors univers, capi ≥ 1 Md$ : ORI (spécial 1,50 $, 04/01, ≈ 4,0 %), OPRA (0,40 $, 07/01, ≈ 2,8 %), TEN (1,00 $, 12/01, ≈ 2,1 %), ARR (0,24 $ mensuel, ≈ 14/01 estimé, ≈ 2,0 %), TIGO (1,50 $, 08/01, ≈ 1,75 %, gros ; double cotation Nasdaq/Stockholm), DX (0,17 $ mensuel, 04/01, ≈ 1,7 %), HRL (0,293 $, 11/01, ≈ 1,6 %).
 Plus gros mais sous 1,5 % par versement : MAA (1,53 $, 15/01, 1,3 %, 14 Md$), CUBE (≈ 1,2 %, 04/01), KRG (0,29 $, 08/01, 1,2 %), LNC (0,45 $, 11/01, 1,2 %).
 Trop petits : ACIC (spécial 0,75 $, 7,7 %), UVV, BFS, BDN, WGO, NECB, WASH.
+
+## Redemande du 19/12 : monstres ≥ 3 % par versement, détachements du 21 au 31/12 (hors univers)
+Montants = taux annuel ÷ 4 vérifié sur Yahoo (pas le dernier versement : RWT a coupé à 0,02 $ et PMT à 0,30 $). Dates du 31/12 = estimation Yahoo (fin de trimestre), sauf RWT et PMT (déclarés : record 24/12).
+| Ticker | Société | Capi | Détachement | Montant | % | Note |
+|---|---|---|---|---|---|---|
+| BXMT | Blackstone Mortgage Trust | 1,8 Md$ | ≈ 31/12 | 0,47 $ | 4,4 % | le plus gros de la liste |
+| GSBD | Goldman Sachs BDC | 0,8 Md$ | ≈ 31/12 | 0,32 $ | 4,5 % | |
+| BCSF | Bain Capital Specialty Finance | 0,64 Md$ | ≈ 31/12 | 0,42 $ | 4,2 % | |
+| PMT | PennyMac Mortgage | 0,68 Md$ | **24/12** (déclaré) | 0,30 $ (baissé de 0,40) | 3,8 % | refusé le 11/11 |
+| TRTX | TPG RE Finance Trust | 0,51 Md$ | ≈ 28/12 | 0,24 $ | 3,6 % | |
+| NCDL | Nuveen Churchill Direct Lending | 0,52 Md$ | ≈ 31/12 | 0,38 $ | 3,6 % | |
+| KBDC | Kayne Anderson BDC | 0,8 Md$ | ≈ 31/12 | 0,40 $ | 3,3 % | |
+| CGBD | Carlyle Secured Lending | 0,73 Md$ | ≈ 31/12 | 0,35 $ | 3,3 % | |
+| BRSP | BrightSpire Capital | 0,39 Md$ | ≈ 31/12 | 0,10 $ | 3,2 % | |
+| PSBD | Palmer Square Capital BDC | 0,28 Md$ | ≈ 28/12 | 0,36 $ | 3,9 % | petit |
+| REFI | Chicago Atlantic Real Estate | 0,22 Md$ | ≈ 31/12 | 0,47 $ | 5,4 % | petit |
+| USEA | United Maritime | 0,03 Md$ | 24/12 | 0,10 $ | 3,0 % | microcap : refus quasi certain |
+Idées de Mickael : PSEC (0,035 $ mensuel, 1,23 $, 2,8 %, 29/12), NOG (0,45 $, 19,51 $, 2,3 %, 30/12, 2,1 Md$), OLP (0,45 $, 2,2 %, ≈ 28/12), BRT (0,25 $, 2,1 %, 22/12). RWT : à écarter (0,02 $ déclaré, ≈ 0,8 %, record 24/12) ; aucun regroupement annoncé.
+Déjà refusés, ≥ 3 % : OTF (4,1 %), BXSL (3,5 %), WU (3,9 %, 21/12), CIM (≈ 6,9 %), RITM (≈ 3,0 %). Janvier : MFA (≈ 5,7 %, ≈ 05/01, estimé).
+Splits / regroupements : le calendrier Yahoo n'en annonce aucun sur IVZ, TRTX, PSEC, NOG, OLP, BRT, USEA, PMT, RWT ni sur l'univers (806 titres) jusqu'à fin juin 2027. IVZ, TRTX, PSEC et NOG ne sont pas dans l'univers.
