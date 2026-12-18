@@ -418,7 +418,7 @@
   {
     "ticker": "MO",
     "name": "Altria Group",
-    "exDate": "2026-09-15",
+    "exDate": "2026-12-28",
     "amount": 1.11,
     "price": 75.76,
     "pct": 1.4652
@@ -1364,7 +1364,7 @@
   {
     "ticker": "SCHL",
     "name": "Scholastic Corporation - Common Stock",
-    "exDate": "2026-10-30",
+    "exDate": "2027-01-29",
     "amount": 0.25,
     "price": 36.35,
     "pct": 0.6878
@@ -1382,7 +1382,7 @@
     "name": "McCormick & Company Incorporated",
     "exDate": "2026-12-28",
     "amount": 0.51,
-    "price": 47,
+    "price": 47.0,
     "pct": 1.0851,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -1460,7 +1460,7 @@
   {
     "ticker": "MU",
     "name": "Micron Technology",
-    "exDate": "2026-10-14",
+    "exDate": "2026-12-28",
     "amount": 0.15,
     "price": 859.81,
     "pct": 0.0174
@@ -2584,7 +2584,7 @@
     "name": "Eli Lilly and Company Common Stock",
     "exDate": "2027-02-12",
     "amount": 1.99,
-    "price": 1325,
+    "price": 1325.0,
     "pct": 0.1502,
     "src": "yahoo",
     "amountSrc": "estimate"
