@@ -34,3 +34,8 @@ Per-versement = montant ÷ cours du 18/12. Rien de neuf à ≥ 2 % chez les mast
 | DX | Dynex Capital (NYSE) | 2,6 Md$ | **04/01** | 0,17 $ (mensuel) | ≈ 1,7 % | calendrier TradingView |
 Trop petits (sous 1 Md$, refus probable) : ACIC (0,5 Md$, spécial 0,75 $, ≈ 7,7 %, 04/01), UVV (0,9 Md$, 0,83 $, ≈ 2,4 %, 11/01), BFS (1,0 Md$, 0,59 $, ≈ 2,1 %, 15/01).
 Déjà dans l'univers : BKE (Buckle) : spécial 2,50 $ + régulier 0,35 $ = 2,85 $, détachement 15/01, ≈ 7,1 % (corrigé le 18/12, le calendrier n'affichait que 0,35 $) ; GIS ≈ 2,0 % le 11/01.
+
+## Demande du 18/12 pour la 1re quinzaine de janvier (à refaire toutes les 2 semaines : prochaine liste vers le 29/12 pour le 16-31/01)
+Ordre de priorité, hors univers, capi ≥ 1 Md$ : ORI (spécial 1,50 $, 04/01, ≈ 4,0 %), OPRA (0,40 $, 07/01, ≈ 2,8 %), TEN (1,00 $, 12/01, ≈ 2,1 %), ARR (0,24 $ mensuel, ≈ 14/01 estimé, ≈ 2,0 %), TIGO (1,50 $, 08/01, ≈ 1,75 %, gros ; double cotation Nasdaq/Stockholm), DX (0,17 $ mensuel, 04/01, ≈ 1,7 %), HRL (0,293 $, 11/01, ≈ 1,6 %).
+Plus gros mais sous 1,5 % par versement : MAA (1,53 $, 15/01, 1,3 %, 14 Md$), CUBE (≈ 1,2 %, 04/01), KRG (0,29 $, 08/01, 1,2 %), LNC (0,45 $, 11/01, 1,2 %).
+Trop petits : ACIC (spécial 0,75 $, 7,7 %), UVV, BFS, BDN, WGO, NECB, WASH.
