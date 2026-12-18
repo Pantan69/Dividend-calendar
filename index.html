@@ -556,7 +556,7 @@ function renderOpsTab(){
   const outU = ACTIONS.filter(a => !a.inUniverse && !a.etf).sort(byDate);
   const tbl = (arr, empty) => arr.length ? head + arr.map(row).join('') + '</tbody></table>' : `<p class="ops-note">${empty}</p>`;
   el.innerHTML = `
-    <p class="ops-note">Date = date d'effet du changement de cours (détachement pour un dividende). Sources : API Massive (splits et dividendes spéciaux du marché US, avec clé gratuite), historique Yahoo pour repérer un dividende spécial dans l'univers, saisie à la main pour les scissions (aucune source gratuite structurée) et quelques splits relevés sur le calendrier Nasdaq.${ACTIONS_UPDATED ? ' Dernière collecte : ' + new Date(ACTIONS_UPDATED).toLocaleString('fr-FR', {dateStyle:'medium', timeStyle:'short'}) + '.' : ''}</p>
+    <p class="ops-note">Date = date d'effet du changement de cours (détachement pour un dividende). Sources : calendrier des splits de Yahoo (splits et regroupements annoncés, univers et hors univers), API Massive (dividendes spéciaux du marché US, avec clé gratuite), historique Yahoo pour repérer un dividende spécial dans l'univers, saisie à la main pour les scissions (aucune source gratuite structurée) et quelques splits relevés sur le calendrier Nasdaq.${ACTIONS_UPDATED ? ' Dernière collecte : ' + new Date(ACTIONS_UPDATED).toLocaleString('fr-FR', {dateStyle:'medium', timeStyle:'short'}) + '.' : ''}</p>
     <h3 class="ops-title">Dans notre univers</h3>
     ${tbl(inU, 'Aucune opération annoncée pour le moment.')}
     <h3 class="ops-title">Hors univers — à demander au courtier</h3>

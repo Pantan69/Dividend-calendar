@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:44:40+00:00",
+  "updatedAt": "2026-12-18T23:01:10+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -118,7 +118,7 @@
       "type": "special_dividend",
       "date": "2026-12-01",
       "amount": 1.21,
-      "pct": 2.0073,
+      "pct": 2.0183,
       "detail": "Dividende de 1,21 $ dont 0,75 $ spécial (0,46 $ régulier)",
       "src": "manual",
       "inUniverse": true,
@@ -181,15 +181,125 @@
       "etf": false
     },
     {
+      "ticker": "AZI",
+      "name": "Autozi Internet Technology (Global) Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 50",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "COOT",
+      "name": "Australian Oilseeds Holdings Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 80",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "DCX",
+      "name": "Digital Currency X Technology Inc",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 5",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "PCAR",
       "name": "PACCAR Inc",
       "type": "special_dividend",
       "date": "2026-12-18",
       "amount": 1.8,
-      "pct": 1.7328,
+      "pct": 1.7279,
       "detail": "Dividende nettement supérieur à l'habituel (1.8 $ contre environ 0.35 $)",
       "inUniverse": true,
       "src": "auto"
+    },
+    {
+      "ticker": "RUBI",
+      "name": "Rubico Inc",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 84",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "WFF",
+      "name": "WF Holding Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 10",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "ZNB",
+      "name": "Zeta Network Group",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 8",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "ZYN",
+      "name": "PTL Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-18",
+      "detail": "Regroupement 1 pour 12",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "BOLD",
+      "name": "Boundless Bio Inc",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 30",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "MTEK",
+      "name": "Maris Tech Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 15",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "JZ",
+      "name": "Jianzhi Education Technology Group Co Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-24",
+      "detail": "Regroupement 1 pour 15",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "YOUL",
+      "name": "Youlife Group Inc",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
     },
     {
       "ticker": "BKE",
@@ -197,10 +307,20 @@
       "type": "special_dividend",
       "date": "2027-01-15",
       "amount": 2.5,
-      "pct": 7.1143,
+      "pct": 7.1411,
       "detail": "Dividende spécial de 2,50 $ en plus du régulier de 0,35 $ (record 15/01, paiement 29/01)",
       "src": "manual",
       "inUniverse": true,
+      "etf": false
+    },
+    {
+      "ticker": "IQ",
+      "name": "iQIYI Inc",
+      "type": "reverse_split",
+      "date": "2027-01-20",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
       "etf": false
     },
     {

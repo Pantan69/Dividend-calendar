@@ -6,6 +6,8 @@ Sources :
   - Massive (ex-Polygon.io), API officielle, cle gratuite dans MASSIVE_API_KEY : splits et regroupements
     a venir, dividendes classes « speciaux » (dividend_type = SC), pour tout le marche US.
     Sans cle, cette partie est simplement sautee.
+  - Yahoo, calendrier des splits (endpoint « visualization », sans cle) : splits et regroupements annonces,
+    univers + titres americains hors univers (a demander au courtier). Marche sans cle Massive.
   - Yahoo (chart events=div) : historique pour reperer un dividende special dans l'univers
     (montant >= 2,2 x la mediane des 4 versements precedents, versements precedents stables).
   - data/corporate_actions_manual.json : scissions, dividendes speciaux declares, splits releves a la main
@@ -117,6 +119,55 @@ def massive_specials(key, universe, today_iso):
 
 
 # ------------------------------------------------------------------ Yahoo
+def yahoo_splits(universe, today_iso, horizon_days=180):
+    """Calendrier des splits de Yahoo (gratuit). Une ligne par titre americain (symboles sans suffixe de place)."""
+    try:
+        import check_upcoming_yahoo as cy
+        opener, crumb = cy.make_session()
+    except Exception as e:
+        print(f"Calendrier de splits Yahoo indisponible : {e}")
+        return []
+    end = (datetime.fromisoformat(today_iso) + timedelta(days=horizon_days)).date().isoformat()
+    url = ("https://query1.finance.yahoo.com/v1/finance/visualization?crumb="
+           + urllib.parse.quote(crumb) + "&lang=en-US&region=US")
+    rows, off = [], 0
+    while off < 2000:
+        body = {"offset": off, "size": 250, "sortField": "startdatetime", "sortType": "ASC", "entityIdType": "splits",
+                "includeFields": ["ticker", "companyshortname", "startdatetime", "optionable", "old_share_worth", "share_worth"],
+                "query": {"operator": "and", "operands": [{"operator": "gte", "operands": ["startdatetime", today_iso]},
+                                                          {"operator": "lte", "operands": ["startdatetime", end]}]}}
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+            page = json.loads(opener.open(req, timeout=30).read())["finance"]["result"][0]["documents"][0]["rows"]
+        except Exception as e:
+            print(f"Calendrier de splits Yahoo : arret apres {len(rows)} lignes ({e})")
+            break
+        rows += page
+        off += 250
+        if len(page) < 250:
+            break
+    out, seen = [], set()
+    for tk, nm, dt, _opt, old, new in rows:
+        if not re.fullmatch(r"[A-Z]{1,4}", tk or "") or not old or not new or old == new:
+            continue  # places etrangeres (suffixes .HK, .F ...), cotations OTC a 5 lettres et doublons
+        if EXCLUDE_NAME.search(nm or ""):
+            continue
+        date = dt[:10]
+        if (tk, date) in seen:
+            continue
+        seen.add((tk, date))
+        fmt = lambda x: str(int(x)) if x == int(x) else str(x)
+        # old_share_worth = valeur d'une ancienne action en nouvelles : 30 -> 1 = regroupement 1 pour 30
+        if old > new:
+            typ, detail = "reverse_split", f"Regroupement {fmt(new)} pour {fmt(old)}"
+        else:
+            typ, detail = "split", f"Split {fmt(new)} pour {fmt(old)}"
+        out.append({"ticker": tk, "name": nm or "", "type": typ, "date": date, "detail": detail,
+                    "inUniverse": tk in universe, "src": "yahoo"})
+    return out
+
+
 def yahoo_chart(symbol, rng="2y"):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol.replace('.', '-'))}?range={rng}&interval=1d&events=div"
     j = http_json(url)
@@ -197,6 +248,13 @@ def main():
         print("MASSIVE_API_KEY absente : splits et speciaux hors univers non collectes (cle gratuite sur massive.com).")
         # on conserve ce que la derniere collecte avec cle avait trouve et qui est encore a venir
         actions += [a for a in previous if a.get("src") == "massive" and a.get("date") and a["date"] >= today_iso]
+
+    ysplits = yahoo_splits(universe, today_iso)
+    print(f"Splits / regroupements (calendrier Yahoo) : {len(ysplits)} dont {sum(1 for a in ysplits if a['inUniverse'])} dans l'univers")
+    for a in ysplits:
+        a["name"] = names.get(a["ticker"], a["name"])
+        a["etf"] = bool(EXCLUDE_NAME.search(a["name"]))
+    actions += ysplits
 
     specials = detect_specials([d for d in dividends if d.get("price")], today_iso)
     print(f"Dividendes speciaux detectes dans l'univers (historique Yahoo) : {len(specials)}")
