@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:10:34+00:00",
+  "updatedAt": "2026-12-19T12:23:11+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -118,7 +118,7 @@
       "type": "special_dividend",
       "date": "2026-12-01",
       "amount": 1.21,
-      "pct": 2.0183,
+      "pct": 2.0261,
       "detail": "Dividende de 1,21 $ dont 0,75 $ spécial (0,46 $ régulier)",
       "src": "manual",
       "inUniverse": true,
@@ -262,6 +262,16 @@
       "etf": false
     },
     {
+      "ticker": "BMGL",
+      "name": "Basel Medical Group Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 10",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "BOLD",
       "name": "Boundless Bio Inc",
       "type": "reverse_split",
@@ -272,11 +282,41 @@
       "etf": false
     },
     {
+      "ticker": "BTTC",
+      "name": "Black Titan Corp",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 11",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "IZM",
+      "name": "ICZOOM Group Inc",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 2",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "MTEK",
       "name": "Maris Tech Ltd",
       "type": "reverse_split",
       "date": "2026-12-21",
       "detail": "Regroupement 1 pour 15",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "TRNR",
+      "name": "Interactive Strength Inc",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 22",
       "inUniverse": false,
       "src": "yahoo",
       "etf": false
@@ -307,7 +347,7 @@
       "type": "special_dividend",
       "date": "2027-01-15",
       "amount": 2.5,
-      "pct": 7.1411,
+      "pct": 7.1915,
       "detail": "Dividende spécial de 2,50 $ en plus du régulier de 0,35 $ (record 15/01, paiement 29/01)",
       "src": "manual",
       "inUniverse": true,

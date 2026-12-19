@@ -796,10 +796,12 @@
   {
     "ticker": "XEL",
     "name": "Xcel Energy",
-    "exDate": "2027-07-14",
-    "amount": 0.390625,
+    "exDate": "2026-12-28",
+    "amount": 0.1975,
     "price": 77.96,
-    "pct": 0.5011
+    "pct": 0.2533,
+    "src": "yahoo",
+    "amountSrc": "variable"
   },
   {
     "ticker": "WM",
@@ -1034,7 +1036,7 @@
   {
     "ticker": "STT",
     "name": "State Street Corp",
-    "exDate": "2026-10-01",
+    "exDate": "2027-01-04",
     "amount": 0.92,
     "price": 154.68,
     "pct": 0.5948
@@ -1126,7 +1128,7 @@
   {
     "ticker": "BXP",
     "name": "Boston Properties Inc",
-    "exDate": "2026-09-30",
+    "exDate": "2026-12-31",
     "amount": 0.7,
     "price": 62.75,
     "pct": 1.1155
@@ -1346,7 +1348,7 @@
   {
     "ticker": "DRI",
     "name": "Darden Restaurants",
-    "exDate": "2026-10-09",
+    "exDate": "2027-01-08",
     "amount": 1.62,
     "price": 245.37,
     "pct": 0.6602
@@ -1496,10 +1498,12 @@
   {
     "ticker": "GEV",
     "name": "GE Vernova LLC",
-    "exDate": "2026-10-27",
-    "amount": 0.5,
+    "exDate": "2027-01-12",
+    "amount": 0.333333,
     "price": 817.66,
-    "pct": 0.0612
+    "pct": 0.0408,
+    "src": "yahoo",
+    "amountSrc": "variable"
   },
   {
     "ticker": "CVS",
@@ -1532,7 +1536,7 @@
   {
     "ticker": "ACN",
     "name": "Accenture plc",
-    "exDate": "2026-10-13",
+    "exDate": "2027-01-13",
     "amount": 1.71,
     "price": 222.15,
     "pct": 0.7698
@@ -1696,12 +1700,12 @@
   {
     "ticker": "PCAR",
     "name": "PACCAR Inc",
-    "exDate": "2026-12-18",
-    "amount": 1.8,
+    "exDate": "2027-02-10",
+    "amount": 1.4,
     "price": 103.61,
-    "pct": 1.7373,
+    "pct": 1.3512,
     "src": "yahoo",
-    "amountSrc": "declared"
+    "amountSrc": "variable"
   },
   {
     "ticker": "RVTY",
@@ -2574,7 +2578,7 @@
     "name": "Eli Lilly and Company Common Stock",
     "exDate": "2027-02-12",
     "amount": 1.99,
-    "price": 1315,
+    "price": 1315.0,
     "pct": 0.1513,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -3998,6 +4002,16 @@
     "amount": 0.14,
     "price": 348.62,
     "pct": 0.0402
+  },
+  {
+    "ticker": "FE",
+    "name": "FirstEnergy Corporation",
+    "exDate": "2027-02-05",
+    "amount": 0.465,
+    "price": 44.68,
+    "pct": 1.0407,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "BKE",
