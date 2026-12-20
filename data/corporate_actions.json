@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:23:11+00:00",
+  "updatedAt": "2026-12-20T12:34:03+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -262,6 +262,16 @@
       "etf": false
     },
     {
+      "ticker": "APVO",
+      "name": "Aptevo Therapeutics Inc",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 9",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "BMGL",
       "name": "Basel Medical Group Ltd",
       "type": "reverse_split",
@@ -312,11 +322,41 @@
       "etf": false
     },
     {
+      "ticker": "RETO",
+      "name": "ReTo Eco-Solutions Inc",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 50",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SXTC",
+      "name": "China SXT Pharmaceuticals Inc",
+      "type": "reverse_split",
+      "date": "2026-12-21",
+      "detail": "Regroupement 1 pour 25",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "TRNR",
       "name": "Interactive Strength Inc",
       "type": "reverse_split",
       "date": "2026-12-21",
       "detail": "Regroupement 1 pour 22",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "IMTE",
+      "name": "Integrated Media Technology Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-22",
+      "detail": "Regroupement 1 pour 6",
       "inUniverse": false,
       "src": "yahoo",
       "etf": false

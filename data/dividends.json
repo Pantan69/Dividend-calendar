@@ -801,7 +801,7 @@
     "price": 77.96,
     "pct": 0.2533,
     "src": "yahoo",
-    "amountSrc": "variable"
+    "amountSrc": "estimate"
   },
   {
     "ticker": "WM",
@@ -1503,7 +1503,7 @@
     "price": 817.66,
     "pct": 0.0408,
     "src": "yahoo",
-    "amountSrc": "variable"
+    "amountSrc": "estimate"
   },
   {
     "ticker": "CVS",
