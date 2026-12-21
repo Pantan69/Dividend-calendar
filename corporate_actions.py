@@ -8,6 +8,8 @@ Sources :
     Sans cle, cette partie est simplement sautee.
   - Yahoo, calendrier des splits (endpoint « visualization », sans cle) : splits et regroupements annonces,
     univers + titres americains hors univers (a demander au courtier). Marche sans cle Massive.
+  - Yahoo (chart events=split) : splits deja appliques sur l'univers (14 jours). Filet contre les oublis du
+    calendrier, qui en rate environ la moitie.
   - Yahoo (chart events=div) : historique pour reperer un dividende special dans l'univers
     (montant >= 2,2 x la mediane des 4 versements precedents, versements precedents stables).
   - data/corporate_actions_manual.json : scissions, dividendes speciaux declares, splits releves a la main
@@ -168,6 +170,48 @@ def yahoo_splits(universe, today_iso, horizon_days=180):
     return out
 
 
+def yahoo_applied_splits(universe, today_iso, lookback_days=14):
+    """Filet de securite : splits / regroupements DEJA appliques par Yahoo sur les titres de l'univers.
+    Le calendrier de Yahoo en rate environ la moitie (APH, MNST, SNDK, BITO, BITI...) ; l'historique de cours,
+    lui, les contient tous des le jour du detachement. Ne previent pas a l'avance, mais rien ne passe inapercu."""
+    from concurrent.futures import ThreadPoolExecutor
+    since = (datetime.fromisoformat(today_iso) - timedelta(days=lookback_days)).date().isoformat()
+
+    def one(tk):
+        sym = {"BRKB": "BRK-B"}.get(tk, tk).replace('.', '-')
+        url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}"
+               f"?range={'1mo' if lookback_days <= 25 else '6mo'}&interval=1d&events=split")
+        j = http_json(url)
+        time.sleep(0.1)
+        try:
+            ev = (j["chart"]["result"][0].get("events") or {}).get("splits", {})
+        except (TypeError, KeyError, IndexError):
+            return tk, None
+        return tk, [(datetime.fromtimestamp(e["date"], timezone.utc).date().isoformat(),
+                     e.get("numerator"), e.get("denominator")) for e in ev.values()]
+
+    with ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(one, sorted(universe)))
+    failed = [tk for tk, v in res if v is None]
+    if failed:
+        print(f"Splits appliques : {len(failed)} titres illisibles ({', '.join(failed[:8])}{'...' if len(failed) > 8 else ''})")
+    out = []
+    fmt = lambda x: str(int(x)) if x == int(x) else str(x)
+    for tk, evs in res:
+        for date, new, old in evs or []:
+            if date < since or date > today_iso or not new or not old:
+                continue
+            if 0.9 <= new / old <= 1.15:
+                continue  # ajustement de scission ou petit dividende en actions, pas un vrai split
+            if new < old:
+                typ, detail = "reverse_split", f"Regroupement {fmt(new)} pour {fmt(old)} (déjà appliqué)"
+            else:
+                typ, detail = "split", f"Split {fmt(new)} pour {fmt(old)} (déjà appliqué)"
+            out.append({"ticker": tk, "name": "", "type": typ, "date": date, "detail": detail,
+                        "inUniverse": True, "src": "yahoo-chart"})
+    return out
+
+
 def yahoo_chart(symbol, rng="2y"):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol.replace('.', '-'))}?range={rng}&interval=1d&events=div"
     j = http_json(url)
@@ -255,6 +299,13 @@ def main():
         a["name"] = names.get(a["ticker"], a["name"])
         a["etf"] = bool(EXCLUDE_NAME.search(a["name"]))
     actions += ysplits
+
+    applied = yahoo_applied_splits(universe, today_iso)
+    print(f"Splits / regroupements deja appliques (historique Yahoo, 14 jours) : {len(applied)}")
+    for a in applied:
+        a["name"] = names.get(a["ticker"], "")
+        a["etf"] = bool(EXCLUDE_NAME.search(a["name"]))
+    actions += applied
 
     specials = detect_specials([d for d in dividends if d.get("price")], today_iso)
     print(f"Dividendes speciaux detectes dans l'univers (historique Yahoo) : {len(specials)}")
