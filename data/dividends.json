@@ -4,8 +4,8 @@
     "name": "Albemarle Corp",
     "exDate": "2026-12-18",
     "amount": 0.41,
-    "price": 83.35,
-    "pct": 0.4919,
+    "price": 82.91,
+    "pct": 0.4945,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -14,8 +14,8 @@
     "name": "Air Products and Chemicals",
     "exDate": "2027-01-04",
     "amount": 1.81,
-    "price": 293.77,
-    "pct": 0.6161,
+    "price": 293.38,
+    "pct": 0.6169,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -24,8 +24,8 @@
     "name": "Bunge Limited",
     "exDate": "2027-02-16",
     "amount": 0.72,
-    "price": 88.25,
-    "pct": 0.8159,
+    "price": 87.86,
+    "pct": 0.8195,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -34,8 +34,8 @@
     "name": "Brixmor Property Group Inc. Common Stock",
     "exDate": "2027-01-05",
     "amount": 0.33,
-    "price": 29.57,
-    "pct": 1.116,
+    "price": 29.48,
+    "pct": 1.1194,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -44,16 +44,16 @@
     "name": "Comcast Corp",
     "exDate": "2027-01-06",
     "amount": 0.33,
-    "price": 26.72,
-    "pct": 1.235
+    "price": 26.93,
+    "pct": 1.2254
   },
   {
     "ticker": "CP",
     "name": "Canadian Pacific Kansas City",
     "exDate": "2026-12-31",
     "amount": 0.185,
-    "price": 90.73,
-    "pct": 0.2039,
+    "price": 91.02,
+    "pct": 0.2033,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -62,32 +62,32 @@
     "name": "Domino's Pizza Inc Common Stock",
     "exDate": "2026-12-15",
     "amount": 1.99,
-    "price": 368.28,
-    "pct": 0.5403
+    "price": 365.12,
+    "pct": 0.545
   },
   {
     "ticker": "ELV",
     "name": "Elevance Health Inc",
     "exDate": "2026-12-04",
     "amount": 1.72,
-    "price": 380.39,
-    "pct": 0.4522
+    "price": 380.95,
+    "pct": 0.4515
   },
   {
     "ticker": "EQNR",
     "name": "Equinor ASA ADR",
     "exDate": "2026-11-16",
     "amount": 0.39,
-    "price": 38.93,
-    "pct": 1.0018
+    "price": 38.92,
+    "pct": 1.0021
   },
   {
     "ticker": "GD",
     "name": "General Dynamics Corporation",
     "exDate": "2027-01-15",
     "amount": 1.59,
-    "price": 378.75,
-    "pct": 0.4198,
+    "price": 378.31,
+    "pct": 0.4203,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -96,8 +96,8 @@
     "name": "GlobalFoundries Inc",
     "exDate": "2026-12-22",
     "amount": 0.12,
-    "price": 37.89,
-    "pct": 0.3167,
+    "price": 37.72,
+    "pct": 0.3181,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -106,8 +106,8 @@
     "name": "Gilead Sciences Inc",
     "exDate": "2026-12-15",
     "amount": 0.82,
-    "price": 161.28,
-    "pct": 0.5084,
+    "price": 161.51,
+    "pct": 0.5077,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -116,8 +116,8 @@
     "name": "Hannon Armstrong Sustainable Infrastructure Capital Inc",
     "exDate": "2026-12-29",
     "amount": 0.425,
-    "price": 36.78,
-    "pct": 1.1555,
+    "price": 36.77,
+    "pct": 1.1558,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -126,16 +126,16 @@
     "name": "Huntington Bancshares Incorporated",
     "exDate": "2026-12-18",
     "amount": 0.155,
-    "price": 13.22,
-    "pct": 1.1725
+    "price": 13.28,
+    "pct": 1.1672
   },
   {
     "ticker": "GL",
     "name": "Globe Life Inc",
     "exDate": "2027-01-08",
     "amount": 0.33,
-    "price": 140.41,
-    "pct": 0.235,
+    "price": 140.58,
+    "pct": 0.2347,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -144,8 +144,8 @@
     "name": "Huntsman Corporation",
     "exDate": "2026-11-27",
     "amount": 0.0875,
-    "price": 8.1,
-    "pct": 1.0802,
+    "price": 7.93,
+    "pct": 1.1034,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -154,8 +154,8 @@
     "name": "Cardinal Health Inc.",
     "exDate": "2027-01-04",
     "amount": 0.5158,
-    "price": 275.0,
-    "pct": 0.1876,
+    "price": 275.4,
+    "pct": 0.1873,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -164,8 +164,8 @@
     "name": "International Seaways Inc",
     "exDate": "2026-12-09",
     "amount": 4.09,
-    "price": 106.5,
-    "pct": 3.8404,
+    "price": 107.22,
+    "pct": 3.8146,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -174,8 +174,8 @@
     "name": "Insteel Industries",
     "exDate": "2026-11-27",
     "amount": 0.03,
-    "price": 24.29,
-    "pct": 0.1235,
+    "price": 24.31,
+    "pct": 0.1234,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -184,8 +184,8 @@
     "name": "Brookfield Corporation",
     "exDate": "2026-12-16",
     "amount": 0.07,
-    "price": 41.72,
-    "pct": 0.1678,
+    "price": 41.69,
+    "pct": 0.1679,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -194,16 +194,16 @@
     "name": "Cisco Systems Inc",
     "exDate": "2027-01-04",
     "amount": 0.42,
-    "price": 129.82,
-    "pct": 0.3235
+    "price": 130.62,
+    "pct": 0.3215
   },
   {
     "ticker": "IBP",
     "name": "Installed Building Products Inc",
     "exDate": "2026-12-15",
     "amount": 0.39,
-    "price": 201.1,
-    "pct": 0.1939,
+    "price": 201.37,
+    "pct": 0.1937,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -220,16 +220,16 @@
     "name": "J & J Snack Foods Corp. - Common Stock",
     "exDate": "2026-12-15",
     "amount": 0.8,
-    "price": 90.43,
-    "pct": 0.8847
+    "price": 90.78,
+    "pct": 0.8813
   },
   {
     "ticker": "KO",
     "name": "Coca-Cola Company (The) Common Stock",
     "exDate": "2026-12-01",
     "amount": 0.53,
-    "price": 93.34,
-    "pct": 0.5678,
+    "price": 93.28,
+    "pct": 0.5682,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -238,7 +238,7 @@
     "name": "Elbit Systems Ltd.",
     "exDate": "2026-12-21",
     "amount": 1.0,
-    "price": 847.8,
+    "price": 847.32,
     "pct": 0.118,
     "src": "yahoo",
     "amountSrc": "declared"
@@ -248,64 +248,64 @@
     "name": "Booking Holdings",
     "exDate": "2026-12-11",
     "amount": 0.42,
-    "price": 153.35,
-    "pct": 0.2739
+    "price": 152.83,
+    "pct": 0.2748
   },
   {
     "ticker": "NOV",
     "name": "Nov Inc",
     "exDate": "2026-12-04",
     "amount": 0.09,
-    "price": 17.93,
-    "pct": 0.502
+    "price": 17.81,
+    "pct": 0.5053
   },
   {
     "ticker": "DKS",
     "name": "Dick's Sporting Goods Inc",
     "exDate": "2026-12-11",
     "amount": 1.25,
-    "price": 128.7,
-    "pct": 0.9713
+    "price": 129.16,
+    "pct": 0.9678
   },
   {
     "ticker": "INTU",
     "name": "Intuit Inc",
     "exDate": "2027-01-08",
     "amount": 1.38,
-    "price": 276.24,
-    "pct": 0.4996
+    "price": 278.02,
+    "pct": 0.4964
   },
   {
     "ticker": "BBY",
     "name": "Best Buy Co.",
     "exDate": "2026-12-15",
     "amount": 0.96,
-    "price": 92.23,
-    "pct": 1.0409
+    "price": 92.53,
+    "pct": 1.0375
   },
   {
     "ticker": "DG",
     "name": "Dollar General Corporation",
     "exDate": "2027-01-05",
     "amount": 0.59,
-    "price": 139.65,
-    "pct": 0.4225
+    "price": 140.48,
+    "pct": 0.42
   },
   {
     "ticker": "NVDA",
     "name": "NVIDIA Corporation - Common Stock",
     "exDate": "2026-12-02",
     "amount": 0.25,
-    "price": 135.46,
-    "pct": 0.1846
+    "price": 134.93,
+    "pct": 0.1853
   },
   {
     "ticker": "MOS",
     "name": "The Mosaic Company",
     "exDate": "2026-12-04",
     "amount": 0.22,
-    "price": 21.87,
-    "pct": 1.0059,
+    "price": 21.76,
+    "pct": 1.011,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -314,8 +314,8 @@
     "name": "Steven Madden",
     "exDate": "2026-12-11",
     "amount": 0.21,
-    "price": 30.55,
-    "pct": 0.6874,
+    "price": 30.29,
+    "pct": 0.6933,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -324,24 +324,24 @@
     "name": "Frontline Ltd",
     "exDate": "2026-09-18",
     "amount": 2.61,
-    "price": 50.12,
-    "pct": 5.2075
+    "price": 50.45,
+    "pct": 5.1734
   },
   {
     "ticker": "OXY",
     "name": "Occidental Petroleum Corporation",
     "exDate": "2026-12-10",
     "amount": 0.28,
-    "price": 52.43,
-    "pct": 0.534
+    "price": 52.37,
+    "pct": 0.5347
   },
   {
     "ticker": "PPL",
     "name": "PPL Corporation Common Stock",
     "exDate": "2026-12-10",
     "amount": 0.285,
-    "price": 32.92,
-    "pct": 0.8657,
+    "price": 33.03,
+    "pct": 0.8629,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -350,24 +350,24 @@
     "name": "The Travelers Companies",
     "exDate": "2026-12-10",
     "amount": 1.25,
-    "price": 382.24,
-    "pct": 0.327
+    "price": 383.74,
+    "pct": 0.3257
   },
   {
     "ticker": "TSM",
     "name": "Taiwan Semiconductor Manufacturing",
     "exDate": "2026-12-10",
     "amount": 1.085439,
-    "price": 345.75,
-    "pct": 0.3139
+    "price": 347.09,
+    "pct": 0.3127
   },
   {
     "ticker": "TSN",
     "name": "Tyson Foods",
     "exDate": "2027-03-01",
     "amount": 0.52,
-    "price": 62.27,
-    "pct": 0.835,
+    "price": 62.25,
+    "pct": 0.8353,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -376,16 +376,16 @@
     "name": "Medtronic PLC",
     "exDate": "2026-12-23",
     "amount": 0.72,
-    "price": 93.41,
-    "pct": 0.7708
+    "price": 93.1,
+    "pct": 0.7734
   },
   {
     "ticker": "ADP",
     "name": "Automatic Data Processing",
     "exDate": "2026-12-11",
     "amount": 1.9,
-    "price": 310.13,
-    "pct": 0.6126,
+    "price": 312.36,
+    "pct": 0.6083,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -394,8 +394,8 @@
     "name": "Chubb Limited Common Stock",
     "exDate": "2026-12-11",
     "amount": 1.02,
-    "price": 359.99,
-    "pct": 0.2833,
+    "price": 359.12,
+    "pct": 0.284,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -404,32 +404,32 @@
     "name": "Nasdaq",
     "exDate": "2026-12-04",
     "amount": 0.31,
-    "price": 113.02,
-    "pct": 0.2743
+    "price": 113.78,
+    "pct": 0.2725
   },
   {
     "ticker": "GIII",
     "name": "G-III Apparel Group Ltd",
     "exDate": "2026-12-15",
     "amount": 0.1,
-    "price": 26.2,
-    "pct": 0.3817
+    "price": 26.19,
+    "pct": 0.3818
   },
   {
     "ticker": "MO",
     "name": "Altria Group",
     "exDate": "2026-12-28",
     "amount": 1.11,
-    "price": 76.26,
-    "pct": 1.4555
+    "price": 76.4,
+    "pct": 1.4529
   },
   {
     "ticker": "DELL",
     "name": "Dell Technologies Inc",
     "exDate": "2027-01-19",
     "amount": 0.63,
-    "price": 344.04,
-    "pct": 0.1831,
+    "price": 348.72,
+    "pct": 0.1807,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -438,16 +438,16 @@
     "name": "Royal Caribbean Cruises Ltd. Common Stock",
     "exDate": "2026-12-24",
     "amount": 1.5,
-    "price": 312.04,
-    "pct": 0.4807
+    "price": 308.81,
+    "pct": 0.4857
   },
   {
     "ticker": "TXT",
     "name": "Textron Inc",
     "exDate": "2026-12-11",
     "amount": 0.02,
-    "price": 80.66,
-    "pct": 0.0248,
+    "price": 81.12,
+    "pct": 0.0247,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -456,32 +456,32 @@
     "name": "Broadcom Inc",
     "exDate": "2026-12-21",
     "amount": 0.72,
-    "price": 387.37,
-    "pct": 0.1859
+    "price": 388.94,
+    "pct": 0.1851
   },
   {
     "ticker": "HPE",
     "name": "Hewlett Packard Enterprise Co",
     "exDate": "2026-12-09",
     "amount": 0.17,
-    "price": 48.23,
-    "pct": 0.3525
+    "price": 48.53,
+    "pct": 0.3503
   },
   {
     "ticker": "NTAP",
     "name": "NetApp Inc",
     "exDate": "2027-01-08",
     "amount": 0.52,
-    "price": 199.01,
-    "pct": 0.2613
+    "price": 200.26,
+    "pct": 0.2597
   },
   {
     "ticker": "VFC",
     "name": "VF Corporation",
     "exDate": "2026-12-10",
     "amount": 0.09,
-    "price": 17.57,
-    "pct": 0.5122,
+    "price": 17.39,
+    "pct": 0.5175,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -490,24 +490,24 @@
     "name": "Campbell Soup Company",
     "exDate": "2027-01-14",
     "amount": 0.25,
-    "price": 19.86,
-    "pct": 1.2588
+    "price": 19.9,
+    "pct": 1.2563
   },
   {
     "ticker": "SWBI",
     "name": "Smith & Wesson Brands",
     "exDate": "2026-09-17",
     "amount": 0.13,
-    "price": 16.79,
-    "pct": 0.7743
+    "price": 16.63,
+    "pct": 0.7817
   },
   {
     "ticker": "AIG",
     "name": "American International Group",
     "exDate": "2026-12-16",
     "amount": 0.5,
-    "price": 75.85,
-    "pct": 0.6592,
+    "price": 75.87,
+    "pct": 0.659,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -516,8 +516,8 @@
     "name": "AMETEK",
     "exDate": "2026-12-04",
     "amount": 0.34,
-    "price": 238.24,
-    "pct": 0.1427,
+    "price": 237.33,
+    "pct": 0.1433,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -526,8 +526,8 @@
     "name": "Chesapeake Utilities Corporation Common Stock",
     "exDate": "2026-12-15",
     "amount": 0.735,
-    "price": 131.72,
-    "pct": 0.558,
+    "price": 132.56,
+    "pct": 0.5545,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -536,16 +536,16 @@
     "name": "Salesforce",
     "exDate": "2026-12-17",
     "amount": 0.44,
-    "price": 154.4,
-    "pct": 0.285
+    "price": 154.69,
+    "pct": 0.2844
   },
   {
     "ticker": "DVN",
     "name": "Devon Energy Corporation",
     "exDate": "2026-12-15",
     "amount": 0.32,
-    "price": 42.81,
-    "pct": 0.7475,
+    "price": 42.74,
+    "pct": 0.7487,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -554,8 +554,8 @@
     "name": "Eagle Materials Inc",
     "exDate": "2026-12-14",
     "amount": 0.25,
-    "price": 168.3,
-    "pct": 0.1485,
+    "price": 167.27,
+    "pct": 0.1495,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -564,8 +564,8 @@
     "name": "Extra Space Storage",
     "exDate": "2026-12-15",
     "amount": 1.62,
-    "price": 156.17,
-    "pct": 1.0373,
+    "price": 156.3,
+    "pct": 1.0365,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -574,8 +574,8 @@
     "name": "Corebridge Financial Inc",
     "exDate": "2026-12-17",
     "amount": 0.25,
-    "price": 31.58,
-    "pct": 0.7916,
+    "price": 31.86,
+    "pct": 0.7847,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -584,16 +584,16 @@
     "name": "Ecolab Inc. Common Stock",
     "exDate": "2026-12-15",
     "amount": 0.83,
-    "price": 303.62,
-    "pct": 0.2734
+    "price": 302.77,
+    "pct": 0.2741
   },
   {
     "ticker": "HOG",
     "name": "HARLEY-DAVIDSON",
     "exDate": "2026-12-11",
     "amount": 0.1875,
-    "price": 29.28,
-    "pct": 0.6404,
+    "price": 29.41,
+    "pct": 0.6375,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -602,8 +602,8 @@
     "name": "Merck & Company Inc",
     "exDate": "2026-12-15",
     "amount": 0.88,
-    "price": 137.16,
-    "pct": 0.6416,
+    "price": 136.19,
+    "pct": 0.6462,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -612,8 +612,8 @@
     "name": "Pembina Pipeline Corp",
     "exDate": "2026-12-15",
     "amount": 0.5125,
-    "price": 51.78,
-    "pct": 0.9898,
+    "price": 51.87,
+    "pct": 0.988,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -622,7 +622,7 @@
     "name": "PulteGroup Inc",
     "exDate": "2026-12-15",
     "amount": 0.27,
-    "price": 112.76,
+    "price": 112.77,
     "pct": 0.2394,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -632,8 +632,8 @@
     "name": "Packaging Corp of America",
     "exDate": "2026-12-28",
     "amount": 1.5,
-    "price": 228.39,
-    "pct": 0.6568,
+    "price": 227.71,
+    "pct": 0.6587,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -642,16 +642,16 @@
     "name": "Prologis Inc",
     "exDate": "2026-12-16",
     "amount": 1.07,
-    "price": 129.63,
-    "pct": 0.8254
+    "price": 129.81,
+    "pct": 0.8243
   },
   {
     "ticker": "PR",
     "name": "Permian Resources Corp",
     "exDate": "2026-12-17",
     "amount": 0.16,
-    "price": 20.46,
-    "pct": 0.782,
+    "price": 20.49,
+    "pct": 0.7809,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -660,8 +660,8 @@
     "name": "Public Storage Common Stock",
     "exDate": "2026-12-15",
     "amount": 3.0,
-    "price": 323.26,
-    "pct": 0.928,
+    "price": 323.23,
+    "pct": 0.9281,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -670,8 +670,8 @@
     "name": "Motorola Solutions Inc.",
     "exDate": "2026-12-15",
     "amount": 1.34,
-    "price": 565.22,
-    "pct": 0.2371,
+    "price": 566.35,
+    "pct": 0.2366,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -680,8 +680,8 @@
     "name": "Stock Yards Bancorp",
     "exDate": "2026-12-21",
     "amount": 0.33,
-    "price": 64.1,
-    "pct": 0.5148,
+    "price": 65.24,
+    "pct": 0.5058,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -690,16 +690,16 @@
     "name": "Sabine Royalty Trust",
     "exDate": "2026-12-15",
     "amount": 0.42394,
-    "price": 60.79,
-    "pct": 0.6974
+    "price": 60.75,
+    "pct": 0.6978
   },
   {
     "ticker": "TECK",
     "name": "Teck Resources Ltd Class B",
     "exDate": "2026-12-15",
     "amount": 0.0888,
-    "price": 47.37,
-    "pct": 0.1875,
+    "price": 47.24,
+    "pct": 0.188,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -708,15 +708,15 @@
     "name": "TKO Group Holdings",
     "exDate": "2026-12-15",
     "amount": 0.8,
-    "price": 222.92,
-    "pct": 0.3589
+    "price": 224.13,
+    "pct": 0.3569
   },
   {
     "ticker": "TMO",
     "name": "Thermo Fisher Scientific Inc",
     "exDate": "2026-12-15",
     "amount": 0.47,
-    "price": 717.29,
+    "price": 718.05,
     "pct": 0.0655,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -726,16 +726,16 @@
     "name": "Turning Point Brands",
     "exDate": "2026-12-18",
     "amount": 0.08,
-    "price": 55.23,
-    "pct": 0.1448
+    "price": 55.54,
+    "pct": 0.144
   },
   {
     "ticker": "TROW",
     "name": "T ROWE PRICE GP",
     "exDate": "2026-12-16",
     "amount": 1.3,
-    "price": 93.62,
-    "pct": 1.3886,
+    "price": 93.99,
+    "pct": 1.3831,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -744,16 +744,16 @@
     "name": "UGI Corporation",
     "exDate": "2026-12-15",
     "amount": 0.375,
-    "price": 31.79,
-    "pct": 1.1796
+    "price": 32.06,
+    "pct": 1.1697
   },
   {
     "ticker": "UNH",
     "name": "UnitedHealth Group Incorporated",
     "exDate": "2026-12-07",
     "amount": 2.32,
-    "price": 344.82,
-    "pct": 0.6728,
+    "price": 344.11,
+    "pct": 0.6742,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -762,16 +762,16 @@
     "name": "Oxford Industries Inc",
     "exDate": "2027-01-15",
     "amount": 0.7,
-    "price": 23.36,
-    "pct": 2.9966
+    "price": 23.05,
+    "pct": 3.0369
   },
   {
     "ticker": "VRT",
     "name": "Vertiv Holdings Co",
     "exDate": "2026-11-24",
     "amount": 0.0625,
-    "price": 182.16,
-    "pct": 0.0343,
+    "price": 181.71,
+    "pct": 0.0344,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -780,8 +780,8 @@
     "name": "Verisk Analytics",
     "exDate": "2026-12-15",
     "amount": 0.5,
-    "price": 209.98,
-    "pct": 0.2381,
+    "price": 210.645,
+    "pct": 0.2374,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -790,16 +790,16 @@
     "name": "VICI Properties",
     "exDate": "2026-12-16",
     "amount": 0.46,
-    "price": 23.67,
-    "pct": 1.9434
+    "price": 23.75,
+    "pct": 1.9368
   },
   {
     "ticker": "XEL",
     "name": "Xcel Energy",
     "exDate": "2026-12-28",
     "amount": 0.1975,
-    "price": 78.86,
-    "pct": 0.2505,
+    "price": 78.93,
+    "pct": 0.2502,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -808,7 +808,7 @@
     "name": "Waste Management Inc",
     "exDate": "2026-12-04",
     "amount": 0.945,
-    "price": 237.73,
+    "price": 237.75,
     "pct": 0.3975,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -818,8 +818,8 @@
     "name": "Bruker Corporation",
     "exDate": "2026-12-21",
     "amount": 0.05,
-    "price": 58.84,
-    "pct": 0.085,
+    "price": 58.47,
+    "pct": 0.0855,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -828,32 +828,32 @@
     "name": "Signet Jewelers Ltd",
     "exDate": "2027-01-22",
     "amount": 0.35,
-    "price": 98.98,
-    "pct": 0.3536
+    "price": 98.62,
+    "pct": 0.3549
   },
   {
     "ticker": "JCI",
     "name": "Johnson Controls International PLC",
     "exDate": "2026-12-21",
     "amount": 0.4,
-    "price": 140.44,
-    "pct": 0.2848
+    "price": 140.85,
+    "pct": 0.284
   },
   {
     "ticker": "NDSN",
     "name": "Nordson Corporation",
     "exDate": "2026-12-17",
     "amount": 0.94,
-    "price": 325.66,
-    "pct": 0.2886
+    "price": 326.315,
+    "pct": 0.2881
   },
   {
     "ticker": "LRCX",
     "name": "Lam Research Corp",
     "exDate": "2026-12-02",
     "amount": 0.33,
-    "price": 179.36,
-    "pct": 0.184,
+    "price": 180.08,
+    "pct": 0.1833,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -862,8 +862,8 @@
     "name": "Regency Centers Corporation",
     "exDate": "2026-12-14",
     "amount": 0.8,
-    "price": 72.77,
-    "pct": 1.0994,
+    "price": 72.81,
+    "pct": 1.0988,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -872,8 +872,8 @@
     "name": "Seagate Technology PLC",
     "exDate": "2026-12-23",
     "amount": 0.76,
-    "price": 589.6,
-    "pct": 0.1289,
+    "price": 588.95,
+    "pct": 0.129,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -882,16 +882,16 @@
     "name": "Vistra Energy Corp",
     "exDate": "2026-12-22",
     "amount": 0.231,
-    "price": 147.9,
-    "pct": 0.1562
+    "price": 148.22,
+    "pct": 0.1558
   },
   {
     "ticker": "BBW",
     "name": "Build-A-Bear Workshop Inc",
     "exDate": "2026-11-25",
     "amount": 0.23,
-    "price": 19.94,
-    "pct": 1.1535,
+    "price": 19.92,
+    "pct": 1.1546,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -900,8 +900,8 @@
     "name": "Canadian Natural Resources Limited Common Stock",
     "exDate": "2026-12-15",
     "amount": 0.435,
-    "price": 45.91,
-    "pct": 0.9475,
+    "price": 45.88,
+    "pct": 0.9481,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -910,32 +910,32 @@
     "name": "Franklin Resources Inc",
     "exDate": "2026-12-30",
     "amount": 0.34,
-    "price": 30.97,
-    "pct": 1.0978
+    "price": 31.16,
+    "pct": 1.0911
   },
   {
     "ticker": "FDX",
     "name": "FedEx Corporation Common Stock",
     "exDate": "2026-09-14",
     "amount": 1.22,
-    "price": 304.59,
-    "pct": 0.4005
+    "price": 305.6,
+    "pct": 0.3992
   },
   {
     "ticker": "META",
     "name": "Meta Platforms",
     "exDate": "2026-12-14",
     "amount": 0.525,
-    "price": 735.1,
-    "pct": 0.0714
+    "price": 732.04,
+    "pct": 0.0717
   },
   {
     "ticker": "WRB",
     "name": "W.R. Berkley Corporation Common Stock",
     "exDate": "2026-12-14",
     "amount": 0.1,
-    "price": 73.53,
-    "pct": 0.136,
+    "price": 73.87,
+    "pct": 0.1354,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -944,8 +944,8 @@
     "name": "Deere & Company",
     "exDate": "2026-12-31",
     "amount": 1.7,
-    "price": 630.16,
-    "pct": 0.2698,
+    "price": 630.77,
+    "pct": 0.2695,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -954,8 +954,8 @@
     "name": "Amdocs Ltd",
     "exDate": "2026-12-31",
     "amount": 0.569,
-    "price": 46.25,
-    "pct": 1.2303,
+    "price": 46.47,
+    "pct": 1.2244,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -964,8 +964,8 @@
     "name": "Oracle Corporation Common Stock",
     "exDate": "2027-01-08",
     "amount": 0.5,
-    "price": 117.21,
-    "pct": 0.4266,
+    "price": 118.06,
+    "pct": 0.4235,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -974,8 +974,8 @@
     "name": "Curtiss-Wright Corporation",
     "exDate": "2026-11-27",
     "amount": 0.26,
-    "price": 507.75,
-    "pct": 0.0512,
+    "price": 504.77,
+    "pct": 0.0515,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -984,24 +984,24 @@
     "name": "Eversource Energy (D/B/A) Common Stock",
     "exDate": "2026-12-14",
     "amount": 0.7875,
-    "price": 68.41,
-    "pct": 1.1511
+    "price": 68.71,
+    "pct": 1.1461
   },
   {
     "ticker": "MPWR",
     "name": "Monolithic Power Systems Inc.",
     "exDate": "2026-12-31",
     "amount": 2.0,
-    "price": 1420.24,
-    "pct": 0.1408
+    "price": 1418.26,
+    "pct": 0.141
   },
   {
     "ticker": "NTR",
     "name": "Nutrien Ltd. Common Shares",
     "exDate": "2026-12-31",
     "amount": 0.55,
-    "price": 67.11,
-    "pct": 0.8196,
+    "price": 66.98,
+    "pct": 0.8211,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1010,7 +1010,7 @@
     "name": "Quanta Services",
     "exDate": "2027-01-04",
     "amount": 0.13,
-    "price": 656.04,
+    "price": 657.25,
     "pct": 0.0198,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -1020,8 +1020,8 @@
     "name": "U.S. Bancorp Common Stock",
     "exDate": "2026-12-31",
     "amount": 0.54,
-    "price": 52.62,
-    "pct": 1.0263,
+    "price": 52.72,
+    "pct": 1.0243,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1030,16 +1030,16 @@
     "name": "Xerox Holdings Corporation - Common Stock",
     "exDate": "2026-09-30",
     "amount": 0.025,
-    "price": 1.2,
-    "pct": 2.0833
+    "price": 1.25,
+    "pct": 2.0
   },
   {
     "ticker": "STT",
     "name": "State Street Corp",
     "exDate": "2027-01-04",
     "amount": 0.92,
-    "price": 155.85,
-    "pct": 0.5903
+    "price": 156.33,
+    "pct": 0.5885
   },
   {
     "ticker": "YORW",
@@ -1056,8 +1056,8 @@
     "name": "Ares Management Corporation",
     "exDate": "2026-12-17",
     "amount": 1.35,
-    "price": 130.37,
-    "pct": 1.0355,
+    "price": 130.21,
+    "pct": 1.0368,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1066,16 +1066,16 @@
     "name": "Realty Income Corporation Common Stock",
     "exDate": "2026-12-31",
     "amount": 0.2745,
-    "price": 58.92,
-    "pct": 0.4659
+    "price": 58.9,
+    "pct": 0.466
   },
   {
     "ticker": "PGR",
     "name": "Progressive Corp",
     "exDate": "2027-01-07",
     "amount": 1.158333,
-    "price": 227.56,
-    "pct": 0.509,
+    "price": 227.43,
+    "pct": 0.5093,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -1084,7 +1084,7 @@
     "name": "Danaher Corporation",
     "exDate": "2026-12-23",
     "amount": 0.4,
-    "price": 237.37,
+    "price": 237.43,
     "pct": 0.1685
   },
   {
@@ -1092,16 +1092,16 @@
     "name": "Innovative Industrial Properties Inc",
     "exDate": "2026-12-31",
     "amount": 1.9,
-    "price": 44.71,
-    "pct": 4.2496
+    "price": 44.93,
+    "pct": 4.2288
   },
   {
     "ticker": "BMY",
     "name": "Bristol-Myers Squibb Company",
     "exDate": "2026-12-31",
     "amount": 0.63,
-    "price": 56.22,
-    "pct": 1.1207,
+    "price": 56.06,
+    "pct": 1.1238,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1110,8 +1110,8 @@
     "name": "Royal Gold",
     "exDate": "2027-01-08",
     "amount": 0.525,
-    "price": 255.8,
-    "pct": 0.2052,
+    "price": 255.51,
+    "pct": 0.2055,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1120,8 +1120,8 @@
     "name": "Curbline Properties Corp. Common Stock",
     "exDate": "2026-12-22",
     "amount": 0.17,
-    "price": 29.52,
-    "pct": 0.576,
+    "price": 29.42,
+    "pct": 0.5778,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1130,16 +1130,16 @@
     "name": "Boston Properties Inc",
     "exDate": "2026-12-31",
     "amount": 0.7,
-    "price": 62.74,
-    "pct": 1.1157
+    "price": 62.72,
+    "pct": 1.1161
   },
   {
     "ticker": "RSG",
     "name": "Republic Services, Inc",
     "exDate": "2027-01-04",
     "amount": 0.67,
-    "price": 245.03,
-    "pct": 0.2734,
+    "price": 244.94,
+    "pct": 0.2735,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1148,8 +1148,8 @@
     "name": "DBA Sempra Common Stock",
     "exDate": "2026-12-10",
     "amount": 0.6575,
-    "price": 78.67,
-    "pct": 0.8358,
+    "price": 78.73,
+    "pct": 0.8351,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1158,8 +1158,8 @@
     "name": "Sysco Corporation Common Stock",
     "exDate": "2027-01-08",
     "amount": 0.55,
-    "price": 77.35,
-    "pct": 0.7111,
+    "price": 77.24,
+    "pct": 0.7121,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1176,8 +1176,8 @@
     "name": "PHILIP MORRIS INTL",
     "exDate": "2026-12-24",
     "amount": 1.6,
-    "price": 182.39,
-    "pct": 0.8772,
+    "price": 182.46,
+    "pct": 0.8769,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1186,16 +1186,16 @@
     "name": "Keurig Dr Pepper",
     "exDate": "2027-01-04",
     "amount": 0.23,
-    "price": 32.93,
-    "pct": 0.6985
+    "price": 32.81,
+    "pct": 0.701
   },
   {
     "ticker": "AMT",
     "name": "American Tower Corp",
     "exDate": "2026-12-29",
     "amount": 1.79,
-    "price": 199.98,
-    "pct": 0.8951,
+    "price": 200.66,
+    "pct": 0.8921,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1204,32 +1204,32 @@
     "name": "Agilent Technologies",
     "exDate": "2027-01-05",
     "amount": 0.2625,
-    "price": 185.44,
-    "pct": 0.1416
+    "price": 184.28,
+    "pct": 0.1424
   },
   {
     "ticker": "NUE",
     "name": "Nucor Corp",
     "exDate": "2026-12-31",
     "amount": 0.58,
-    "price": 268.36,
-    "pct": 0.2161
+    "price": 269.43,
+    "pct": 0.2153
   },
   {
     "ticker": "CHH",
     "name": "Choice Hotels International",
     "exDate": "2027-01-04",
     "amount": 0.2875,
-    "price": 115.62,
-    "pct": 0.2487
+    "price": 115.3,
+    "pct": 0.2493
   },
   {
     "ticker": "IEX",
     "name": "IDEX Corporation",
     "exDate": "2027-01-13",
     "amount": 0.73,
-    "price": 231.03,
-    "pct": 0.316,
+    "price": 230.66,
+    "pct": 0.3165,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1238,8 +1238,8 @@
     "name": "JP MORGAN CHASE",
     "exDate": "2027-01-06",
     "amount": 1.65,
-    "price": 307.03,
-    "pct": 0.5374,
+    "price": 307.5,
+    "pct": 0.5366,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1248,16 +1248,16 @@
     "name": "Fifth Third Bancorp",
     "exDate": "2026-12-31",
     "amount": 0.42,
-    "price": 46.34,
-    "pct": 0.9063
+    "price": 46.58,
+    "pct": 0.9017
   },
   {
     "ticker": "PCG",
     "name": "PG&E CORP",
     "exDate": "2026-12-31",
     "amount": 0.075,
-    "price": 14.79,
-    "pct": 0.5071
+    "price": 14.74,
+    "pct": 0.5088
   },
   {
     "ticker": "STWD",
@@ -1272,8 +1272,8 @@
     "name": "Match Group",
     "exDate": "2027-01-06",
     "amount": 0.2,
-    "price": 42.91,
-    "pct": 0.4661,
+    "price": 42.37,
+    "pct": 0.472,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1282,8 +1282,8 @@
     "name": "Morningstar",
     "exDate": "2027-01-08",
     "amount": 0.55,
-    "price": 222.37,
-    "pct": 0.2473,
+    "price": 222.07,
+    "pct": 0.2477,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1292,8 +1292,8 @@
     "name": "Roper Technologies ",
     "exDate": "2027-01-04",
     "amount": 1.0,
-    "price": 452.21,
-    "pct": 0.2211,
+    "price": 452.82,
+    "pct": 0.2208,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1302,16 +1302,16 @@
     "name": "Ennis",
     "exDate": "2026-10-09",
     "amount": 0.2625,
-    "price": 18.66,
-    "pct": 1.4068
+    "price": 18.64,
+    "pct": 1.4083
   },
   {
     "ticker": "OFLX",
     "name": "Omega Flex",
     "exDate": "2026-12-18",
     "amount": 0.34,
-    "price": 21.3,
-    "pct": 1.5962,
+    "price": 21.39,
+    "pct": 1.5895,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1320,8 +1320,8 @@
     "name": "AbbVie Inc. Common Stock",
     "exDate": "2027-01-15",
     "amount": 1.73,
-    "price": 288.86,
-    "pct": 0.5989,
+    "price": 288.17,
+    "pct": 0.6003,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1330,8 +1330,8 @@
     "name": "Abbott Laboratories Common Stock",
     "exDate": "2027-01-15",
     "amount": 0.67,
-    "price": 106.18,
-    "pct": 0.631,
+    "price": 105.98,
+    "pct": 0.6322,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1340,8 +1340,8 @@
     "name": "GENERAL ELECTR",
     "exDate": "2026-12-28",
     "amount": 0.47,
-    "price": 346.82,
-    "pct": 0.1355,
+    "price": 347.91,
+    "pct": 0.1351,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1350,32 +1350,32 @@
     "name": "Darden Restaurants",
     "exDate": "2027-01-08",
     "amount": 1.62,
-    "price": 244,
-    "pct": 0.6639
+    "price": 243.49,
+    "pct": 0.6653
   },
   {
     "ticker": "SCHL",
     "name": "Scholastic Corporation - Common Stock",
     "exDate": "2027-01-29",
     "amount": 0.25,
-    "price": 34.53,
-    "pct": 0.724
+    "price": 33.84,
+    "pct": 0.7388
   },
   {
     "ticker": "LEN",
     "name": "Lennar Corporation",
     "exDate": "2026-10-07",
     "amount": 0.5,
-    "price": 63.06,
-    "pct": 0.7929
+    "price": 62.76,
+    "pct": 0.7967
   },
   {
     "ticker": "MKC",
     "name": "McCormick & Company Incorporated",
     "exDate": "2026-12-28",
     "amount": 0.51,
-    "price": 46.52,
-    "pct": 1.0962,
+    "price": 46.62,
+    "pct": 1.094,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1384,32 +1384,32 @@
     "name": "Freeport-McMoran Copper & Gold Inc",
     "exDate": "2027-01-15",
     "amount": 0.15,
-    "price": 51.08,
-    "pct": 0.2937
+    "price": 50.8,
+    "pct": 0.2953
   },
   {
     "ticker": "DAL",
     "name": "Delta Air Lines",
     "exDate": "2026-10-15",
     "amount": 0.215,
-    "price": 82.57,
-    "pct": 0.2604
+    "price": 82.29,
+    "pct": 0.2613
   },
   {
     "ticker": "T",
     "name": "AT&T",
     "exDate": "2027-01-11",
     "amount": 0.2775,
-    "price": 23.87,
-    "pct": 1.1625
+    "price": 23.95,
+    "pct": 1.1587
   },
   {
     "ticker": "EOG",
     "name": "EOG Resources",
     "exDate": "2027-01-15",
     "amount": 1.1,
-    "price": 146.66,
-    "pct": 0.75,
+    "price": 146.38,
+    "pct": 0.7515,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1418,16 +1418,16 @@
     "name": "Stryker Corporation",
     "exDate": "2026-12-31",
     "amount": 0.92,
-    "price": 291.71,
-    "pct": 0.3154
+    "price": 291.99,
+    "pct": 0.3151
   },
   {
     "ticker": "AXP",
     "name": "American Express Company",
     "exDate": "2027-01-08",
     "amount": 0.95,
-    "price": 299.92,
-    "pct": 0.3168,
+    "price": 300.29,
+    "pct": 0.3164,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1436,16 +1436,16 @@
     "name": "General Mills Inc",
     "exDate": "2027-01-11",
     "amount": 0.61,
-    "price": 30.35,
-    "pct": 2.0099
+    "price": 30.32,
+    "pct": 2.0119
   },
   {
     "ticker": "CL",
     "name": "Colgate-Palmolive Company Common Stock",
     "exDate": "2027-01-21",
     "amount": 0.53,
-    "price": 95.39,
-    "pct": 0.5556,
+    "price": 95.11,
+    "pct": 0.5572,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1454,7 +1454,7 @@
     "name": "Micron Technology",
     "exDate": "2026-12-28",
     "amount": 0.15,
-    "price": 772.21,
+    "price": 773.915,
     "pct": 0.0194
   },
   {
@@ -1462,8 +1462,8 @@
     "name": "Mastercard Inc",
     "exDate": "2027-01-08",
     "amount": 1.0,
-    "price": 668.04,
-    "pct": 0.1497,
+    "price": 669.88,
+    "pct": 0.1493,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1472,16 +1472,16 @@
     "name": "Watsco Inc",
     "exDate": "2026-10-16",
     "amount": 3.3,
-    "price": 277.04,
-    "pct": 1.1912
+    "price": 276.4,
+    "pct": 1.1939
   },
   {
     "ticker": "OC",
     "name": "Owens Corning Inc",
     "exDate": "2027-01-04",
     "amount": 0.83,
-    "price": 129.28,
-    "pct": 0.642,
+    "price": 128.92,
+    "pct": 0.6438,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1500,8 +1500,8 @@
     "name": "GE Vernova LLC",
     "exDate": "2027-01-12",
     "amount": 0.333333,
-    "price": 795.52,
-    "pct": 0.0419,
+    "price": 799.2,
+    "pct": 0.0417,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1510,16 +1510,16 @@
     "name": "CVS Health Corp",
     "exDate": "2026-10-22",
     "amount": 0.665,
-    "price": 79.33,
-    "pct": 0.8383
+    "price": 79.17,
+    "pct": 0.84
   },
   {
     "ticker": "GEHC",
     "name": "GE HealthCare Technologies",
     "exDate": "2027-01-15",
     "amount": 0.04,
-    "price": 78.67,
-    "pct": 0.0508,
+    "price": 78.54,
+    "pct": 0.0509,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1528,8 +1528,8 @@
     "name": "nVent Electric PLC",
     "exDate": "2027-01-22",
     "amount": 0.23,
-    "price": 118.25,
-    "pct": 0.1945,
+    "price": 118.49,
+    "pct": 0.1941,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1538,24 +1538,24 @@
     "name": "Accenture plc",
     "exDate": "2027-01-13",
     "amount": 1.71,
-    "price": 221.65,
-    "pct": 0.7715
+    "price": 223.75,
+    "pct": 0.7642
   },
   {
     "ticker": "EME",
     "name": "EMCOR Group",
     "exDate": "2026-10-15",
     "amount": 0.4,
-    "price": 676.56,
-    "pct": 0.0591
+    "price": 677.48,
+    "pct": 0.059
   },
   {
     "ticker": "AEM",
     "name": "Agnico Eagle Mines Limited",
     "exDate": "2026-12-01",
     "amount": 0.45,
-    "price": 167.62,
-    "pct": 0.2685,
+    "price": 167.39,
+    "pct": 0.2688,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1564,8 +1564,8 @@
     "name": "Applied Materials Inc",
     "exDate": "2027-02-25",
     "amount": 0.53,
-    "price": 298.13,
-    "pct": 0.1778,
+    "price": 299.945,
+    "pct": 0.1767,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1574,8 +1574,8 @@
     "name": "Clorox Co",
     "exDate": "2027-01-27",
     "amount": 1.25,
-    "price": 105.4,
-    "pct": 1.186,
+    "price": 104.67,
+    "pct": 1.1942,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1584,8 +1584,8 @@
     "name": "CenterPoint Energy, Inc (Holding Co) Common Stock",
     "exDate": "2027-02-18",
     "amount": 0.25,
-    "price": 40.03,
-    "pct": 0.6245,
+    "price": 40.13,
+    "pct": 0.623,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1594,8 +1594,8 @@
     "name": "Duke Energy Corporation",
     "exDate": "2026-11-13",
     "amount": 1.085,
-    "price": 126.33,
-    "pct": 0.8589,
+    "price": 126.88,
+    "pct": 0.8551,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1604,16 +1604,16 @@
     "name": "Edison International",
     "exDate": "2027-01-07",
     "amount": 0.93,
-    "price": 64.13,
-    "pct": 1.4502
+    "price": 64.06,
+    "pct": 1.4518
   },
   {
     "ticker": "GGG",
     "name": "Graco Inc",
     "exDate": "2027-01-15",
     "amount": 0.31,
-    "price": 70.04,
-    "pct": 0.4426,
+    "price": 70.08,
+    "pct": 0.4424,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1622,8 +1622,8 @@
     "name": "Garmin Ltd. Common Stock (Switzerland)",
     "exDate": "2026-12-11",
     "amount": 1.05,
-    "price": 276.05,
-    "pct": 0.3804,
+    "price": 277.87,
+    "pct": 0.3779,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1632,8 +1632,8 @@
     "name": "Honeywell International Inc",
     "exDate": "2026-11-13",
     "amount": 0.7,
-    "price": 228.94,
-    "pct": 0.3058,
+    "price": 229.11,
+    "pct": 0.3055,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1642,8 +1642,8 @@
     "name": "Kroger Company",
     "exDate": "2026-11-16",
     "amount": 0.39,
-    "price": 68.15,
-    "pct": 0.5723,
+    "price": 68.23,
+    "pct": 0.5716,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1652,8 +1652,8 @@
     "name": "Lowe's Companies Inc",
     "exDate": "2027-01-20",
     "amount": 1.25,
-    "price": 216.73,
-    "pct": 0.5768,
+    "price": 216.64,
+    "pct": 0.577,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1662,8 +1662,8 @@
     "name": "McDonald's Corporation",
     "exDate": "2026-12-01",
     "amount": 1.93,
-    "price": 284.5,
-    "pct": 0.6784,
+    "price": 283.91,
+    "pct": 0.6798,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1672,8 +1672,8 @@
     "name": "Marvell Technology Group Ltd",
     "exDate": "2027-01-08",
     "amount": 0.06,
-    "price": 160.73,
-    "pct": 0.0373,
+    "price": 161.53,
+    "pct": 0.0371,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1682,8 +1682,8 @@
     "name": "Microsoft Corporation - Common Stock",
     "exDate": "2027-02-18",
     "amount": 0.98,
-    "price": 458.08,
-    "pct": 0.2139,
+    "price": 458.91,
+    "pct": 0.2135,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1692,8 +1692,8 @@
     "name": "NiSource Inc Common Stock",
     "exDate": "2026-10-30",
     "amount": 0.3,
-    "price": 42.93,
-    "pct": 0.6988,
+    "price": 42.95,
+    "pct": 0.6985,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1702,8 +1702,8 @@
     "name": "PACCAR Inc",
     "exDate": "2027-02-10",
     "amount": 1.4,
-    "price": 105.12,
-    "pct": 1.3318,
+    "price": 105.13,
+    "pct": 1.3317,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -1712,8 +1712,8 @@
     "name": "Revvity Inc",
     "exDate": "2027-01-22",
     "amount": 0.07,
-    "price": 157.46,
-    "pct": 0.0445,
+    "price": 157.03,
+    "pct": 0.0446,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1722,8 +1722,8 @@
     "name": "Royal Bank Of Canada Common Stock",
     "exDate": "2027-01-26",
     "amount": 1.325,
-    "price": 181.12,
-    "pct": 0.7316,
+    "price": 181.24,
+    "pct": 0.7311,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1732,8 +1732,8 @@
     "name": "S&P Global Inc. Common Stock",
     "exDate": "2026-11-25",
     "amount": 0.97,
-    "price": 466.09,
-    "pct": 0.2081,
+    "price": 466.73,
+    "pct": 0.2078,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1742,8 +1742,8 @@
     "name": "TE Connectivity plc Ordinary Shares",
     "exDate": "2027-02-19",
     "amount": 0.78,
-    "price": 215.85,
-    "pct": 0.3614,
+    "price": 216.45,
+    "pct": 0.3604,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1752,8 +1752,8 @@
     "name": "Target Corporation Common Stock",
     "exDate": "2026-11-10",
     "amount": 1.16,
-    "price": 159.95,
-    "pct": 0.7252,
+    "price": 160.64,
+    "pct": 0.7221,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1762,8 +1762,8 @@
     "name": "TJX Companies",
     "exDate": "2027-02-11",
     "amount": 0.48,
-    "price": 137.36,
-    "pct": 0.3494,
+    "price": 137.51,
+    "pct": 0.3491,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1772,8 +1772,8 @@
     "name": "T-Mobile US",
     "exDate": "2027-02-25",
     "amount": 1.17,
-    "price": 168.79,
-    "pct": 0.6932,
+    "price": 169.045,
+    "pct": 0.6921,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1782,16 +1782,16 @@
     "name": "Texas Instruments Incorporated",
     "exDate": "2026-10-30",
     "amount": 1.52,
-    "price": 290.27,
-    "pct": 0.5237
+    "price": 291.86,
+    "pct": 0.5208
   },
   {
     "ticker": "VZ",
     "name": "Verizon Communications Inc. Common Stock",
     "exDate": "2027-01-08",
     "amount": 0.7075,
-    "price": 50.43,
-    "pct": 1.4029,
+    "price": 50.41,
+    "pct": 1.4035,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1800,15 +1800,15 @@
     "name": "Walmart Inc. Common Stock",
     "exDate": "2026-12-11",
     "amount": 0.2475,
-    "price": 122.42,
-    "pct": 0.2022
+    "price": 122.94,
+    "pct": 0.2013
   },
   {
     "ticker": "WWD",
     "name": "Woodward, Inc.",
     "exDate": "2026-11-19",
     "amount": 0.32,
-    "price": 370.57,
+    "price": 370.3,
     "pct": 0.0864
   },
   {
@@ -1816,7 +1816,7 @@
     "name": "Corning Incorporated",
     "exDate": "2026-11-13",
     "amount": 0.28,
-    "price": 107,
+    "price": 106.99,
     "pct": 0.2617,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -1826,8 +1826,8 @@
     "name": "MetLife",
     "exDate": "2026-11-03",
     "amount": 0.5925,
-    "price": 90.34,
-    "pct": 0.6559,
+    "price": 90.37,
+    "pct": 0.6556,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1836,16 +1836,16 @@
     "name": "Constellation Brands Inc Class A",
     "exDate": "2026-10-30",
     "amount": 1.03,
-    "price": 132.73,
-    "pct": 0.776
+    "price": 132.92,
+    "pct": 0.7749
   },
   {
     "ticker": "CARR",
     "name": "Carrier Global Corp",
     "exDate": "2027-01-20",
     "amount": 0.25,
-    "price": 49.62,
-    "pct": 0.5039,
+    "price": 49.87,
+    "pct": 0.5013,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1854,8 +1854,8 @@
     "name": "CF Industries Holdings Inc",
     "exDate": "2026-11-16",
     "amount": 0.6,
-    "price": 110.73,
-    "pct": 0.5419,
+    "price": 110.27,
+    "pct": 0.5441,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1864,8 +1864,8 @@
     "name": "STARBUCKS CORP",
     "exDate": "2026-11-13",
     "amount": 0.63,
-    "price": 104.6,
-    "pct": 0.6023,
+    "price": 104.72,
+    "pct": 0.6016,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1874,16 +1874,16 @@
     "name": "Levi Strauss & Co Class A",
     "exDate": "2026-10-21",
     "amount": 0.16,
-    "price": 21.36,
-    "pct": 0.7491
+    "price": 21.35,
+    "pct": 0.7494
   },
   {
     "ticker": "AEE",
     "name": "Ameren Corporation Common Stock",
     "exDate": "2026-12-08",
     "amount": 0.75,
-    "price": 107.77,
-    "pct": 0.6959,
+    "price": 107.82,
+    "pct": 0.6956,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1892,8 +1892,8 @@
     "name": "Carpenter Technology Corporation",
     "exDate": "2026-10-20",
     "amount": 0.2,
-    "price": 314.05,
-    "pct": 0.0637,
+    "price": 315.68,
+    "pct": 0.0634,
     "src": "yahoo"
   },
   {
@@ -1901,16 +1901,16 @@
     "name": "CSX Corporation",
     "exDate": "2026-11-30",
     "amount": 0.14,
-    "price": 48.6,
-    "pct": 0.2881
+    "price": 48.46,
+    "pct": 0.2889
   },
   {
     "ticker": "LMT",
     "name": "Lockheed Martin Corporation",
     "exDate": "2026-12-01",
     "amount": 3.6,
-    "price": 615.41,
-    "pct": 0.585,
+    "price": 614.74,
+    "pct": 0.5856,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1919,8 +1919,8 @@
     "name": "WD-40 Company - Common Stock",
     "exDate": "2027-01-15",
     "amount": 1.07,
-    "price": 228.92,
-    "pct": 0.4674,
+    "price": 225.7,
+    "pct": 0.4741,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -1929,8 +1929,8 @@
     "name": "Zoetis Inc",
     "exDate": "2027-01-20",
     "amount": 0.55,
-    "price": 82.8,
-    "pct": 0.6643,
+    "price": 82.76,
+    "pct": 0.6646,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1939,8 +1939,8 @@
     "name": "The PNC Financial Services Group, Inc.",
     "exDate": "2026-10-14",
     "amount": 2.0,
-    "price": 199.43,
-    "pct": 1.0029,
+    "price": 200.08,
+    "pct": 0.9996,
     "src": "yahoo"
   },
   {
@@ -1948,8 +1948,8 @@
     "name": "International Paper Company",
     "exDate": "2026-11-16",
     "amount": 0.463,
-    "price": 29.01,
-    "pct": 1.596,
+    "price": 28.92,
+    "pct": 1.601,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1958,8 +1958,8 @@
     "name": "Cummins Inc.",
     "exDate": "2026-11-20",
     "amount": 2.2,
-    "price": 443.06,
-    "pct": 0.4965,
+    "price": 444.27,
+    "pct": 0.4952,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -1968,32 +1968,32 @@
     "name": "Fastenal Company",
     "exDate": "2026-10-28",
     "amount": 0.26,
-    "price": 51.17,
-    "pct": 0.5081
+    "price": 51.22,
+    "pct": 0.5076
   },
   {
     "ticker": "JNJ",
     "name": "JOHNSON&JOHNSON",
     "exDate": "2026-11-24",
     "amount": 1.34,
-    "price": 254.84,
-    "pct": 0.5258
+    "price": 254.42,
+    "pct": 0.5267
   },
   {
     "ticker": "PG",
     "name": "PROCTER &GAMB",
     "exDate": "2026-10-23",
     "amount": 1.0885,
-    "price": 174.4,
-    "pct": 0.6241
+    "price": 173.94,
+    "pct": 0.6258
   },
   {
     "ticker": "CAT",
     "name": "Caterpillar Inc",
     "exDate": "2027-01-22",
     "amount": 1.63,
-    "price": 572.53,
-    "pct": 0.2847,
+    "price": 574.32,
+    "pct": 0.2838,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2002,7 +2002,7 @@
     "name": "DuPont de Nemours",
     "exDate": "2026-11-30",
     "amount": 0.6,
-    "price": 150.39,
+    "price": 150.38,
     "pct": 0.399,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2012,8 +2012,8 @@
     "name": "Entegris, Inc.",
     "exDate": "2026-10-28",
     "amount": 0.1,
-    "price": 145.16,
-    "pct": 0.0689,
+    "price": 144.72,
+    "pct": 0.0691,
     "src": "yahoo"
   },
   {
@@ -2021,8 +2021,8 @@
     "name": "Howmet Aerospace Inc",
     "exDate": "2026-11-06",
     "amount": 0.14,
-    "price": 244.8,
-    "pct": 0.0572,
+    "price": 243.89,
+    "pct": 0.0574,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2031,7 +2031,7 @@
     "name": "Targa Resources Inc",
     "exDate": "2026-10-30",
     "amount": 1.25,
-    "price": 312.35,
+    "price": 312.31,
     "pct": 0.4002,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2041,8 +2041,8 @@
     "name": "ASML Holding NV ADR",
     "exDate": "2026-10-27",
     "amount": 2.15072,
-    "price": 1345.83,
-    "pct": 0.1598,
+    "price": 1350,
+    "pct": 0.1593,
     "src": "yahoo"
   },
   {
@@ -2050,8 +2050,8 @@
     "name": "Costco Wholesale Corp",
     "exDate": "2026-11-24",
     "amount": 30.0,
-    "price": 1043.55,
-    "pct": 2.8748,
+    "price": 1047.7,
+    "pct": 2.8634,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2060,8 +2060,8 @@
     "name": "EQT Corporation",
     "exDate": "2026-11-04",
     "amount": 0.17,
-    "price": 48.2,
-    "pct": 0.3527,
+    "price": 48.4,
+    "pct": 0.3512,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2070,8 +2070,8 @@
     "name": "Penske Automotive Group, Inc. Common Stock",
     "exDate": "2026-11-13",
     "amount": 1.44,
-    "price": 214.01,
-    "pct": 0.6729,
+    "price": 213.66,
+    "pct": 0.674,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2080,16 +2080,16 @@
     "name": "Paychex",
     "exDate": "2026-10-26",
     "amount": 1.19,
-    "price": 107.75,
-    "pct": 1.1044
+    "price": 109.5,
+    "pct": 1.0868
   },
   {
     "ticker": "PPG",
     "name": "PPG Industries",
     "exDate": "2026-11-10",
     "amount": 0.74,
-    "price": 115.22,
-    "pct": 0.6422,
+    "price": 115.65,
+    "pct": 0.6399,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2098,8 +2098,8 @@
     "name": "Qnity Electronics, Inc",
     "exDate": "2027-02-26",
     "amount": 0.08,
-    "price": 109.01,
-    "pct": 0.0734,
+    "price": 109.35,
+    "pct": 0.0732,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2108,56 +2108,56 @@
     "name": "Regions Financial Corporation",
     "exDate": "2026-12-01",
     "amount": 0.3,
-    "price": 24.02,
-    "pct": 1.249
+    "price": 24.17,
+    "pct": 1.2412
   },
   {
     "ticker": "BNY",
     "name": "The Bank of New York Mellon Corporation Common Stock",
     "exDate": "2026-10-26",
     "amount": 0.63,
-    "price": 139.98,
-    "pct": 0.4501
+    "price": 140.63,
+    "pct": 0.448
   },
   {
     "ticker": "GS",
     "name": "Goldman Sachs Group Inc",
     "exDate": "2026-12-02",
     "amount": 5.0,
-    "price": 809.94,
-    "pct": 0.6173
+    "price": 811.48,
+    "pct": 0.6162
   },
   {
     "ticker": "AA",
     "name": "Alcoa Corp",
     "exDate": "2026-10-27",
     "amount": 0.1,
-    "price": 36.32,
-    "pct": 0.2753
+    "price": 36.11,
+    "pct": 0.2769
   },
   {
     "ticker": "DOW",
     "name": "Dow Inc",
     "exDate": "2026-11-30",
     "amount": 0.35,
-    "price": 26.22,
-    "pct": 1.3349
+    "price": 25.98,
+    "pct": 1.3472
   },
   {
     "ticker": "MS",
     "name": "Morgan Stanley Common Stock",
     "exDate": "2026-10-30",
     "amount": 1.15,
-    "price": 166.53,
-    "pct": 0.6906
+    "price": 167.29,
+    "pct": 0.6874
   },
   {
     "ticker": "NRG",
     "name": "NRG Energy Inc",
     "exDate": "2026-11-02",
     "amount": 0.475,
-    "price": 106.79,
-    "pct": 0.4448,
+    "price": 107.82,
+    "pct": 0.4405,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2166,8 +2166,8 @@
     "name": "American Electric Power Company",
     "exDate": "2026-11-10",
     "amount": 0.97,
-    "price": 124.53,
-    "pct": 0.7789,
+    "price": 124.81,
+    "pct": 0.7772,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2176,8 +2176,8 @@
     "name": "Citigroup",
     "exDate": "2026-11-02",
     "amount": 0.67,
-    "price": 109.79,
-    "pct": 0.6103,
+    "price": 110.43,
+    "pct": 0.6067,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2186,32 +2186,32 @@
     "name": "Southern Company",
     "exDate": "2026-11-16",
     "amount": 0.76,
-    "price": 92.57,
-    "pct": 0.821
+    "price": 92.81,
+    "pct": 0.8189
   },
   {
     "ticker": "GM",
     "name": "General Motors Company Common Stock",
     "exDate": "2026-12-04",
     "amount": 0.18,
-    "price": 89.18,
-    "pct": 0.2018
+    "price": 89.3,
+    "pct": 0.2016
   },
   {
     "ticker": "BC",
     "name": "Brunswick Corporation",
     "exDate": "2026-11-24",
     "amount": 0.44,
-    "price": 69.84,
-    "pct": 0.63
+    "price": 69.68,
+    "pct": 0.6315
   },
   {
     "ticker": "BAC",
     "name": "BANK OF AMERICA",
     "exDate": "2026-12-04",
     "amount": 0.32,
-    "price": 46.42,
-    "pct": 0.6894,
+    "price": 46.53,
+    "pct": 0.6877,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2220,8 +2220,8 @@
     "name": "Cadre Holdings, Inc",
     "exDate": "2026-10-30",
     "amount": 0.1,
-    "price": 32.03,
-    "pct": 0.3122,
+    "price": 31.8,
+    "pct": 0.3145,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2230,24 +2230,24 @@
     "name": "Liberty Oilfield Services Inc",
     "exDate": "2026-12-04",
     "amount": 0.1,
-    "price": 12.51,
-    "pct": 0.7994
+    "price": 12.53,
+    "pct": 0.7981
   },
   {
     "ticker": "LVS",
     "name": "Las Vegas Sands Corp. Common Stock",
     "exDate": "2026-11-02",
     "amount": 0.3,
-    "price": 35.16,
-    "pct": 0.8532
+    "price": 34.99,
+    "pct": 0.8574
   },
   {
     "ticker": "MCK",
     "name": "McKesson Corporation",
     "exDate": "2026-12-01",
     "amount": 0.94,
-    "price": 1076.02,
-    "pct": 0.0874,
+    "price": 1080.21,
+    "pct": 0.087,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2256,8 +2256,8 @@
     "name": "MSCI Inc.",
     "exDate": "2026-11-13",
     "amount": 2.05,
-    "price": 639.63,
-    "pct": 0.3205,
+    "price": 642.47,
+    "pct": 0.3191,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2266,16 +2266,16 @@
     "name": "Northern Trust",
     "exDate": "2026-12-04",
     "amount": 0.88,
-    "price": 154.31,
-    "pct": 0.5703
+    "price": 154.72,
+    "pct": 0.5688
   },
   {
     "ticker": "QCOM",
     "name": "Qualcomm Incorporated",
     "exDate": "2026-12-03",
     "amount": 0.92,
-    "price": 161.28,
-    "pct": 0.5704,
+    "price": 161.79,
+    "pct": 0.5686,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2284,16 +2284,16 @@
     "name": "Rollins",
     "exDate": "2026-11-10",
     "amount": 0.2,
-    "price": 37.91,
-    "pct": 0.5276
+    "price": 37.93,
+    "pct": 0.5273
   },
   {
     "ticker": "SHW",
     "name": "Sherwin-Williams Company",
     "exDate": "2026-11-13",
     "amount": 0.8,
-    "price": 340.69,
-    "pct": 0.2348,
+    "price": 341.12,
+    "pct": 0.2345,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2302,24 +2302,24 @@
     "name": "Ally Financial",
     "exDate": "2026-11-02",
     "amount": 0.35,
-    "price": 37.21,
-    "pct": 0.9406
+    "price": 37.22,
+    "pct": 0.9404
   },
   {
     "ticker": "EWBC",
     "name": "East West Bancorp",
     "exDate": "2026-11-02",
     "amount": 0.8,
-    "price": 113.15,
-    "pct": 0.707
+    "price": 113.61,
+    "pct": 0.7042
   },
   {
     "ticker": "FNB",
     "name": "F.N.B. Corp",
     "exDate": "2026-12-01",
     "amount": 0.13,
-    "price": 14.95,
-    "pct": 0.8696,
+    "price": 15,
+    "pct": 0.8667,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2328,24 +2328,24 @@
     "name": "International Business Machine",
     "exDate": "2026-11-10",
     "amount": 1.69,
-    "price": 282.02,
-    "pct": 0.5992
+    "price": 280.76,
+    "pct": 0.6019
   },
   {
     "ticker": "KMI",
     "name": "Kinder Morgan",
     "exDate": "2026-11-02",
     "amount": 0.2975,
-    "price": 33.37,
-    "pct": 0.8915
+    "price": 33.26,
+    "pct": 0.8945
   },
   {
     "ticker": "MTX",
     "name": "Minerals Technologies Inc",
     "exDate": "2026-11-05",
     "amount": 0.13,
-    "price": 54.78,
-    "pct": 0.2373,
+    "price": 54.96,
+    "pct": 0.2365,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2354,24 +2354,24 @@
     "name": "Nextera Energy Inc",
     "exDate": "2026-11-27",
     "amount": 0.6232,
-    "price": 82.86,
-    "pct": 0.7521
+    "price": 83.04,
+    "pct": 0.7505
   },
   {
     "ticker": "NEM",
     "name": "Newmont Goldcorp Corp",
     "exDate": "2026-11-25",
     "amount": 0.26,
-    "price": 106.61,
-    "pct": 0.2439
+    "price": 106.51,
+    "pct": 0.2441
   },
   {
     "ticker": "ODFL",
     "name": "Old Dominion Freight Line",
     "exDate": "2026-12-02",
     "amount": 0.29,
-    "price": 168.4,
-    "pct": 0.1722,
+    "price": 169.64,
+    "pct": 0.171,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2380,8 +2380,8 @@
     "name": "Regal Rexnord Corporation",
     "exDate": "2026-12-31",
     "amount": 0.35,
-    "price": 168.42,
-    "pct": 0.2078,
+    "price": 168.01,
+    "pct": 0.2083,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2390,8 +2390,8 @@
     "name": "Sirius XM Holdings Inc. - Common Stock",
     "exDate": "2026-11-06",
     "amount": 0.27,
-    "price": 32.64,
-    "pct": 0.8272,
+    "price": 32.76,
+    "pct": 0.8242,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2400,8 +2400,8 @@
     "name": "United Rentals",
     "exDate": "2026-11-10",
     "amount": 1.97,
-    "price": 1099.29,
-    "pct": 0.1792,
+    "price": 1104.27,
+    "pct": 0.1784,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2410,8 +2410,8 @@
     "name": "VeriSign",
     "exDate": "2026-11-17",
     "amount": 0.81,
-    "price": 335.2,
-    "pct": 0.2416,
+    "price": 337.92,
+    "pct": 0.2397,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2420,8 +2420,8 @@
     "name": "Western Digital Corporation - Common Stock",
     "exDate": "2026-12-04",
     "amount": 0.175,
-    "price": 350.58,
-    "pct": 0.0499,
+    "price": 351.5,
+    "pct": 0.0498,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2430,8 +2430,8 @@
     "name": "Archrock, Inc.",
     "exDate": "2026-11-03",
     "amount": 0.23,
-    "price": 28.02,
-    "pct": 0.8208,
+    "price": 28.26,
+    "pct": 0.8139,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2440,8 +2440,8 @@
     "name": "Avery Dennison Corporation",
     "exDate": "2026-12-02",
     "amount": 1.0,
-    "price": 172.87,
-    "pct": 0.5785,
+    "price": 172.24,
+    "pct": 0.5806,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2450,8 +2450,8 @@
     "name": "Cboe Global Markets Inc.",
     "exDate": "2026-11-30",
     "amount": 0.86,
-    "price": 371.83,
-    "pct": 0.2313,
+    "price": 371.98,
+    "pct": 0.2312,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2460,8 +2460,8 @@
     "name": "Crown Holdings, Inc",
     "exDate": "2026-11-05",
     "amount": 0.35,
-    "price": 119.54,
-    "pct": 0.2928,
+    "price": 119.63,
+    "pct": 0.2926,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2470,16 +2470,16 @@
     "name": "Corteva Inc",
     "exDate": "2026-12-01",
     "amount": 0.05,
-    "price": 7.63,
-    "pct": 0.6553
+    "price": 7.61,
+    "pct": 0.657
   },
   {
     "ticker": "DMLP",
     "name": "Dorchester Minerals LP",
     "exDate": "2026-11-02",
     "amount": 0.882297,
-    "price": 25.57,
-    "pct": 3.4505,
+    "price": 25.41,
+    "pct": 3.4722,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2488,16 +2488,16 @@
     "name": "Comfort Systems USA Inc.",
     "exDate": "2026-11-12",
     "amount": 1.0,
-    "price": 1176.68,
-    "pct": 0.085
+    "price": 1173.11,
+    "pct": 0.0852
   },
   {
     "ticker": "IR",
     "name": "Ingersoll Rand Inc.",
     "exDate": "2026-11-12",
     "amount": 0.02,
-    "price": 84.59,
-    "pct": 0.0236,
+    "price": 84.12,
+    "pct": 0.0238,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2506,8 +2506,8 @@
     "name": "L3Harris Technologies, Inc",
     "exDate": "2026-12-04",
     "amount": 1.25,
-    "price": 274.74,
-    "pct": 0.455,
+    "price": 274.8,
+    "pct": 0.4549,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2516,8 +2516,8 @@
     "name": "Macy's Inc",
     "exDate": "2026-12-15",
     "amount": 0.1915,
-    "price": 17.94,
-    "pct": 1.0674,
+    "price": 17.89,
+    "pct": 1.0704,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2526,8 +2526,8 @@
     "name": "Charles Schwab Corporation (The) Common Stock",
     "exDate": "2026-11-13",
     "amount": 0.32,
-    "price": 94.39,
-    "pct": 0.339,
+    "price": 94.75,
+    "pct": 0.3377,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2536,40 +2536,40 @@
     "name": "Schlumberger NV",
     "exDate": "2026-12-02",
     "amount": 0.295,
-    "price": 46.36,
-    "pct": 0.6363
+    "price": 46.27,
+    "pct": 0.6376
   },
   {
     "ticker": "MCO",
     "name": "Moody's Corporation Common Stock",
     "exDate": "2026-11-20",
     "amount": 1.03,
-    "price": 480.56,
-    "pct": 0.2143
+    "price": 481.79,
+    "pct": 0.2138
   },
   {
     "ticker": "BX",
     "name": "Blackstone Inc. Common Stock",
     "exDate": "2026-11-02",
     "amount": 1.12,
-    "price": 114.16,
-    "pct": 0.9811
+    "price": 114.26,
+    "pct": 0.9802
   },
   {
     "ticker": "ARLP",
     "name": "Alliance Resource Partners LP",
     "exDate": "2026-11-06",
     "amount": 0.6,
-    "price": 22.57,
-    "pct": 2.6584
+    "price": 22.67,
+    "pct": 2.6467
   },
   {
     "ticker": "LIN",
     "name": "Linde PLC",
     "exDate": "2026-12-03",
     "amount": 1.6,
-    "price": 502.92,
-    "pct": 0.3181,
+    "price": 502.56,
+    "pct": 0.3184,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2578,7 +2578,7 @@
     "name": "Eli Lilly and Company Common Stock",
     "exDate": "2027-02-12",
     "amount": 1.99,
-    "price": 1321.59,
+    "price": 1321.72,
     "pct": 0.1506,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2588,24 +2588,24 @@
     "name": "Brown & Brown Inc.",
     "exDate": "2026-11-04",
     "amount": 0.18,
-    "price": 72.62,
-    "pct": 0.2479
+    "price": 72.5,
+    "pct": 0.2483
   },
   {
     "ticker": "SCCO",
     "name": "Southern Copper Corporation",
     "exDate": "2026-11-03",
     "amount": 1.3,
-    "price": 142.96,
-    "pct": 0.9093
+    "price": 142.45,
+    "pct": 0.9126
   },
   {
     "ticker": "AWK",
     "name": "American Water Works Company,",
     "exDate": "2027-02-09",
     "amount": 0.895,
-    "price": 152.75,
-    "pct": 0.5859,
+    "price": 153.24,
+    "pct": 0.5841,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2614,7 +2614,7 @@
     "name": "Cintas Corporation",
     "exDate": "2026-11-13",
     "amount": 0.52,
-    "price": 224.33,
+    "price": 224.3,
     "pct": 0.2318,
     "src": "yahoo",
     "amountSrc": "declared"
@@ -2624,7 +2624,7 @@
     "name": "Eaton Corporation PLC",
     "exDate": "2026-11-10",
     "amount": 1.1,
-    "price": 329.41,
+    "price": 329.44,
     "pct": 0.3339,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2634,8 +2634,8 @@
     "name": "Hilton Worldwide Holdings Inc",
     "exDate": "2026-12-01",
     "amount": 0.15,
-    "price": 350.26,
-    "pct": 0.0428,
+    "price": 351.15,
+    "pct": 0.0427,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2644,16 +2644,16 @@
     "name": "Omega Healthcare Investors",
     "exDate": "2026-11-05",
     "amount": 0.68,
-    "price": 48.71,
-    "pct": 1.396
+    "price": 48.57,
+    "pct": 1.4
   },
   {
     "ticker": "WELL",
     "name": "Welltower Inc",
     "exDate": "2026-11-10",
     "amount": 0.85,
-    "price": 258.12,
-    "pct": 0.3293,
+    "price": 258.65,
+    "pct": 0.3286,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2662,8 +2662,8 @@
     "name": "Wells Fargo & Company Common Stock",
     "exDate": "2026-11-06",
     "amount": 0.5,
-    "price": 78.05,
-    "pct": 0.6406,
+    "price": 78.3,
+    "pct": 0.6386,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2672,8 +2672,8 @@
     "name": "Arthur J. Gallagher",
     "exDate": "2026-12-07",
     "amount": 0.7,
-    "price": 282.32,
-    "pct": 0.2479,
+    "price": 280.72,
+    "pct": 0.2494,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2682,8 +2682,8 @@
     "name": "Amgen Inc",
     "exDate": "2027-02-12",
     "amount": 2.64,
-    "price": 468.3,
-    "pct": 0.5637,
+    "price": 466.96,
+    "pct": 0.5654,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2692,8 +2692,8 @@
     "name": "Ball Corporation",
     "exDate": "2026-12-01",
     "amount": 0.2,
-    "price": 63.4,
-    "pct": 0.3155,
+    "price": 63.32,
+    "pct": 0.3159,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2702,8 +2702,8 @@
     "name": "Baker Hughes Co",
     "exDate": "2026-11-10",
     "amount": 0.23,
-    "price": 47.98,
-    "pct": 0.4794,
+    "price": 47.75,
+    "pct": 0.4817,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2712,8 +2712,8 @@
     "name": "The Cheesecake Factory",
     "exDate": "2026-11-10",
     "amount": 0.3,
-    "price": 93.88,
-    "pct": 0.3196,
+    "price": 94.21,
+    "pct": 0.3184,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2722,8 +2722,8 @@
     "name": "Dominion Energy Inc",
     "exDate": "2026-12-04",
     "amount": 0.6675,
-    "price": 66.13,
-    "pct": 1.0094,
+    "price": 66.18,
+    "pct": 1.0086,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2732,8 +2732,8 @@
     "name": "TechnipFMC PLC",
     "exDate": "2026-11-17",
     "amount": 0.05,
-    "price": 61.56,
-    "pct": 0.0812,
+    "price": 61.36,
+    "pct": 0.0815,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2742,8 +2742,8 @@
     "name": "W.W. Grainger, Inc",
     "exDate": "2026-11-09",
     "amount": 2.49,
-    "price": 1416.94,
-    "pct": 0.1757,
+    "price": 1411.36,
+    "pct": 0.1764,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2752,24 +2752,24 @@
     "name": "Valero Energy Corporation Common Stock",
     "exDate": "2026-11-24",
     "amount": 1.2,
-    "price": 364.9,
-    "pct": 0.3289
+    "price": 365.69,
+    "pct": 0.3281
   },
   {
     "ticker": "V",
     "name": "Visa Inc.",
     "exDate": "2026-11-10",
     "amount": 0.78,
-    "price": 437.75,
-    "pct": 0.1782
+    "price": 438.72,
+    "pct": 0.1778
   },
   {
     "ticker": "CI",
     "name": "The Cigna Group",
     "exDate": "2026-12-03",
     "amount": 1.56,
-    "price": 262.94,
-    "pct": 0.5933,
+    "price": 261.59,
+    "pct": 0.5964,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2778,8 +2778,8 @@
     "name": "Cognizant Technology Solutions Corp Class A",
     "exDate": "2026-11-13",
     "amount": 0.33,
-    "price": 59.89,
-    "pct": 0.551,
+    "price": 60.05,
+    "pct": 0.5495,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2788,8 +2788,8 @@
     "name": "D.R. Horton",
     "exDate": "2026-11-12",
     "amount": 0.5,
-    "price": 130.01,
-    "pct": 0.3846,
+    "price": 129.98,
+    "pct": 0.3847,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2798,8 +2798,8 @@
     "name": "eBay Inc",
     "exDate": "2026-12-04",
     "amount": 0.31,
-    "price": 101.06,
-    "pct": 0.3067,
+    "price": 101.13,
+    "pct": 0.3065,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2808,8 +2808,8 @@
     "name": "Eldorado Gold Corporation Ordinary Shares",
     "exDate": "2026-12-01",
     "amount": 0.075,
-    "price": 28.57,
-    "pct": 0.2625,
+    "price": 28.52,
+    "pct": 0.263,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2818,15 +2818,15 @@
     "name": "The Hershey Company Common Stock",
     "exDate": "2026-11-16",
     "amount": 1.452,
-    "price": 169.81,
-    "pct": 0.8551
+    "price": 169.96,
+    "pct": 0.8543
   },
   {
     "ticker": "PH",
     "name": "Parker-Hannifin Corporation Common",
     "exDate": "2026-11-13",
     "amount": 2.0,
-    "price": 941.85,
+    "price": 942.06,
     "pct": 0.2123,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -2836,8 +2836,8 @@
     "name": "PVH Corp",
     "exDate": "2026-11-25",
     "amount": 0.0375,
-    "price": 88.8,
-    "pct": 0.0422,
+    "price": 88.11,
+    "pct": 0.0426,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2856,8 +2856,8 @@
     "name": "BP p.l.c. Common Stock",
     "exDate": "2026-11-13",
     "amount": 0.5196,
-    "price": 43.35,
-    "pct": 1.1986,
+    "price": 43.36,
+    "pct": 1.1983,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2866,8 +2866,8 @@
     "name": "Cameco Corp",
     "exDate": "2026-11-30",
     "amount": 0.172,
-    "price": 66.83,
-    "pct": 0.2574,
+    "price": 66.69,
+    "pct": 0.2579,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2876,16 +2876,16 @@
     "name": "Constellation Energy Corp",
     "exDate": "2026-11-16",
     "amount": 0.4265,
-    "price": 278.95,
-    "pct": 0.1529
+    "price": 279.81,
+    "pct": 0.1524
   },
   {
     "ticker": "CVX",
     "name": "Chevron Corporation Common Stock",
     "exDate": "2026-11-18",
     "amount": 1.78,
-    "price": 208.26,
-    "pct": 0.8547,
+    "price": 208.29,
+    "pct": 0.8546,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2894,8 +2894,8 @@
     "name": "Exelon Corporation",
     "exDate": "2026-12-04",
     "amount": 0.42,
-    "price": 43.45,
-    "pct": 0.9666,
+    "price": 43.62,
+    "pct": 0.9629,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2904,8 +2904,8 @@
     "name": "Illinois Tool Works Inc",
     "exDate": "2026-12-31",
     "amount": 1.72,
-    "price": 275.5,
-    "pct": 0.6243,
+    "price": 275.78,
+    "pct": 0.6237,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2914,8 +2914,8 @@
     "name": "MGIC Investment",
     "exDate": "2026-11-12",
     "amount": 0.17,
-    "price": 26.37,
-    "pct": 0.6447,
+    "price": 26.29,
+    "pct": 0.6466,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2934,8 +2934,8 @@
     "name": "Provident Financial Services",
     "exDate": "2026-11-13",
     "amount": 0.24,
-    "price": 18.92,
-    "pct": 1.2685,
+    "price": 19.08,
+    "pct": 1.2579,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2944,8 +2944,8 @@
     "name": "ResMed Inc",
     "exDate": "2026-11-12",
     "amount": 0.66,
-    "price": 238.92,
-    "pct": 0.2762,
+    "price": 238.79,
+    "pct": 0.2764,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2954,8 +2954,8 @@
     "name": "Rtx Corp",
     "exDate": "2026-11-20",
     "amount": 0.73,
-    "price": 206.21,
-    "pct": 0.354,
+    "price": 206.84,
+    "pct": 0.3529,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2964,8 +2964,8 @@
     "name": "Exxon Mobil Corp",
     "exDate": "2026-11-16",
     "amount": 1.07,
-    "price": 158.62,
-    "pct": 0.6746,
+    "price": 158.67,
+    "pct": 0.6744,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -2974,8 +2974,8 @@
     "name": "Zions Bancorporation",
     "exDate": "2026-11-12",
     "amount": 0.48,
-    "price": 55.34,
-    "pct": 0.8674,
+    "price": 55.61,
+    "pct": 0.8632,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -2984,16 +2984,16 @@
     "name": "FTAI Aviation",
     "exDate": "2026-11-10",
     "amount": 0.5,
-    "price": 190.66,
-    "pct": 0.2622
+    "price": 189.78,
+    "pct": 0.2635
   },
   {
     "ticker": "REGN",
     "name": "Regeneron Pharmaceuticals",
     "exDate": "2026-11-20",
     "amount": 0.94,
-    "price": 1036.38,
-    "pct": 0.0907,
+    "price": 1032.19,
+    "pct": 0.0911,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3002,24 +3002,24 @@
     "name": "Entergy Corporation",
     "exDate": "2026-11-13",
     "amount": 0.68,
-    "price": 104.02,
-    "pct": 0.6537
+    "price": 104.37,
+    "pct": 0.6515
   },
   {
     "ticker": "ROK",
     "name": "Rockwell Automation, Inc",
     "exDate": "2026-11-16",
     "amount": 1.45,
-    "price": 397.84,
-    "pct": 0.3645
+    "price": 397.36,
+    "pct": 0.3649
   },
   {
     "ticker": "EL",
     "name": "Estee Lauder Companies",
     "exDate": "2026-11-30",
     "amount": 0.35,
-    "price": 103.03,
-    "pct": 0.3397,
+    "price": 103.51,
+    "pct": 0.3381,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3028,16 +3028,16 @@
     "name": "Diamondback Energy",
     "exDate": "2026-11-12",
     "amount": 1.18,
-    "price": 173.17,
-    "pct": 0.6814
+    "price": 173.05,
+    "pct": 0.6819
   },
   {
     "ticker": "PAYC",
     "name": "Paycom Software",
     "exDate": "2026-11-23",
     "amount": 0.375,
-    "price": 245.25,
-    "pct": 0.1529,
+    "price": 247.78,
+    "pct": 0.1513,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3046,32 +3046,32 @@
     "name": "CVR Energy",
     "exDate": "2026-11-16",
     "amount": 0.1,
-    "price": 25.25,
-    "pct": 0.396
+    "price": 25.53,
+    "pct": 0.3917
   },
   {
     "ticker": "VNOM",
     "name": "Viper Energy UtA",
     "exDate": "2026-11-12",
     "amount": 0.5,
-    "price": 39.51,
-    "pct": 1.2655
+    "price": 39.56,
+    "pct": 1.2639
   },
   {
     "ticker": "WAL",
     "name": "Western Alliance Bancorporation",
     "exDate": "2026-11-12",
     "amount": 0.46,
-    "price": 62,
-    "pct": 0.7419
+    "price": 62.27,
+    "pct": 0.7387
   },
   {
     "ticker": "CCEP",
     "name": "Coca-Cola European Partners PLC",
     "exDate": "2026-11-19",
     "amount": 1.205,
-    "price": 114.84,
-    "pct": 1.0493,
+    "price": 115.1,
+    "pct": 1.0469,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -3080,31 +3080,31 @@
     "name": "APPLE COMPUTER INC",
     "exDate": "2026-11-12",
     "amount": 0.27,
-    "price": 341.91,
-    "pct": 0.079
+    "price": 341.54,
+    "pct": 0.0791
   },
   {
     "ticker": "TRI",
     "name": "Thomson Reuters Corp Common Shares",
     "exDate": "2026-11-18",
     "amount": 0.655,
-    "price": 100.53,
-    "pct": 0.6515
+    "price": 100.67,
+    "pct": 0.6506
   },
   {
     "ticker": "VTRS",
     "name": "Viatris Inc. - Common Stock",
     "exDate": "2026-11-23",
     "amount": 0.12,
-    "price": 19.72,
-    "pct": 0.6085
+    "price": 19.68,
+    "pct": 0.6098
   },
   {
     "ticker": "BAX",
     "name": "Baxter International Inc",
     "exDate": "2026-11-27",
     "amount": 0.01,
-    "price": 26.27,
+    "price": 26.28,
     "pct": 0.0381,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -3114,16 +3114,16 @@
     "name": "Peabody Energy Corp",
     "exDate": "2026-11-19",
     "amount": 0.075,
-    "price": 16.54,
-    "pct": 0.4534
+    "price": 16.47,
+    "pct": 0.4554
   },
   {
     "ticker": "CDW",
     "name": "CDW Corp",
     "exDate": "2026-11-25",
     "amount": 0.68,
-    "price": 182.7,
-    "pct": 0.3722,
+    "price": 183.18,
+    "pct": 0.3712,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3132,16 +3132,16 @@
     "name": "Cencora Inc",
     "exDate": "2026-11-13",
     "amount": 0.66,
-    "price": 357.28,
-    "pct": 0.1847
+    "price": 359.46,
+    "pct": 0.1836
   },
   {
     "ticker": "ENB",
     "name": "Enbridge Inc",
     "exDate": "2027-02-16",
     "amount": 0.695221,
-    "price": 48.58,
-    "pct": 1.4312,
+    "price": 48.48,
+    "pct": 1.434,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3150,8 +3150,8 @@
     "name": "Hubbell Inc",
     "exDate": "2026-11-30",
     "amount": 1.52,
-    "price": 432.92,
-    "pct": 0.3511,
+    "price": 432.31,
+    "pct": 0.3516,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3160,8 +3160,8 @@
     "name": "Kraft Heinz Co",
     "exDate": "2026-12-04",
     "amount": 0.4,
-    "price": 23.73,
-    "pct": 1.6856,
+    "price": 23.64,
+    "pct": 1.692,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3170,8 +3170,8 @@
     "name": "Kimco Realty Corporation (HC) Common Stock",
     "exDate": "2026-12-04",
     "amount": 0.28,
-    "price": 24.51,
-    "pct": 1.1424,
+    "price": 24.57,
+    "pct": 1.1396,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3180,8 +3180,8 @@
     "name": "3M Company",
     "exDate": "2026-11-13",
     "amount": 0.78,
-    "price": 184.75,
-    "pct": 0.4222,
+    "price": 184.85,
+    "pct": 0.422,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3190,8 +3190,8 @@
     "name": "PayPal Holdings",
     "exDate": "2026-12-04",
     "amount": 0.14,
-    "price": 55.27,
-    "pct": 0.2533,
+    "price": 55.615,
+    "pct": 0.2517,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3200,8 +3200,8 @@
     "name": "Silgan Holdings Inc. Common Stock",
     "exDate": "2026-12-01",
     "amount": 0.21,
-    "price": 37.37,
-    "pct": 0.5619,
+    "price": 37.52,
+    "pct": 0.5597,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3210,8 +3210,8 @@
     "name": "Solstice Advanced Materials Inc.",
     "exDate": "2026-11-25",
     "amount": 0.075,
-    "price": 72.23,
-    "pct": 0.1038,
+    "price": 71.97,
+    "pct": 0.1042,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3220,8 +3220,8 @@
     "name": "Suncor Energy Inc. Common Stock",
     "exDate": "2026-12-03",
     "amount": 0.4625,
-    "price": 67.83,
-    "pct": 0.6819,
+    "price": 67.86,
+    "pct": 0.6816,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3240,8 +3240,8 @@
     "name": "TORM plc - Class A Common",
     "exDate": "2026-11-17",
     "amount": 1.35,
-    "price": 38.07,
-    "pct": 3.5461,
+    "price": 38.09,
+    "pct": 3.5442,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3250,32 +3250,32 @@
     "name": "Emerson Electric Company",
     "exDate": "2026-11-13",
     "amount": 0.595,
-    "price": 161.93,
-    "pct": 0.3674
+    "price": 161.89,
+    "pct": 0.3675
   },
   {
     "ticker": "RGR",
     "name": "Sturm Ruger & Company Inc",
     "exDate": "2026-11-20",
     "amount": 0.18,
-    "price": 53.06,
-    "pct": 0.3392
+    "price": 52.43,
+    "pct": 0.3433
   },
   {
     "ticker": "COF",
     "name": "Capital One Financial Corporation",
     "exDate": "2026-11-16",
     "amount": 0.8,
-    "price": 169.14,
-    "pct": 0.473
+    "price": 169.88,
+    "pct": 0.4709
   },
   {
     "ticker": "AFL",
     "name": "Aflac Inc",
     "exDate": "2027-02-17",
     "amount": 0.64,
-    "price": 115.08,
-    "pct": 0.5561,
+    "price": 115.07,
+    "pct": 0.5562,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3284,24 +3284,24 @@
     "name": "ConocoPhillips",
     "exDate": "2026-11-16",
     "amount": 0.93,
-    "price": 135.81,
-    "pct": 0.6848
+    "price": 135.24,
+    "pct": 0.6877
   },
   {
     "ticker": "ADM",
     "name": "Archer-Daniels-Midland Company",
     "exDate": "2026-11-18",
     "amount": 0.52,
-    "price": 61.89,
-    "pct": 0.8402
+    "price": 61.63,
+    "pct": 0.8437
   },
   {
     "ticker": "EXPE",
     "name": "EXPEDIA",
     "exDate": "2026-11-18",
     "amount": 0.48,
-    "price": 238.98,
-    "pct": 0.2009,
+    "price": 239.17,
+    "pct": 0.2007,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3310,16 +3310,16 @@
     "name": "Ferguson Enterprises Inc",
     "exDate": "2026-11-20",
     "amount": 0.89,
-    "price": 238.05,
-    "pct": 0.3739
+    "price": 237.61,
+    "pct": 0.3746
   },
   {
     "ticker": "FTV",
     "name": "Fortive Corp",
     "exDate": "2026-11-27",
     "amount": 0.07,
-    "price": 64.55,
-    "pct": 0.1084,
+    "price": 64.38,
+    "pct": 0.1087,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3328,8 +3328,8 @@
     "name": "ITT Inc.",
     "exDate": "2026-12-04",
     "amount": 0.386,
-    "price": 229.76,
-    "pct": 0.168,
+    "price": 229.35,
+    "pct": 0.1683,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3338,16 +3338,16 @@
     "name": "Kodiak Gas Services Inc",
     "exDate": "2026-11-16",
     "amount": 0.51,
-    "price": 46.28,
-    "pct": 1.102
+    "price": 46.34,
+    "pct": 1.1006
   },
   {
     "ticker": "TPL",
     "name": "Texas Pacific Land Corporation",
     "exDate": "2026-12-01",
     "amount": 0.6,
-    "price": 277.51,
-    "pct": 0.2162,
+    "price": 276.49,
+    "pct": 0.217,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -3356,40 +3356,40 @@
     "name": "United Parcel Service",
     "exDate": "2026-11-16",
     "amount": 1.64,
-    "price": 113.15,
-    "pct": 1.4494
+    "price": 113.19,
+    "pct": 1.4489
   },
   {
     "ticker": "MC",
     "name": "Moelis & Co",
     "exDate": "2026-11-16",
     "amount": 0.65,
-    "price": 44.48,
-    "pct": 1.4613
+    "price": 44.82,
+    "pct": 1.4502
   },
   {
     "ticker": "DTE",
     "name": "DTE Energy Company",
     "exDate": "2026-12-21",
     "amount": 1.245,
-    "price": 134.28,
-    "pct": 0.9272
+    "price": 134.73,
+    "pct": 0.9241
   },
   {
     "ticker": "ATO",
     "name": "Atmos Energy Corporation Common Stock",
     "exDate": "2026-11-23",
     "amount": 1.09,
-    "price": 164.62,
-    "pct": 0.6621
+    "price": 164.76,
+    "pct": 0.6616
   },
   {
     "ticker": "CG",
     "name": "Carlyle Group Inc",
     "exDate": "2026-11-16",
     "amount": 0.35,
-    "price": 36.85,
-    "pct": 0.9498,
+    "price": 36.73,
+    "pct": 0.9529,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3398,8 +3398,8 @@
     "name": "CME Group Inc",
     "exDate": "2026-12-11",
     "amount": 1.3,
-    "price": 317.37,
-    "pct": 0.4096,
+    "price": 317.25,
+    "pct": 0.4098,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3408,8 +3408,8 @@
     "name": "Core Natural Resources Inc (ex-Consol Energy)",
     "exDate": "2026-11-30",
     "amount": 0.1,
-    "price": 78.69,
-    "pct": 0.1271,
+    "price": 79.72,
+    "pct": 0.1254,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3418,8 +3418,8 @@
     "name": "FactSet Research Systems Inc.",
     "exDate": "2026-11-30",
     "amount": 1.16,
-    "price": 307,
-    "pct": 0.3779,
+    "price": 306.11,
+    "pct": 0.3789,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3428,32 +3428,32 @@
     "name": "KLA Corporation",
     "exDate": "2026-11-16",
     "amount": 0.23,
-    "price": 138.06,
-    "pct": 0.1666
+    "price": 138.395,
+    "pct": 0.1662
   },
   {
     "ticker": "MAR",
     "name": "Marriott International - Class A Common Stock",
     "exDate": "2026-11-19",
     "amount": 0.73,
-    "price": 399.7,
-    "pct": 0.1826
+    "price": 400.42,
+    "pct": 0.1823
   },
   {
     "ticker": "MCHP",
     "name": "Microchip Technology Inc",
     "exDate": "2026-11-23",
     "amount": 0.455,
-    "price": 65.59,
-    "pct": 0.6937
+    "price": 66.14,
+    "pct": 0.6879
   },
   {
     "ticker": "PAAS",
     "name": "Pan American Silver Corp. Common Stock",
     "exDate": "2026-11-16",
     "amount": 0.184,
-    "price": 33.44,
-    "pct": 0.5502,
+    "price": 33.34,
+    "pct": 0.5519,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -3462,16 +3462,16 @@
     "name": "Snap-On Incorporated Common Stock",
     "exDate": "2026-11-20",
     "amount": 2.75,
-    "price": 346.68,
-    "pct": 0.7932
+    "price": 346.95,
+    "pct": 0.7926
   },
   {
     "ticker": "TPR",
     "name": "Tapestry Inc",
     "exDate": "2026-12-04",
     "amount": 0.4625,
-    "price": 124.21,
-    "pct": 0.3724,
+    "price": 122.46,
+    "pct": 0.3777,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3480,16 +3480,16 @@
     "name": "Tractor Supply Company",
     "exDate": "2026-11-23",
     "amount": 0.24,
-    "price": 34.7,
-    "pct": 0.6916
+    "price": 34.82,
+    "pct": 0.6893
   },
   {
     "ticker": "TXRH",
     "name": "Texas Roadhouse",
     "exDate": "2026-12-01",
     "amount": 0.75,
-    "price": 181.6,
-    "pct": 0.413,
+    "price": 179.19,
+    "pct": 0.4186,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3498,8 +3498,8 @@
     "name": "Ubiquiti Inc. Common Stock",
     "exDate": "2026-11-16",
     "amount": 1.0,
-    "price": 821.36,
-    "pct": 0.1217,
+    "price": 835.42,
+    "pct": 0.1197,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3508,23 +3508,23 @@
     "name": "Wynn Resorts Limited",
     "exDate": "2026-11-16",
     "amount": 0.25,
-    "price": 80.27,
-    "pct": 0.3114
+    "price": 79.66,
+    "pct": 0.3138
   },
   {
     "ticker": "MKSI",
     "name": "MKS Inc.",
     "exDate": "2026-11-25",
     "amount": 0.25,
-    "price": 194.9,
-    "pct": 0.1283
+    "price": 195.13,
+    "pct": 0.1281
   },
   {
     "ticker": "GOOGL",
     "name": "Alphabet Inc. - Class A Common Stock",
     "exDate": "2026-12-07",
     "amount": 0.22,
-    "price": 289.97,
+    "price": 289.92,
     "pct": 0.0759,
     "src": "yahoo",
     "amountSrc": "declared"
@@ -3534,7 +3534,7 @@
     "name": "Dover Corporation",
     "exDate": "2026-11-30",
     "amount": 0.525,
-    "price": 195.68,
+    "price": 195.71,
     "pct": 0.2683
   },
   {
@@ -3542,32 +3542,32 @@
     "name": "Haverty Furniture Companies Inc",
     "exDate": "2026-11-23",
     "amount": 0.33,
-    "price": 21.58,
-    "pct": 1.5292
+    "price": 21.44,
+    "pct": 1.5392
   },
   {
     "ticker": "WMG",
     "name": "Warner Music Group Corp. - Class A Common Stock",
     "exDate": "2026-11-20",
     "amount": 0.2,
-    "price": 33.35,
-    "pct": 0.5997
+    "price": 33.67,
+    "pct": 0.594
   },
   {
     "ticker": "KKR",
     "name": "KKR & Co LP",
     "exDate": "2026-11-19",
     "amount": 0.195,
-    "price": 92.37,
-    "pct": 0.2111
+    "price": 92.6,
+    "pct": 0.2106
   },
   {
     "ticker": "ARCC",
     "name": "Ares Capital Corporation",
     "exDate": "2026-12-15",
     "amount": 0.48,
-    "price": 18.15,
-    "pct": 2.6446,
+    "price": 18.1,
+    "pct": 2.6519,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3576,24 +3576,24 @@
     "name": "AAON, Inc.",
     "exDate": "2026-11-25",
     "amount": 0.1,
-    "price": 87.92,
-    "pct": 0.1137
+    "price": 87.56,
+    "pct": 0.1142
   },
   {
     "ticker": "ENR",
     "name": "Energizer Holdings",
     "exDate": "2026-11-24",
     "amount": 0.3,
-    "price": 26.87,
-    "pct": 1.1165
+    "price": 27.26,
+    "pct": 1.1005
   },
   {
     "ticker": "GPC",
     "name": "Genuine Parts Co",
     "exDate": "2026-12-04",
     "amount": 1.0625,
-    "price": 117.43,
-    "pct": 0.9048,
+    "price": 116.67,
+    "pct": 0.9107,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3602,8 +3602,8 @@
     "name": "Teradyne",
     "exDate": "2026-11-23",
     "amount": 0.13,
-    "price": 225.23,
-    "pct": 0.0577,
+    "price": 223.92,
+    "pct": 0.0581,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3612,8 +3612,8 @@
     "name": "Halliburton Company",
     "exDate": "2026-12-02",
     "amount": 0.17,
-    "price": 30.42,
-    "pct": 0.5588,
+    "price": 30.33,
+    "pct": 0.5605,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3622,40 +3622,40 @@
     "name": "Prudential Financial",
     "exDate": "2026-11-24",
     "amount": 1.4,
-    "price": 108.95,
-    "pct": 1.285
+    "price": 109.26,
+    "pct": 1.2813
   },
   {
     "ticker": "TNK",
     "name": "Teekay Tankers Ltd.",
     "exDate": "2026-11-23",
     "amount": 0.25,
-    "price": 93.13,
-    "pct": 0.2684
+    "price": 93.72,
+    "pct": 0.2668
   },
   {
     "ticker": "OLN",
     "name": "Olin Corporation Common Stock",
     "exDate": "2026-11-27",
     "amount": 0.2,
-    "price": 14.78,
-    "pct": 1.3532
+    "price": 14.5,
+    "pct": 1.3793
   },
   {
     "ticker": "BWA",
     "name": "BorgWarner Inc",
     "exDate": "2026-12-01",
     "amount": 0.17,
-    "price": 49.21,
-    "pct": 0.3455
+    "price": 49.15,
+    "pct": 0.3459
   },
   {
     "ticker": "KMB",
     "name": "Kimberly-Clark Corporation Common Stock",
     "exDate": "2026-12-04",
     "amount": 1.28,
-    "price": 101.79,
-    "pct": 1.2575,
+    "price": 101.2,
+    "pct": 1.2648,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3664,7 +3664,7 @@
     "name": "Kinsale Capital Group Inc",
     "exDate": "2026-11-30",
     "amount": 0.25,
-    "price": 403.66,
+    "price": 404.1,
     "pct": 0.0619
   },
   {
@@ -3672,8 +3672,8 @@
     "name": "Southwest Airlines Company",
     "exDate": "2026-12-17",
     "amount": 0.18,
-    "price": 41.59,
-    "pct": 0.4328,
+    "price": 41.45,
+    "pct": 0.4343,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3682,24 +3682,24 @@
     "name": "Radian Group Inc. Common Stock",
     "exDate": "2026-11-23",
     "amount": 0.255,
-    "price": 37.01,
-    "pct": 0.689
+    "price": 37.03,
+    "pct": 0.6886
   },
   {
     "ticker": "NKSH",
     "name": "National Bankshares Inc",
     "exDate": "2026-11-23",
     "amount": 0.78,
-    "price": 33.03,
-    "pct": 2.3615
+    "price": 32.99,
+    "pct": 2.3644
   },
   {
     "ticker": "VOD",
     "name": "VODAFONE GROUP PLC",
     "exDate": "2026-11-20",
     "amount": 0.258802,
-    "price": 16.16,
-    "pct": 1.6015,
+    "price": 16.125,
+    "pct": 1.605,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3708,8 +3708,8 @@
     "name": "Yum! Brands",
     "exDate": "2026-11-27",
     "amount": 0.75,
-    "price": 163.4,
-    "pct": 0.459,
+    "price": 164.29,
+    "pct": 0.4565,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3718,7 +3718,7 @@
     "name": "Aramark Holdings",
     "exDate": "2026-12-04",
     "amount": 0.14,
-    "price": 60.69,
+    "price": 60.68,
     "pct": 0.2307
   },
   {
@@ -3726,8 +3726,8 @@
     "name": "Cathay General Bancorp - Common Stock",
     "exDate": "2026-11-27",
     "amount": 0.38,
-    "price": 53.65,
-    "pct": 0.7083,
+    "price": 53.81,
+    "pct": 0.7062,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3736,8 +3736,8 @@
     "name": "Xylem Inc.",
     "exDate": "2026-11-24",
     "amount": 0.43,
-    "price": 96.54,
-    "pct": 0.4454,
+    "price": 96.74,
+    "pct": 0.4445,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3746,8 +3746,8 @@
     "name": "DISNEY (WALT)",
     "exDate": "2026-12-16",
     "amount": 1.0,
-    "price": 132.13,
-    "pct": 0.7568,
+    "price": 132.15,
+    "pct": 0.7567,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -3756,16 +3756,16 @@
     "name": "Cabot Corporation",
     "exDate": "2026-11-27",
     "amount": 0.4725,
-    "price": 64.05,
-    "pct": 0.7377
+    "price": 63.66,
+    "pct": 0.7422
   },
   {
     "ticker": "XP",
     "name": "Xp Inc",
     "exDate": "2026-12-09",
     "amount": 0.46,
-    "price": 16.08,
-    "pct": 2.8607,
+    "price": 16.15,
+    "pct": 2.8483,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3774,8 +3774,8 @@
     "name": "PepsiCo",
     "exDate": "2026-12-04",
     "amount": 1.48,
-    "price": 138.65,
-    "pct": 1.0674,
+    "price": 139.21,
+    "pct": 1.0631,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3784,32 +3784,32 @@
     "name": "ZIM Integrated Shipping Services Ltd",
     "exDate": "2026-11-30",
     "amount": 2.01,
-    "price": 33.36,
-    "pct": 6.0252
+    "price": 33.6,
+    "pct": 5.9821
   },
   {
     "ticker": "NOC",
     "name": "Northrop Grumman Corporation",
     "exDate": "2026-11-30",
     "amount": 2.47,
-    "price": 575.35,
-    "pct": 0.4293
+    "price": 577.4,
+    "pct": 0.4278
   },
   {
     "ticker": "AMKR",
     "name": "Amkor Technology, Inc",
     "exDate": "2026-12-09",
     "amount": 0.08436,
-    "price": 30.06,
-    "pct": 0.2806
+    "price": 30.25,
+    "pct": 0.2789
   },
   {
     "ticker": "BLK",
     "name": "Blackrock Inc",
     "exDate": "2026-12-08",
     "amount": 5.73,
-    "price": 1115.91,
-    "pct": 0.5135,
+    "price": 1118.57,
+    "pct": 0.5123,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3818,16 +3818,16 @@
     "name": "Kohl's Corp",
     "exDate": "2026-12-09",
     "amount": 0.125,
-    "price": 21.88,
-    "pct": 0.5713
+    "price": 21.94,
+    "pct": 0.5697
   },
   {
     "ticker": "NXPI",
     "name": "NXP Semiconductors NV",
     "exDate": "2026-12-09",
     "amount": 1.014,
-    "price": 262.89,
-    "pct": 0.3857,
+    "price": 265.04,
+    "pct": 0.3826,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3836,31 +3836,31 @@
     "name": "LyondellBasell Industries",
     "exDate": "2026-11-30",
     "amount": 0.69,
-    "price": 47.43,
-    "pct": 1.4548
+    "price": 47.29,
+    "pct": 1.4591
   },
   {
     "ticker": "HD",
     "name": "Home Depot Inc",
     "exDate": "2026-12-03",
     "amount": 2.33,
-    "price": 329.84,
-    "pct": 0.7064
+    "price": 330.44,
+    "pct": 0.7051
   },
   {
     "ticker": "NKE",
     "name": "Nike",
     "exDate": "2026-12-01",
     "amount": 0.41,
-    "price": 32.49,
-    "pct": 1.2619
+    "price": 32.62,
+    "pct": 1.2569
   },
   {
     "ticker": "NTES",
     "name": "NetEase Inc.",
     "exDate": "2026-12-03",
     "amount": 0.585,
-    "price": 108.57,
+    "price": 108.58,
     "pct": 0.5388
   },
   {
@@ -3868,48 +3868,48 @@
     "name": "Ross Stores",
     "exDate": "2026-12-08",
     "amount": 0.445,
-    "price": 194.87,
-    "pct": 0.2284
+    "price": 194.58,
+    "pct": 0.2287
   },
   {
     "ticker": "VIPS",
     "name": "Vipshop Holdings Limited",
     "exDate": "2026-12-18",
     "amount": 0.73,
-    "price": 11.84,
-    "pct": 6.1655
+    "price": 11.78,
+    "pct": 6.1969
   },
   {
     "ticker": "JKHY",
     "name": "Jack Henry & Associates Inc.",
     "exDate": "2026-12-09",
     "amount": 0.61,
-    "price": 153.27,
-    "pct": 0.398
+    "price": 154.3,
+    "pct": 0.3953
   },
   {
     "ticker": "MOV",
     "name": "Movado Group Inc",
     "exDate": "2026-12-07",
     "amount": 0.4,
-    "price": 27.03,
-    "pct": 1.4798
+    "price": 26.73,
+    "pct": 1.4964
   },
   {
     "ticker": "UNP",
     "name": "Union Pacific Corporation",
     "exDate": "2026-12-04",
     "amount": 1.42,
-    "price": 285.34,
-    "pct": 0.4977
+    "price": 284.78,
+    "pct": 0.4986
   },
   {
     "ticker": "ZM",
     "name": "Zoom Video Communications",
     "exDate": "2026-12-03",
     "amount": 0.25,
-    "price": 87.44,
-    "pct": 0.2859,
+    "price": 87.83,
+    "pct": 0.2846,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3918,32 +3918,32 @@
     "name": "Analog Devices Inc",
     "exDate": "2026-12-07",
     "amount": 1.1,
-    "price": 356.71,
-    "pct": 0.3084
+    "price": 356.59,
+    "pct": 0.3085
   },
   {
     "ticker": "HPQ",
     "name": "HP Inc",
     "exDate": "2026-12-09",
     "amount": 0.31,
-    "price": 31.5,
-    "pct": 0.9841
+    "price": 31.78,
+    "pct": 0.9755
   },
   {
     "ticker": "SM",
     "name": "SM Energy Co ",
     "exDate": "2026-12-14",
     "amount": 0.22,
-    "price": 29.97,
-    "pct": 0.7341
+    "price": 29.82,
+    "pct": 0.7378
   },
   {
     "ticker": "WST",
     "name": "West Pharmaceutical Services Inc",
     "exDate": "2027-01-27",
     "amount": 0.26,
-    "price": 377.67,
-    "pct": 0.0688,
+    "price": 378.66,
+    "pct": 0.0687,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3952,8 +3952,8 @@
     "name": "Baidu Inc",
     "exDate": "2026-12-31",
     "amount": 0.22,
-    "price": 63.17,
-    "pct": 0.3483,
+    "price": 63.14,
+    "pct": 0.3484,
     "src": "yahoo",
     "amountSrc": "variable"
   },
@@ -3962,8 +3962,8 @@
     "name": "Annaly Capital Management, Inc.",
     "exDate": "2026-12-31",
     "amount": 0.75,
-    "price": 18.12,
-    "pct": 4.1379,
+    "price": 18.16,
+    "pct": 4.13,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3972,8 +3972,8 @@
     "name": "Mondelez International Inc",
     "exDate": "2026-12-31",
     "amount": 0.52,
-    "price": 62.73,
-    "pct": 0.8289,
+    "price": 62.66,
+    "pct": 0.8299,
     "src": "yahoo",
     "amountSrc": "declared"
   },
@@ -3983,7 +3983,7 @@
     "exDate": "2027-01-22",
     "amount": 0.43,
     "price": 26.27,
-    "pct": 1.6372,
+    "pct": 1.6368,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -3992,24 +3992,24 @@
     "name": "POLO RALPH LAUR",
     "exDate": "2026-12-23",
     "amount": 1.0,
-    "price": 378.53,
-    "pct": 0.2642
+    "price": 377.34,
+    "pct": 0.265
   },
   {
     "ticker": "HEI",
     "name": "Heico Corporation",
     "exDate": "2027-01-05",
     "amount": 0.14,
-    "price": 348.96,
-    "pct": 0.0401
+    "price": 346.01,
+    "pct": 0.0405
   },
   {
     "ticker": "FE",
     "name": "FirstEnergy Corporation",
     "exDate": "2027-02-05",
     "amount": 0.465,
-    "price": 45.03,
-    "pct": 1.0325,
+    "price": 45.09,
+    "pct": 1.0313,
     "src": "yahoo",
     "amountSrc": "estimate"
   },
@@ -4018,16 +4018,16 @@
     "name": "Carnival Corporation Common Stock",
     "exDate": "2027-02-05",
     "amount": 0.2,
-    "price": 30.9,
-    "pct": 0.6472
+    "price": 30.54,
+    "pct": 0.6549
   },
   {
     "ticker": "BKE",
     "name": "Buckle Inc",
     "exDate": "2027-01-15",
     "amount": 2.85,
-    "price": 38.41,
-    "pct": 7.4199,
+    "price": 38.61,
+    "pct": 7.3815,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4036,8 +4036,8 @@
     "name": "Amphenol",
     "exDate": "2026-12-22",
     "amount": 0.15,
-    "price": 77.26,
-    "pct": 0.1941,
+    "price": 77.5,
+    "pct": 0.1935,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4046,8 +4046,8 @@
     "name": "FirstEnergy Corporation",
     "exDate": "2026-11-06",
     "amount": 0.465,
-    "price": 44.97,
-    "pct": 1.034,
+    "price": 45.09,
+    "pct": 1.0313,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4056,8 +4056,8 @@
     "name": "PFIZER",
     "exDate": "2026-11-06",
     "amount": 0.43,
-    "price": 26.3,
-    "pct": 1.635,
+    "price": 26.27,
+    "pct": 1.6368,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4066,8 +4066,8 @@
     "name": "Phillips 66",
     "exDate": "2026-11-17",
     "amount": 1.33,
-    "price": 250.83,
-    "pct": 0.5302,
+    "price": 251.31,
+    "pct": 0.5292,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4076,8 +4076,8 @@
     "name": "Citizens Financial Group",
     "exDate": "2026-10-30",
     "amount": 0.52,
-    "price": 54.46,
-    "pct": 0.9548,
+    "price": 54.75,
+    "pct": 0.9498,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4086,8 +4086,8 @@
     "name": "West Pharmaceutical Services Inc",
     "exDate": "2026-11-10",
     "amount": 0.26,
-    "price": 375.39,
-    "pct": 0.0693,
+    "price": 378.66,
+    "pct": 0.0687,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4096,8 +4096,8 @@
     "name": "Black Stone Minerals LP",
     "exDate": "2026-11-06",
     "amount": 0.35,
-    "price": 13.03,
-    "pct": 2.6861,
+    "price": 12.59,
+    "pct": 2.78,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4106,8 +4106,8 @@
     "name": "Waste Connections",
     "exDate": "2026-11-05",
     "amount": 0.385,
-    "price": 172.48,
-    "pct": 0.2232,
+    "price": 171.74,
+    "pct": 0.2242,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4116,8 +4116,8 @@
     "name": "Carnival Corporation Common Stock",
     "exDate": "2026-11-06",
     "amount": 0.15,
-    "price": 30.9,
-    "pct": 0.4854,
+    "price": 30.54,
+    "pct": 0.4912,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4126,8 +4126,8 @@
     "name": "Energy Transfer Equity LP",
     "exDate": "2026-11-06",
     "amount": 0.3425,
-    "price": 19.31,
-    "pct": 1.7737,
+    "price": 19.19,
+    "pct": 1.7848,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4136,8 +4136,8 @@
     "name": "MPLX LP",
     "exDate": "2026-11-06",
     "amount": 1.2111,
-    "price": 58.52,
-    "pct": 2.0695,
+    "price": 58.44,
+    "pct": 2.0724,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4146,8 +4146,8 @@
     "name": "ACNB Corporation - Common Stock",
     "exDate": "2026-12-01",
     "amount": 1.21,
-    "price": 57.73,
-    "pct": 2.096,
+    "price": 57.08,
+    "pct": 2.1198,
     "src": "manual",
     "amountSrc": "declared",
     "note": "0,46 regulier + 0,75 special"
@@ -4157,8 +4157,8 @@
     "name": "New Oriental Education & Technology",
     "exDate": "2026-11-18",
     "amount": 1.0,
-    "price": 45.61,
-    "pct": 2.1925,
+    "price": 45.62,
+    "pct": 2.192,
     "src": "manual",
     "amountSrc": "declared",
     "note": "par ADS, 1er versement"
@@ -4168,8 +4168,8 @@
     "name": "Smurfit WestRock plc",
     "exDate": "2026-11-13",
     "amount": 0.4523,
-    "price": 37.89,
-    "pct": 1.1937,
+    "price": 38.13,
+    "pct": 1.1862,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4178,8 +4178,8 @@
     "name": "Truist Financial Corp",
     "exDate": "2026-11-13",
     "amount": 0.52,
-    "price": 41.83,
-    "pct": 1.2431,
+    "price": 42.19,
+    "pct": 1.2325,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4188,8 +4188,8 @@
     "name": "Ford Motor Company",
     "exDate": "2026-11-10",
     "amount": 0.15,
-    "price": 12.53,
-    "pct": 1.1971,
+    "price": 12.52,
+    "pct": 1.1981,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4198,8 +4198,8 @@
     "name": "Marathon Petroleum Corp",
     "exDate": "2026-11-18",
     "amount": 1.1,
-    "price": 364.92,
-    "pct": 0.3014,
+    "price": 367.24,
+    "pct": 0.2995,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4208,8 +4208,8 @@
     "name": "PBF Energy Inc",
     "exDate": "2026-11-12",
     "amount": 0.325,
-    "price": 61.49,
-    "pct": 0.5285,
+    "price": 62.12,
+    "pct": 0.5232,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4218,8 +4218,8 @@
     "name": "Warrior Met Coal, Inc.",
     "exDate": "2026-11-09",
     "amount": 2.0,
-    "price": 87.7,
-    "pct": 2.2805,
+    "price": 87.93,
+    "pct": 2.2745,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4228,8 +4228,8 @@
     "name": "Autoliv Inc",
     "exDate": "2026-11-20",
     "amount": 1.0,
-    "price": 118.53,
-    "pct": 0.8437,
+    "price": 118.07,
+    "pct": 0.847,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4238,8 +4238,8 @@
     "name": "ProShares Bitcoin ETF",
     "exDate": "2026-12-01",
     "amount": 0.015,
-    "price": 11.99,
-    "pct": 0.1251,
+    "price": 12.45,
+    "pct": 0.1205,
     "src": "manual",
     "amountSrc": "variable"
   },
@@ -4248,8 +4248,8 @@
     "name": "ProShares Short Bitcoin ETF",
     "exDate": "2026-12-01",
     "amount": 0.071,
-    "price": 60.52,
-    "pct": 0.1173,
+    "price": 57.97,
+    "pct": 0.1225,
     "src": "manual",
     "amountSrc": "variable"
   },
@@ -4258,8 +4258,8 @@
     "name": "FS KKR Capital Corp.",
     "exDate": "2026-12-01",
     "amount": 0.2,
-    "price": 10.8,
-    "pct": 1.8519,
+    "price": 10.87,
+    "pct": 1.8399,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4268,8 +4268,8 @@
     "name": "FS KKR Capital Corp.",
     "exDate": "2026-12-16",
     "amount": 0.44,
-    "price": 10.8,
-    "pct": 4.0741,
+    "price": 10.87,
+    "pct": 4.0478,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4278,8 +4278,8 @@
     "name": "Warrior Met Coal, Inc.",
     "exDate": "2026-11-06",
     "amount": 0.08,
-    "price": 87.7,
-    "pct": 0.0912,
+    "price": 87.93,
+    "pct": 0.091,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4288,8 +4288,8 @@
     "name": "Joint Stock Company Kaspi.kz (ADS)",
     "exDate": "2026-12-10",
     "amount": 2.1,
-    "price": 88.33,
-    "pct": 2.3774,
+    "price": 88.14,
+    "pct": 2.3826,
     "src": "manual",
     "amountSrc": "variable"
   },
@@ -4298,8 +4298,8 @@
     "name": "Old Republic International Corporation",
     "exDate": "2027-01-04",
     "amount": 1.5,
-    "price": 38.28,
-    "pct": 3.9185,
+    "price": 38.47,
+    "pct": 3.8991,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4308,8 +4308,8 @@
     "name": "Opera Limited",
     "exDate": "2027-01-07",
     "amount": 0.4,
-    "price": 14.32,
-    "pct": 2.7933,
+    "price": 14.39,
+    "pct": 2.7797,
     "src": "manual",
     "amountSrc": "declared"
   },
@@ -4318,8 +4318,8 @@
     "name": "Millicom International Cellular S.A.",
     "exDate": "2027-01-08",
     "amount": 1.5,
-    "price": 87.95,
-    "pct": 1.7055,
+    "price": 88.2,
+    "pct": 1.7007,
     "src": "manual",
     "amountSrc": "declared"
   }
