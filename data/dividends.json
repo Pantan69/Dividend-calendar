@@ -4292,5 +4292,35 @@
     "pct": 2.3774,
     "src": "manual",
     "amountSrc": "variable"
+  },
+  {
+    "ticker": "ORI",
+    "name": "Old Republic International Corporation",
+    "exDate": "2027-01-04",
+    "amount": 1.5,
+    "price": 38.28,
+    "pct": 3.9185,
+    "src": "manual",
+    "amountSrc": "declared"
+  },
+  {
+    "ticker": "OPRA",
+    "name": "Opera Limited",
+    "exDate": "2027-01-07",
+    "amount": 0.4,
+    "price": 14.32,
+    "pct": 2.7933,
+    "src": "manual",
+    "amountSrc": "declared"
+  },
+  {
+    "ticker": "TIGO",
+    "name": "Millicom International Cellular S.A.",
+    "exDate": "2027-01-08",
+    "amount": 1.5,
+    "price": 87.95,
+    "pct": 1.7055,
+    "src": "manual",
+    "amountSrc": "declared"
   }
 ]

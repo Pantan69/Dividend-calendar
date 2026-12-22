@@ -5461,5 +5461,32 @@
     "typicalGapDays": 91,
     "nextCheckNotBefore": "2027-03-22",
     "yahooUpcomingAt": "2026-12-22"
+  },
+  "TIGO": {
+    "lastChecked": "2026-12-22",
+    "frequencyClass": "trimestriel",
+    "typicalGapDays": 91,
+    "lastExDate": "2027-01-08",
+    "lastAmount": 1.5,
+    "nextCheckNotBefore": "2027-03-28",
+    "yahooUpcomingAt": "2026-12-22"
+  },
+  "ORI": {
+    "lastChecked": "2026-12-22",
+    "frequencyClass": "trimestriel",
+    "typicalGapDays": 91,
+    "lastExDate": "2026-12-04",
+    "lastAmount": 0.315,
+    "nextCheckNotBefore": "2027-02-23",
+    "yahooUpcomingAt": "2026-12-22"
+  },
+  "OPRA": {
+    "lastChecked": "2026-12-22",
+    "frequencyClass": "semestriel",
+    "typicalGapDays": 182,
+    "lastExDate": "2027-01-07",
+    "lastAmount": 0.4,
+    "nextCheckNotBefore": "2027-06-27",
+    "yahooUpcomingAt": "2026-12-22"
   }
 }
