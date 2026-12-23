@@ -801,7 +801,7 @@
     "price": 78.93,
     "pct": 0.7507,
     "src": "yahoo",
-    "amountSrc": "variable"
+    "amountSrc": "estimate"
   },
   {
     "ticker": "WM",
@@ -1293,9 +1293,7 @@
     "exDate": "2027-01-08",
     "amount": 0.2625,
     "price": 18.64,
-    "pct": 1.4083,
-    "src": "yahoo",
-    "amountSrc": "estimate"
+    "pct": 1.4083
   },
   {
     "ticker": "OFLX",
@@ -1556,7 +1554,7 @@
     "name": "Applied Materials Inc",
     "exDate": "2027-02-25",
     "amount": 0.53,
-    "price": 299.945,
+    "price": 299.94,
     "pct": 0.1767,
     "src": "yahoo",
     "amountSrc": "estimate"
