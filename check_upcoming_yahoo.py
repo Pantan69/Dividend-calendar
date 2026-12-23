@@ -138,15 +138,42 @@ def nasdaq_declared(ticker, ex_iso):
     return None
 
 
-def recent_amounts(opener, ticker, n=4):
-    """Les n derniers montants verses (historique Yahoo), du plus recent au plus ancien."""
+def check_amount(hist, ex, amount, rate):
+    """Corrige une estimation incoherente avec l'historique [(date, montant)] du plus ancien au plus recent.
+    Bug PGR (23/12) : taux annuel Yahoo gonfle par un dividende annuel, divise par 12 -> 1,16 $ au lieu de 10,25 $.
+    Renvoie le montant corrige, ou None s'il n'y a rien a corriger."""
+    if len(hist) < 3:
+        return None
+    vals = [a for _, a in hist]
+    med = statistics.median(vals)
+    pivot = ex - timedelta(days=365)
+    year_ago = sum(a for d, a in hist if abs((datetime.fromisoformat(d).date() - pivot).days) <= 20)
+    if med > 0 and year_ago >= 2.5 * med:  # saison d'un gros versement annuel : on montre celui de l'an dernier
+        return None if amount and amount >= 0.8 * year_ago else year_ago
+    regular = [a for a in vals if a < 2.5 * med]
+    if not regular:
+        return None
+    ref = regular[-1]
+    if amount and 0.7 * ref <= amount <= 1.4 * ref:
+        return None
+    if rate:
+        since = (ex - timedelta(days=370)).isoformat()
+        count = sum(1 for d, _ in hist if d >= since)
+        freq = min((1, 2, 4, 12), key=lambda k: abs(k - count))
+        if 0.5 * ref <= rate / freq <= 2.2 * ref:
+            return rate / freq
+    return ref
+
+
+def recent_amounts(opener, ticker):
+    """Versements des 2 dernieres annees (historique Yahoo) : [(date, montant)], du plus ancien au plus recent."""
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(yahoo_symbol(ticker))}"
            f"?range=2y&interval=1mo&events=div")
     try:
         j = json.loads(opener.open(url, timeout=15).read().decode())
         ev = ((j["chart"]["result"][0].get("events") or {}).get("dividends") or {})
-        vals = sorted(ev.values(), key=lambda e: e["date"], reverse=True)
-        return [float(e["amount"]) for e in vals[:n]]
+        return [(datetime.fromtimestamp(e["date"], tz=timezone.utc).date().isoformat(), float(e["amount"]))
+                for e in sorted(ev.values(), key=lambda e: e["date"])]
     except Exception:
         return []
 
@@ -241,9 +268,13 @@ def main():
             # ... ou historique des derniers versements instable
             hist = recent_amounts(opener, tk)
             time.sleep(SECONDS_BETWEEN_CALLS)
-            if len(hist) >= 3 and statistics.mean(hist) > 0:
-                if statistics.pstdev(hist) / statistics.mean(hist) > VARIABLE_CV:
+            last4 = [a for _, a in hist[-4:]]
+            if len(last4) >= 3 and statistics.mean(last4) > 0:
+                if statistics.pstdev(last4) / statistics.mean(last4) > VARIABLE_CV:
                     amount_src = "variable"
+            fixed = check_amount(hist, ex, amount, rate)
+            if fixed is not None:
+                amount, amount_src = fixed, "variable"
         if not amount:
             continue
         amount = round(float(amount), 6)

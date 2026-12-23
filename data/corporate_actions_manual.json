@@ -254,5 +254,15 @@
     "pct": null,
     "detail": "Dividende spécial de 2,50 $ en plus du régulier de 0,35 $ (record 15/01, paiement 29/01)",
     "src": "manual"
+  },
+  {
+    "ticker": "PGR",
+    "name": "Progressive Corp",
+    "type": "special_dividend",
+    "date": "2027-01-07",
+    "amount": 10.0,
+    "pct": 4.4,
+    "detail": "Dividende annuel de 10 $ en plus du trimestriel de 0,25 $ (record 07/01, paiement 14/01)",
+    "src": "manual"
   }
 ]
