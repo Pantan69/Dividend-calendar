@@ -302,7 +302,7 @@
   {
     "ticker": "MOS",
     "name": "The Mosaic Company",
-    "exDate": "2026-12-04",
+    "exDate": "2027-03-08",
     "amount": 0.22,
     "price": 21.76,
     "pct": 1.011,
@@ -797,11 +797,11 @@
     "ticker": "XEL",
     "name": "Xcel Energy",
     "exDate": "2026-12-28",
-    "amount": 0.1975,
+    "amount": 0.5925,
     "price": 78.93,
-    "pct": 0.2502,
+    "pct": 0.7507,
     "src": "yahoo",
-    "amountSrc": "estimate"
+    "amountSrc": "variable"
   },
   {
     "ticker": "WM",
@@ -1290,10 +1290,12 @@
   {
     "ticker": "EBF",
     "name": "Ennis",
-    "exDate": "2026-10-09",
+    "exDate": "2027-01-08",
     "amount": 0.2625,
     "price": 18.64,
-    "pct": 1.4083
+    "pct": 1.4083,
+    "src": "yahoo",
+    "amountSrc": "estimate"
   },
   {
     "ticker": "OFLX",
@@ -1489,11 +1491,11 @@
     "ticker": "GEV",
     "name": "GE Vernova LLC",
     "exDate": "2027-01-12",
-    "amount": 0.333333,
+    "amount": 0.5,
     "price": 799.2,
-    "pct": 0.0417,
+    "pct": 0.0626,
     "src": "yahoo",
-    "amountSrc": "estimate"
+    "amountSrc": "variable"
   },
   {
     "ticker": "CVS",
@@ -1554,7 +1556,7 @@
     "name": "Applied Materials Inc",
     "exDate": "2027-02-25",
     "amount": 0.53,
-    "price": 299.945,
+    "price": 299.94,
     "pct": 0.1767,
     "src": "yahoo",
     "amountSrc": "estimate"
@@ -1691,9 +1693,9 @@
     "ticker": "PCAR",
     "name": "PACCAR Inc",
     "exDate": "2027-02-10",
-    "amount": 1.4,
+    "amount": 0.35,
     "price": 105.13,
-    "pct": 1.3317,
+    "pct": 0.3329,
     "src": "yahoo",
     "amountSrc": "variable"
   },
