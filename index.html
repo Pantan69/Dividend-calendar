@@ -40,6 +40,12 @@
   .day-label{font-size:12px; color:var(--text-muted); margin-bottom:2px;}
   .day-date{font-family:var(--mono); font-size:15px; font-weight:600; margin-bottom:12px;}
   .day-empty-note{color:var(--text-muted); font-size:12px; font-style:italic; margin-top:8px;}
+  /* horaires de Bourse exceptionnels (fermeture, ou cloture a une autre heure que 22h) */
+  .mkt{display:table; font-size:11px; font-weight:700; line-height:1.3; padding:3px 8px; border-radius:4px; margin:-6px 0 10px;}
+  .mkt-closed{color:#fff; background:#a8463a;}
+  .mkt-early{color:#1a1408; background:var(--c-reverse);}
+  .mkt-buy{display:block; font-size:11px; font-weight:600; color:var(--c-reverse); margin:-6px 0 10px;}
+  .month-cell .mkt{font-size:9.5px; padding:2px 5px; margin:-2px 0 6px;}
   .stock-row{display:flex; justify-content:space-between; align-items:baseline; padding:6px 0; border-top:1px solid var(--border);}
   .stock-row:first-of-type{border-top:none;}
   .stock-ticker{font-family:var(--mono); font-size:12.5px; font-weight:700; color:var(--text);}
@@ -383,7 +389,7 @@
   </div>
 
   <div class="footnote">
-    <b>Méthodologie :</b> % = montant du dividende ÷ cours actuel (pas un rendement annualisé). Semaine : lundi → vendredi, fenêtre glissante de 5 semaines (les semaines passées restent consultables via Détail, filtrable par date). Vue mensuelle : cumulé = somme des % du meilleur titre de chaque jour. « ≈ » = montant estimé (taux annuel ÷ fréquence, fiable pour un dividende régulier mais pas encore confirmé) ; « ≈ … ⚠ » = montant variable ou douteux (royalties, MLP, ADR, hausse/baisse inhabituelle) : à vérifier avant d'agir. Sans symbole = montant déclaré et confirmé. Les dividendes déjà passés restent affichés (Mois, Détail) avec leur % grisé plutôt que masqués, pour garder l'historique visible. Suivi Perf : données sauvegardées dans ce navigateur uniquement (pas de synchronisation entre appareils). Le capital part de 0 et se construit par upgrades successifs (pas de "capital de départ" unique). Un retrait a deux étapes : la demande (montant $, % profit sharing → estimation) puis, une fois l'argent reçu, une confirmation (date réelle, montant, devise, frais) qui remplace l'estimation partout et sert à mesurer le délai de paiement. Les investissements personnels (+ frais éventuels) n'impactent pas le capital de trading, ils servent uniquement au calcul de la performance nette (total retiré net confirmé − total investi). Un relevé de compte (.json) peut être importé pour charger trades détaillés, upgrades et gains journaliers réels d'un coup — réimporter un même relevé est sans risque (déduplication automatique). Opérations sur titres : pastilles de couleur (violet = split, orange = regroupement d'actions, bleu = dividende en actions, rose = scission) ; ★ cyan = dividende spécial (montant nettement supérieur à l'habituel, ou saisi à la main). La date est celle du changement de cours (détachement). L'onglet Opérations liste aussi celles qui touchent des titres hors univers, à demander au courtier. Univers fixe : environ 800 actions (ETF exclus).
+    <b>Méthodologie :</b> % = montant du dividende ÷ cours actuel (pas un rendement annualisé). Semaine : lundi → vendredi, fenêtre glissante de 5 semaines (les semaines passées restent consultables via Détail, filtrable par date). Vue mensuelle : cumulé = somme des % du meilleur titre de chaque jour. « ≈ » = montant estimé (taux annuel ÷ fréquence, fiable pour un dividende régulier mais pas encore confirmé) ; « ≈ … ⚠ » = montant variable ou douteux (royalties, MLP, ADR, hausse/baisse inhabituelle) : à vérifier avant d'agir. Sans symbole = montant déclaré et confirmé. Les dividendes déjà passés restent affichés (Mois, Détail) avec leur % grisé plutôt que masqués, pour garder l'historique visible. Suivi Perf : données sauvegardées dans ce navigateur uniquement (pas de synchronisation entre appareils). Le capital part de 0 et se construit par upgrades successifs (pas de "capital de départ" unique). Un retrait a deux étapes : la demande (montant $, % profit sharing → estimation) puis, une fois l'argent reçu, une confirmation (date réelle, montant, devise, frais) qui remplace l'estimation partout et sert à mesurer le délai de paiement. Les investissements personnels (+ frais éventuels) n'impactent pas le capital de trading, ils servent uniquement au calcul de la performance nette (total retiré net confirmé − total investi). Un relevé de compte (.json) peut être importé pour charger trades détaillés, upgrades et gains journaliers réels d'un coup — réimporter un même relevé est sans risque (déduplication automatique). Opérations sur titres : pastilles de couleur (violet = split, orange = regroupement d'actions, bleu = dividende en actions, rose = scission) ; ★ cyan = dividende spécial (montant nettement supérieur à l'habituel, ou saisi à la main). La date est celle du changement de cours (détachement). Horaires : sans pastille, la Bourse américaine ferme à 22h (heure française) ; « Clôture 19h / 21h » = séance écourtée ou décalage d'heure d'été ; « Fermé » = jour férié américain (calendrier NYSE, saisi jusqu'à fin 2028). L'onglet Opérations liste aussi celles qui touchent des titres hors univers, à demander au courtier. Univers fixe : environ 800 actions (ETF exclus).
   </div>
 </div>
 
@@ -418,6 +424,38 @@ function isPastISO(iso){
   if(!iso) return false;
   const today = new Date(); today.setUTCHours(0,0,0,0);
   return parseDate(iso) < today;
+}
+
+/* ---------- Horaires de la Bourse americaine (NYSE / Nasdaq), affiches en heure francaise ---------- */
+// Source : https://www.nyse.com/trade/hours-calendars (releve le 24/12/2026). A completer avant 2029.
+const MKT_CLOSED = {
+  '2026-01-01':'Nouvel An', '2026-01-19':'M. L. King', '2026-02-16':"Presidents' Day", '2026-04-03':'Vendredi saint', '2026-05-25':'Memorial Day', '2026-06-19':'Juneteenth', '2026-07-03':'Fête nationale US', '2026-09-07':'Labor Day', '2026-11-26':'Thanksgiving', '2026-12-25':'Noël',
+  '2027-01-01':'Nouvel An', '2027-01-18':'M. L. King', '2027-02-15':"Presidents' Day", '2027-03-26':'Vendredi saint', '2027-05-31':'Memorial Day', '2027-06-18':'Juneteenth', '2027-07-05':'Fête nationale US', '2027-09-06':'Labor Day', '2027-11-25':'Thanksgiving', '2027-12-24':'Noël',
+  '2028-01-17':'M. L. King', '2028-02-21':"Presidents' Day", '2028-04-14':'Vendredi saint', '2028-05-29':'Memorial Day', '2028-06-19':'Juneteenth', '2028-07-04':'Fête nationale US', '2028-09-04':'Labor Day', '2028-11-23':'Thanksgiving', '2028-12-25':'Noël'
+};
+// seances ecourtees : cloture a 13h heure de New York
+const MKT_EARLY = new Set(['2026-11-27', '2026-12-24', '2027-11-26', '2028-07-03', '2028-11-24']);
+function hourIn(date, timeZone){ return Number(new Intl.DateTimeFormat('en-GB', {timeZone, hour:'2-digit', hourCycle:'h23'}).format(date)); }
+// heure francaise de cloture ; le decalage est calcule au jour voulu (l'heure d'ete ne change pas aux memes dates aux USA)
+function marketCloseFR(iso){
+  const ref = new Date(iso + 'T16:00:00Z');
+  return (MKT_EARLY.has(iso) ? 13 : 16) + hourIn(ref, 'Europe/Paris') - hourIn(ref, 'America/New_York');
+}
+function isTradingDay(iso){ const dow = parseDate(iso).getUTCDay(); return dow !== 0 && dow !== 6 && !MKT_CLOSED[iso]; }
+function marketBadge(iso){
+  if(MKT_CLOSED[iso]) return `<span class="mkt mkt-closed" title="Bourse américaine fermée">Fermé · ${MKT_CLOSED[iso]}</span>`;
+  const h = marketCloseFR(iso);
+  if(h === 22) return '';
+  const why = MKT_EARLY.has(iso) ? 'Séance écourtée' : "Décalage d'heure d'été entre les USA et la France";
+  return `<span class="mkt mkt-early" title="${why}">Clôture ${h}h</span>`;
+}
+// dernier moment pour acheter avant un detachement : affiche si un ferie est saute ou si la cloture n'est pas a 22h
+function lastBuyNote(exIso){
+  let d = addDays(parseDate(exIso), -1), holiday = false;
+  while(!isTradingDay(isoDate(d))){ if(MKT_CLOSED[isoDate(d)]) holiday = true; d = addDays(d, -1); }
+  const iso = isoDate(d), h = marketCloseFR(iso);
+  if(h === 22 && !holiday) return '';
+  return `<span class="mkt-buy">Achat : ${dayLabelFR(d).slice(0,3).toLowerCase()}. ${fmtDateFR(iso)} avant ${h}h</span>`;
 }
 
 /* ---------- Perf tracker storage ---------- */
@@ -580,18 +618,20 @@ function renderWeekView(containerId, items, dateKey, isEarnings){
       const dayItems = items.filter(it => it[dateKey] === iso);
       const dayActs = isEarnings ? [] : actionsOn(iso);
       const label = dayLabelFR(d);
+      const buy = !isEarnings && dayItems.length ? lastBuyNote(iso) : '';
+      const head = `<div class="day-label">${label}</div><div class="day-date">${fmtDateFR(iso)}</div>${marketBadge(iso)}${buy}`;
       if(dayItems.length === 0 && dayActs.length === 0){
-        html += `<div class="day-card empty"><div class="day-label">${label}</div><div class="day-date">${fmtDateFR(iso)}</div><p class="day-empty-note">Rien ce jour</p></div>`;
+        html += `<div class="day-card empty">${head}${MKT_CLOSED[iso] ? '' : '<p class="day-empty-note">Rien ce jour</p>'}</div>`;
       } else if(isEarnings){
         const top = dayItems.slice(0,6);
-        html += `<div class="day-card" data-date="${iso}" data-mode="earn"><div class="day-label">${label}</div><div class="day-date">${fmtDateFR(iso)}</div>`;
+        html += `<div class="day-card" data-date="${iso}" data-mode="earn">${head}`;
         top.forEach(it => html += `<div class="stock-row"><span><span class="stock-ticker">${it.ticker}</span></span><span class="stock-hour">${it.hour||''}</span></div>`);
         if(dayItems.length > 6) html += `<div class="more-note">+ ${dayItems.length-6} autres</div>`;
         html += `</div>`;
       } else {
         const sorted = [...dayItems].sort((a,b)=>b.pct-a.pct);
         const top5 = sorted.slice(0,5);
-        html += `<div class="day-card" data-date="${iso}" data-mode="div"><div class="day-label">${label}</div><div class="day-date">${fmtDateFR(iso)}</div>`;
+        html += `<div class="day-card" data-date="${iso}" data-mode="div">${head}`;
         top5.forEach(it => html += `<div class="stock-row"><span><span class="stock-ticker">${it.ticker}</span><span class="stock-name">${it.name||''}</span></span><span class="stock-pct${isPastISO(it[dateKey])?' past':''}${isSpecialDiv(it)?' special':''}" title="${isSpecialDiv(it)?'Dividende spécial · ':''}${amtTip(it)}">${isSpecialDiv(it)?'★ ':''}${fmtPctDiv(it)}</span></div>`);
         if(sorted.length > 5) html += `<div class="more-note">+ ${sorted.length-5} autres</div>`;
         if(dayActs.length) html += `<div class="ev-row">${dayActs.map(evChip).join('')}</div>`;
@@ -701,7 +741,8 @@ function renderMonthView(){
     const acts = actionsOn(iso);
     gridHtml += `<div class="month-cell${acts.length?' has-ev':''}" data-date="${iso}">
       <div class="d">${d.getUTCDate()}</div>
-      ${top ? `<div class="t">${top.ticker}</div><div class="p${isPastISO(iso)?' past':''}${isSpecialDiv(top)?' special':''}" title="${amtTip(top)}">${isSpecialDiv(top)?'★ ':''}${fmtPctDiv(top)}</div>` : ''}
+      ${marketBadge(iso)}
+      ${top ?`<div class="t">${top.ticker}</div><div class="p${isPastISO(iso)?' past':''}${isSpecialDiv(top)?' special':''}" title="${amtTip(top)}">${isSpecialDiv(top)?'★ ':''}${fmtPctDiv(top)}</div>` : ''}
       ${acts.length ? `<div class="evs">${acts.slice(0,2).map(evChip).join('')}${acts.length>2?`<span class="ev" style="--evc:var(--text-muted)">+${acts.length-2}</span>`:''}</div>` : ''}
       ${entry && typeof entry.pct==='number' ? `<div class="rz">${fmtPct(entry.pct)}</div>` : ''}
     </div>`;
@@ -733,7 +774,7 @@ function renderEarnMonthView(){
     const dow = d.getUTCDay(); if(dow===0||dow===6) continue;
     const iso = isoDate(d);
     const dayItems = EARNINGS.filter(e => e.date === iso);
-    html += `<div class="month-cell" data-date="${iso}"><div class="d">${d.getUTCDate()}</div>${dayItems.length?`<div class="t">${dayItems[0].ticker}</div>${dayItems.length>1?`<div class="p">+${dayItems.length-1}</div>`:''}`:''}</div>`;
+    html += `<div class="month-cell" data-date="${iso}"><div class="d">${d.getUTCDate()}</div>${marketBadge(iso)}${dayItems.length?`<div class="t">${dayItems[0].ticker}</div>${dayItems.length>1?`<div class="p">+${dayItems.length-1}</div>`:''}`:''}</div>`;
     if(dow===5 || d.getTime()===last.getTime()) html += `<div class="week-subtotal"><div class="lbl">—</div></div>`;
   }
   html += `</div>`;
