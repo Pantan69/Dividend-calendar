@@ -46,6 +46,10 @@
   .mkt-early{color:#1a1408; background:var(--c-reverse);}
   .mkt-buy{display:block; font-size:11px; font-weight:600; color:var(--c-reverse); margin:-6px 0 10px;}
   .month-cell .mkt{font-size:9.5px; padding:2px 5px; margin:-2px 0 6px;}
+  .buy-banner{display:flex; flex-wrap:wrap; gap:8px 18px; align-items:baseline; margin-top:16px; padding:12px 16px; background:var(--gold-soft); border:1px solid var(--gold); border-radius:6px; font-size:14px;}
+  .buy-banner.special{border-color:var(--c-reverse); background:rgba(255,157,92,.14);}
+  .buy-banner[hidden]{display:none;}
+  .buy-banner .none{color:var(--text-muted);}
   .stock-row{display:flex; justify-content:space-between; align-items:baseline; padding:6px 0; border-top:1px solid var(--border);}
   .stock-row:first-of-type{border-top:none;}
   .stock-ticker{font-family:var(--mono); font-size:12.5px; font-weight:700; color:var(--text);}
@@ -170,6 +174,8 @@
     <h1>Calendrier des dividendes &amp; résultats</h1>
     <p class="sub" id="lastUpdate">Chargement…</p>
   </header>
+
+  <div id="buyBanner" hidden></div>
 
   <nav class="top-tabs">
     <button class="active" data-panel="div">Dividendes</button>
@@ -1302,8 +1308,28 @@ document.getElementById('perf-panel').addEventListener('click', (ev) => {
   }
 });
 
+/* ---------- Bandeau : ce qu'il faut acheter avant la prochaine cloture ---------- */
+const BUY_MIN_PCT = 1;
+function nextTradingDay(iso){ let d = addDays(parseDate(iso), 1); while(!isTradingDay(isoDate(d))) d = addDays(d, 1); return isoDate(d); }
+function renderBuyBanner(now = new Date()){
+  const el = document.getElementById('buyBanner');
+  if(!DIVIDENDS.length){ el.hidden = true; return; }
+  const today = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Paris'}).format(now);
+  const open = isTradingDay(today) && hourIn(now, 'Europe/Paris') < marketCloseFR(today);
+  const buy = open ? today : nextTradingDay(today);
+  const h = marketCloseFR(buy), next = nextTradingDay(buy);
+  const picks = DIVIDENDS.filter(d => d.exDate > buy && d.exDate <= next && d.pct >= BUY_MIN_PCT).sort((a,b) => b.pct - a.pct);
+  const when = buy === today ? "aujourd'hui" : `${dayLabelFR(parseDate(buy)).toLowerCase()} ${fmtDateFR(buy)}`;
+  el.hidden = false;
+  el.className = 'buy-banner' + (h !== 22 ? ' special' : '');
+  el.innerHTML = `<b>À acheter ${when} avant ${h}h</b>` + (picks.length
+    ? picks.map(d => `<span title="${amtTip(d)}"><span class="stock-ticker">${d.ticker}</span> <span class="stock-pct">${fmtPctDiv(d)}</span></span>`).join('')
+    : `<span class="none">rien à ${BUY_MIN_PCT} % ou plus</span>`);
+}
+
 /* ---------- Init ---------- */
 function renderAll(){
+  renderBuyBanner();
   const sortedAll = DIVIDENDS.slice().sort((a,b)=>b.pct-a.pct);
   document.getElementById('lastUpdate').dataset.ready = '1';
   const tape = document.createElement('div');
