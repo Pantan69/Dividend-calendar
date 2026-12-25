@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:52:15+00:00",
+  "updatedAt": "2026-12-25T14:05:08+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -392,11 +392,131 @@
       "etf": false
     },
     {
+      "ticker": "ADBT",
+      "name": "Advasa Holdings Inc",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 100",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "ENLV",
+      "name": "Enlivex Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 5",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "PULM",
+      "name": "Pulmatrix Inc",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 8",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SMX",
+      "name": "SMX (Security Matters) PLC",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 3",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SRTM",
+      "name": "Stratum Holdings Corp",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "TCRX",
+      "name": "TScan Therapeutics Inc",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 50",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "TDTH",
+      "name": "Trident Digital Tech Holdings Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 100",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "TRAW",
+      "name": "Traws Pharma Inc",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 15",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "VTGN",
+      "name": "Vistagen Therapeutics Inc",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 30",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "YOUL",
       "name": "Youlife Group Inc",
       "type": "reverse_split",
       "date": "2026-12-28",
       "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "BOXL",
+      "name": "Boxlight Corp",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 12",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "DUO",
+      "name": "Fangdd Network Group Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 10",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "MIRA",
+      "name": "Mira Pharmaceuticals Inc",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 60",
       "inUniverse": false,
       "src": "yahoo",
       "etf": false
