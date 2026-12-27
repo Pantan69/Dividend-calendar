@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:23:56+00:00",
+  "updatedAt": "2026-12-27T13:34:17+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -402,6 +402,16 @@
       "etf": false
     },
     {
+      "ticker": "BRQL",
+      "name": "Dynamic Aerospace Systems Corp",
+      "type": "reverse_split",
+      "date": "2026-12-28",
+      "detail": "Regroupement 1 pour 125",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "ENLV",
       "name": "Enlivex Ltd",
       "type": "reverse_split",
@@ -492,6 +502,16 @@
       "etf": false
     },
     {
+      "ticker": "AIDX",
+      "name": "20/20 Biolabs Inc",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "BOXL",
       "name": "Boxlight Corp",
       "type": "reverse_split",
@@ -512,11 +532,61 @@
       "etf": false
     },
     {
+      "ticker": "FFAI",
+      "name": "Faraday Future Intelligent Electric Inc",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 80",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "JEM",
+      "name": "707 Cayman Holdings Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "KTTA",
+      "name": "Pasithea Therapeutics Corp",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "MIRA",
       "name": "Mira Pharmaceuticals Inc",
       "type": "reverse_split",
       "date": "2026-12-29",
       "detail": "Regroupement 1 pour 60",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SEGG",
+      "name": "Sports Entertainment Gaming Global Corp",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 6",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SES",
+      "name": "SES AI Corp",
+      "type": "reverse_split",
+      "date": "2026-12-29",
+      "detail": "Regroupement 1 pour 20",
       "inUniverse": false,
       "src": "yahoo",
       "etf": false
@@ -543,6 +613,16 @@
       "src": "auto"
     },
     {
+      "ticker": "SRFM",
+      "name": "Surf Air Mobility Inc",
+      "type": "reverse_split",
+      "date": "2027-01-04",
+      "detail": "Regroupement 1 pour 6",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "BDRX",
       "name": "Biodexa Pharmaceuticals PLC",
       "type": "reverse_split",
@@ -562,6 +642,26 @@
       "detail": "Dividende annuel de 10 $ en plus du trimestriel de 0,25 $ (record 07/01, paiement 14/01)",
       "src": "manual",
       "inUniverse": true,
+      "etf": false
+    },
+    {
+      "ticker": "JZ",
+      "name": "Jianzhi Education Technology Group Co Ltd",
+      "type": "reverse_split",
+      "date": "2027-01-08",
+      "detail": "Regroupement 1 pour 15",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "HKD",
+      "name": "AMTD Digital Inc",
+      "type": "reverse_split",
+      "date": "2027-01-12",
+      "detail": "Regroupement 1 pour 200",
+      "inUniverse": false,
+      "src": "yahoo",
       "etf": false
     },
     {
