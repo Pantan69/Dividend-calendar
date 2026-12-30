@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:49:57+00:00",
+  "updatedAt": "2026-12-30T14:37:42+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -602,6 +602,56 @@
       "etf": false
     },
     {
+      "ticker": "ONCY",
+      "name": "Oncolytics Biotech Inc",
+      "type": "reverse_split",
+      "date": "2026-12-30",
+      "detail": "Regroupement 1 pour 40",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "RENX",
+      "name": "RenX Enterprises Corp",
+      "type": "reverse_split",
+      "date": "2026-12-30",
+      "detail": "Regroupement 1 pour 6",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SLBT",
+      "name": "SL Science Holding Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-30",
+      "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "VRAX",
+      "name": "Virax Biolabs Group Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-30",
+      "detail": "Regroupement 1 pour 4",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "OMSW",
+      "name": "Ohmyswift Ltd",
+      "type": "reverse_split",
+      "date": "2026-12-31",
+      "detail": "Regroupement 1 pour 40",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "ORI",
       "name": "Old Republic International Corporation",
       "type": "special_dividend",
@@ -642,6 +692,16 @@
       "detail": "Dividende annuel de 10 $ en plus du trimestriel de 0,25 $ (record 07/01, paiement 14/01)",
       "src": "manual",
       "inUniverse": true,
+      "etf": false
+    },
+    {
+      "ticker": "CHGG",
+      "name": "Chegg Inc",
+      "type": "reverse_split",
+      "date": "2027-01-08",
+      "detail": "Regroupement 1 pour 10",
+      "inUniverse": false,
+      "src": "yahoo",
       "etf": false
     },
     {
