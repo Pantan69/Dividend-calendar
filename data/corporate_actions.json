@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:48:59+00:00",
+  "updatedAt": "2027-01-01T15:15:57+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -652,6 +652,36 @@
       "etf": false
     },
     {
+      "ticker": "DCGO",
+      "name": "DocGo Inc",
+      "type": "reverse_split",
+      "date": "2027-01-04",
+      "detail": "Regroupement 1 pour 10",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "HCAI",
+      "name": "Huachen AI Parking Management Technology Holding Co Ltd",
+      "type": "reverse_split",
+      "date": "2027-01-04",
+      "detail": "Regroupement 1 pour 250",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "OBAI",
+      "name": "Our Bond Inc",
+      "type": "reverse_split",
+      "date": "2027-01-04",
+      "detail": "Regroupement 1 pour 14",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "ORI",
       "name": "Old Republic International Corporation",
       "type": "special_dividend",
@@ -663,11 +693,31 @@
       "src": "auto"
     },
     {
+      "ticker": "POLA",
+      "name": "Polar Power Inc",
+      "type": "reverse_split",
+      "date": "2027-01-04",
+      "detail": "Regroupement 1 pour 15",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
       "ticker": "SRFM",
       "name": "Surf Air Mobility Inc",
       "type": "reverse_split",
       "date": "2027-01-04",
       "detail": "Regroupement 1 pour 6",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "SXTC",
+      "name": "China SXT Pharmaceuticals Inc",
+      "type": "reverse_split",
+      "date": "2027-01-04",
+      "detail": "Regroupement 1 pour 4",
       "inUniverse": false,
       "src": "yahoo",
       "etf": false
@@ -742,6 +792,16 @@
       "type": "reverse_split",
       "date": "2027-01-20",
       "detail": "Regroupement 1 pour 20",
+      "inUniverse": false,
+      "src": "yahoo",
+      "etf": false
+    },
+    {
+      "ticker": "OXLC",
+      "name": "Oxford Lane Capital Corp",
+      "type": "reverse_split",
+      "date": "2027-03-31",
+      "detail": "Regroupement 1 pour 10",
       "inUniverse": false,
       "src": "yahoo",
       "etf": false
