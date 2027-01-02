@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:31:49+00:00",
+  "updatedAt": "2027-01-02T01:43:58+00:00",
   "actions": [
     {
       "ticker": "HCC",
@@ -118,7 +118,7 @@
       "type": "special_dividend",
       "date": "2026-12-01",
       "amount": 1.21,
-      "pct": 2.1549,
+      "pct": 2.1542,
       "detail": "Dividende de 1,21 $ dont 0,75 $ spécial (0,46 $ régulier)",
       "src": "manual",
       "inUniverse": true,
@@ -178,87 +178,6 @@
       "src": "manual",
       "source": "8-K du 23/11, via recherche",
       "inUniverse": false,
-      "etf": false
-    },
-    {
-      "ticker": "AZI",
-      "name": "Autozi Internet Technology (Global) Ltd",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 50",
-      "inUniverse": false,
-      "src": "yahoo",
-      "etf": false
-    },
-    {
-      "ticker": "COOT",
-      "name": "Australian Oilseeds Holdings Ltd",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 80",
-      "inUniverse": false,
-      "src": "yahoo",
-      "etf": false
-    },
-    {
-      "ticker": "DCX",
-      "name": "Digital Currency X Technology Inc",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 5",
-      "inUniverse": false,
-      "src": "yahoo",
-      "etf": false
-    },
-    {
-      "ticker": "PCAR",
-      "name": "PACCAR Inc",
-      "type": "special_dividend",
-      "date": "2026-12-18",
-      "amount": 1.8,
-      "pct": 1.7279,
-      "detail": "Dividende nettement supérieur à l'habituel (1.8 $ contre environ 0.35 $)",
-      "inUniverse": true,
-      "src": "auto"
-    },
-    {
-      "ticker": "RUBI",
-      "name": "Rubico Inc",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 84",
-      "inUniverse": false,
-      "src": "yahoo",
-      "etf": false
-    },
-    {
-      "ticker": "WFF",
-      "name": "WF Holding Ltd",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 10",
-      "inUniverse": false,
-      "src": "yahoo",
-      "etf": false
-    },
-    {
-      "ticker": "ZNB",
-      "name": "Zeta Network Group",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 8",
-      "inUniverse": false,
-      "src": "yahoo",
-      "etf": false
-    },
-    {
-      "ticker": "ZYN",
-      "name": "PTL Ltd",
-      "type": "reverse_split",
-      "date": "2026-12-18",
-      "detail": "Regroupement 1 pour 12",
-      "inUniverse": false,
-      "src": "yahoo",
       "etf": false
     },
     {
@@ -687,7 +606,7 @@
       "type": "special_dividend",
       "date": "2027-01-04",
       "amount": 1.5,
-      "pct": 3.8911,
+      "pct": 3.89,
       "detail": "Dividende nettement supérieur à l'habituel (1.5 $ contre environ 0.315 $)",
       "inUniverse": true,
       "src": "auto"
@@ -780,7 +699,7 @@
       "type": "special_dividend",
       "date": "2027-01-15",
       "amount": 2.5,
-      "pct": 7.4161,
+      "pct": 7.4142,
       "detail": "Dividende spécial de 2,50 $ en plus du régulier de 0,35 $ (record 15/01, paiement 29/01)",
       "src": "manual",
       "inUniverse": true,
